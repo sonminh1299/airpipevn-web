@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Kiem tra ket noi FTP
         run: |
-          for h in babyshark.maychu.cloud airpipevn.com ftp.airpipevn.com 112.213.89.115; do for p in 21 22; do timeout 8 bash -c "echo > /dev/tcp/$h/$p" 2>/dev/null && echo "$h:$p OPEN" || echo "$h:$p closed"; done; done
+          for h in babyshark.maychu.cloud airpipevn.com ftp.airpipevn.com 112.213.89.115; do for p in 21 22 80 443 2222 990; do timeout 8 bash -c "echo > /dev/tcp/$h/$p" 2>/dev/null && echo "$h:$p OPEN" || echo "$h:$p closed"; done; done
         continue-on-error: true
       - name: Day file len hosting qua FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
