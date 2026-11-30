@@ -3,27 +3,22 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full:
+        description: 'Day lai toan bo file (1) hay chi file thay doi (0)'
+        default: '0'
 concurrency: deploy
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Kiem tra ket noi FTP
-        run: |
-          for h in babyshark.maychu.cloud airpipevn.com ftp.airpipevn.com 112.213.89.115; do for p in 21 22 80 443 2222 990; do timeout 8 bash -c "echo > /dev/tcp/$h/$p" 2>/dev/null && echo "$h:$p OPEN" || echo "$h:$p closed"; done; done
-        continue-on-error: true
-      - name: Day file len hosting qua FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          security: loose
-          server-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            .github/**
-            README.md
+          fetch-depth: 0
+      - name: Day file thay doi len hosting (DirectAdmin API)
+        env:
+          DA_USER: ${{ secrets.DA_USER }}
+          DA_KEY: ${{ secrets.DA_KEY }}
+          BEFORE: ${{ github.event.before }}
+          FULL: ${{ github.event.inputs.full }}
+        run: python3 .github/scripts/deploy.py
