@@ -1,0 +1,42 @@
+name: Lich dang bai hang ngay
+on:
+  schedule:
+    - cron: '40 1 * * *'   # 8:40 gio Viet Nam
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: deploy
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Ap dung bai den han
+        id: apply
+        run: |
+          TODAY=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          git config user.name "Airpipe Viet Nam (lich dang)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BEFORE=$(git rev-parse HEAD)
+          N=0
+          for P in $(ls _hang-doi/*.patch 2>/dev/null | sort); do
+            D=$(basename "$P" .patch)
+            if [[ "$D" > "$TODAY" ]]; then continue; fi
+            echo "Ap dung bai ngay $D"
+            git apply --3way --index "$P"
+            git mv "$P" "_hang-doi/da-dang/$D.patch"
+            git commit -q -m "Dang bai ngay $D (lich tu dong)"
+            N=$((N+1))
+          done
+          echo "so_bai=$N" >> "$GITHUB_OUTPUT"
+          echo "before=$BEFORE" >> "$GITHUB_OUTPUT"
+          if [ "$N" -gt 0 ]; then git push origin HEAD:main; else echo "Hom nay ($TODAY) khong co bai."; fi
+      - name: Day len hosting (DirectAdmin API)
+        if: steps.apply.outputs.so_bai != '0'
+        env:
+          DA_USER: ${{ secrets.DA_USER }}
+          DA_KEY: ${{ secrets.DA_KEY }}
+          BEFORE: ${{ steps.apply.outputs.before }}
+        run: python3 .github/scripts/deploy.py

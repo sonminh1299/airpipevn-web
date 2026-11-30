@@ -6,7 +6,7 @@ HOST = 'https://babyshark.maychu.cloud:2222'
 USER = os.environ.get('DA_USER') or 'airpipev6b08'
 KEY = os.environ.get('DA_KEY', '')
 ROOT = '/domains/airpipevn.com/public_html/'
-SKIP = ('.github/', 'README.md', '.gitignore')
+SKIP = ('.github/', '_hang-doi/', 'README.md', '.gitignore')
 TEXT = ('.html', '.css', '.js', '.xml', '.txt', '.json', '.svg', '.htaccess', '.webmanifest')
 
 if not KEY:
