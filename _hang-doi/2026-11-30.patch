@@ -1,0 +1,9 @@
+diff --git a/robots.txt b/robots.txt
+index c5fb676..445c896 100644
+--- a/robots.txt
++++ b/robots.txt
+@@ -3,3 +3,4 @@ Allow: /
+ Disallow: /cam-on.html
+ 
+ Sitemap: https://airpipevn.com/sitemap.xml
++# test lich dang
