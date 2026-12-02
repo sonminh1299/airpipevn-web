@@ -28,6 +28,12 @@ def put(rel):
         t = call(body, 'application/x-www-form-urlencoded')
         if 'error=0' in t:
             return 'sua'
+    # file nhị phân (ảnh, ico): xóa bản cũ trước để tải lên ghi đè được
+    try:
+        call(urllib.parse.urlencode({'action': 'multiple', 'button': 'delete', 'path': d,
+                                     'select0': d + '/' + n}).encode(), 'application/x-www-form-urlencoded')
+    except Exception:
+        pass
     b = uuid.uuid4().hex
     parts = [f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
              for k, v in (('action', 'upload'), ('path', d))]
