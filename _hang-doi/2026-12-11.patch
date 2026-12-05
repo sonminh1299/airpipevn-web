@@ -1,0 +1,155 @@
+diff --git a/bao-gia-ong-airpipe.html b/bao-gia-ong-airpipe.html
+new file mode 100644
+index 0000000..3539f22
+--- /dev/null
++++ b/bao-gia-ong-airpipe.html
+@@ -0,0 +1,125 @@
++<!DOCTYPE html>
++<html lang="vi">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Giá ống AIRpipe: phụ thuộc gì, cách nhận báo giá nhanh</title>
++<meta name="description" content="Giá ống AIRpipe phụ thuộc cỡ ống, phụ kiện, khối lượng, địa điểm và tiến độ. Thông tin cần gửi, mẫu BOQ và cách nhận báo giá trong ngày làm việc.">
++<link rel="canonical" href="https://airpipevn.com/bao-gia-ong-airpipe.html">
++<meta property="og:type" content="website">
++<meta property="og:locale" content="vi_VN">
++<meta property="og:site_name" content="Airpipe Việt Nam">
++<meta property="og:title" content="Giá ống AIRpipe: phụ thuộc gì, cách nhận báo giá nhanh">
++<meta property="og:description" content="Giá ống AIRpipe phụ thuộc cỡ ống, phụ kiện, khối lượng, địa điểm và tiến độ. Thông tin cần gửi, mẫu BOQ và cách nhận báo giá trong ngày làm việc.">
++<meta property="og:url" content="https://airpipevn.com/bao-gia-ong-airpipe.html">
++<meta property="og:image" content="https://airpipevn.com/img/lap-coupling-900.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="preconnect" href="https://fonts.googleapis.com">
++<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
++<script>document.documentElement.classList.add('js')</script>
++<link rel="stylesheet" href="css/style.css?v=20261129b">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Giá ống AIRpipe: phụ thuộc vào gì và cách nhận báo giá", "item": "https://airpipevn.com/bao-gia-ong-airpipe.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Giá ống AIRpipe: phụ thuộc vào gì và cách nhận báo giá", "description": "Giá ống AIRpipe phụ thuộc cỡ ống, phụ kiện, khối lượng, địa điểm và tiến độ. Thông tin cần gửi, mẫu BOQ và cách nhận báo giá trong ngày làm việc.", "inLanguage": "vi", "image": "https://airpipevn.com/img/lap-coupling-900.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://airpipevn.com/bao-gia-ong-airpipe.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Giá ống AIRpipe bao nhiêu một mét?", "acceptedAnswer": {"@type": "Answer", "text": "Giá phụ thuộc dòng ống, cỡ DN, khối lượng và điều kiện giao, nên không có một con số chung. Gửi cỡ ống và khối lượng để nhận đơn giá theo mã hàng."}}, {"@type": "Question", "name": "Vì sao website không đăng bảng giá?", "acceptedAnswer": {"@type": "Answer", "text": "Tổng tiền một hệ ống phụ thuộc nhiều vào phụ kiện, coupling và khối lượng thực của từng công trình. Báo giá theo BOQ giúp dự toán sát hơn bảng giá rời từng mã."}}, {"@type": "Question", "name": "Bao lâu thì nhận được báo giá?", "acceptedAnswer": {"@type": "Answer", "text": "Phản hồi trong ngày làm việc với yêu cầu đủ thông tin. Bản vẽ lớn cần bóc tách khối lượng có thể lâu hơn và sẽ được báo trước thời gian."}}, {"@type": "Question", "name": "Chưa có BOQ thì báo giá được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Gửi bản vẽ PDF hoặc DWG, kỹ thuật bóc tách khối lượng ống, phụ kiện và coupling rồi báo giá theo mã hàng."}}, {"@type": "Question", "name": "Ống nhôm khí nén có đắt hơn ống thép mạ kẽm không?", "acceptedAnswer": {"@type": "Answer", "text": "Giá vật tư ống nhôm thường cao hơn, nhưng tổng chi phí còn gồm nhân công, thời gian dừng sản xuất, tiền điện do sụt áp, rò rỉ và chi phí sửa đổi. Nên so sánh theo chi phí vòng đời."}}, {"@type": "Question", "name": "Báo giá đã gồm vận chuyển chưa?", "acceptedAnswer": {"@type": "Answer", "text": "Báo giá ghi rõ hình thức giao: lấy tại kho Hưng Yên, Long An hoặc giao tới chân công trình, kèm điều kiện cho từng trường hợp."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
++<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap">
++<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Giá ống AIRpipe</span></nav><h1>Giá ống AIRpipe: phụ thuộc vào gì và cách nhận báo giá</h1><p class="lead">Giá ống AIRpipe không có một bảng cố định cho mọi công trình, nên website không đăng đơn giá. Tổng tiền một hệ ống phụ thuộc cỡ ống, tỷ lệ phụ kiện, khối lượng, địa điểm giao và tiến độ. Gửi BOQ hoặc bản vẽ, kỹ thuật kiểm tra khối lượng và gửi báo giá theo mã hàng, phản hồi trong ngày làm việc với yêu cầu đủ thông tin.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 11/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
++</div></section>
++<section class="section"><div class="wrap layout-side">
++<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#vi-sao">Vì sao không đăng bảng giá</a></li><li><a href="#phu-thuoc">Giá phụ thuộc vào gì</a></li><li><a href="#tong-chi-phi">Nhìn tổng chi phí, không chỉ giá ống</a></li><li><a href="#gui-gi">Cần gửi thông tin gì</a></li><li><a href="#boq">Mẫu BOQ để báo giá nhanh</a></li><li><a href="#quy-trinh">Quy trình và thời gian báo giá</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
++<article class="article prose">
++<h2 id="vi-sao">Vì sao không đăng bảng giá ống AIRpipe</h2>
++<p>Một hệ khí nén hoặc PCCC có thể gồm hàng chục mã ống, phụ kiện, coupling, van và giá đỡ. Cùng một chiều dài ống, hai công trình có thể chênh nhau nhiều vì số tê, co, điểm lấy khí khác nhau. Bảng giá rời từng mã dễ làm dự toán sai, nên Airpipe Việt Nam báo giá theo khối lượng thực của từng dự án.</p>
++
++<h2 id="phu-thuoc">Giá ống AIRpipe phụ thuộc vào gì</h2>
++<div class="table-wrap"><table class="t"><thead><tr><th>Yếu tố</th><th>Ảnh hưởng</th></tr></thead><tbody>
++<tr><td>Dòng ống</td><td>Ống hợp kim nhôm, ống carbon chống ăn mòn và ống inox AQUApipe có mức giá khác nhau</td></tr>
++<tr><td>Cỡ ống (DN)</td><td>Ống và phụ kiện cỡ lớn, nhất là từ DN63 trở lên nối coupling, chiếm phần lớn giá trị</td></tr>
++<tr><td>Tỷ lệ phụ kiện</td><td>Tuyến nhiều tê, co, điểm lấy khí, van thì giá trị phụ kiện có thể lớn hơn ống</td></tr>
++<tr><td>Khối lượng</td><td>Đơn hàng dự án và đơn lẻ có cách tính khác nhau</td></tr>
++<tr><td>Địa điểm, hình thức giao</td><td>Lấy tại kho hoặc giao chân công trình; giao một lần hay chia đợt</td></tr>
++<tr><td>Tiến độ</td><td>Mã có sẵn tại kho Hưng Yên, Long An giao nhanh hơn mã phải đặt riêng</td></tr>
++<tr><td>Hồ sơ yêu cầu</td><td>Dự án cần bộ hồ sơ vật tư riêng thì ghi rõ khi gửi yêu cầu</td></tr>
++</tbody></table></div>
++<figure style="margin:24px 0"><img src="img/lap-coupling-600.webp" srcset="img/lap-coupling-600.webp 600w, img/lap-coupling-900.webp 900w, img/lap-coupling-1073.webp 1073w" sizes="(max-width:860px) 100vw, 760px" width="1073" height="1341" alt="Kỹ thuật viên siết coupling nối ống cỡ lớn" loading="lazy" decoding="async"><figcaption class="src">Ống cỡ lớn nối bằng coupling: hạng mục chiếm nhiều giá trị trong BOQ. Ảnh: catalogue AIRpipe</figcaption></figure>
++<h2 id="tong-chi-phi">Nhìn tổng chi phí, không chỉ giá ống</h2>
++<p>Khi so sánh với ống thép mạ kẽm hàn hoặc ren, nên tính cả:</p>
++<ul>
++<li><b>Nhân công và thời gian lắp</b>: ống nối nhanh, coupling không cần thợ hàn, máy ren; lắp được khi xưởng đang chạy.</li>
++<li><b>Thời gian dừng sản xuất</b> khi cải tạo, mở rộng.</li>
++<li><b>Tiền điện máy nén</b> do sụt áp và rò rỉ trong nhiều năm vận hành.</li>
++<li><b>Chi phí sửa đổi</b> khi đổi bố trí xưởng: ống nhôm tháo ra lắp lại được.</li>
++</ul>
++<p>So sánh 8 tiêu chí: <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">ống hợp kim nhôm hay ống mạ kẽm</a>.</p>
++
++<h2 id="gui-gi">Cần gửi thông tin gì để nhận giá</h2>
++<ul>
++<li>Tên dự án, tỉnh thành công trình.</li>
++<li>Hệ thống: khí nén ống nhôm, khí nén inox, nước sạch inox, PCCC ống thép.</li>
++<li>Bản vẽ (PDF, DWG) hoặc BOQ; nếu chỉ có mặt bằng, ghi vị trí máy nén và điểm dùng khí.</li>
++<li>Áp lực làm việc, lưu lượng (khí nén), nhiệt độ môi chất nếu đặc biệt.</li>
++<li>Thời gian cần hàng, giao một lần hay chia đợt.</li>
++<li>Yêu cầu hồ sơ, chứng nhận của chủ đầu tư.</li>
++</ul>
++
++<h2 id="boq">Mẫu BOQ để báo giá nhanh</h2>
++<div class="table-wrap"><table class="t"><thead><tr><th>STT</th><th>Hạng mục</th><th>Cỡ</th><th>Đơn vị</th><th>Khối lượng</th><th>Ghi chú</th></tr></thead><tbody>
++<tr><td>1</td><td>Ống hợp kim nhôm khí nén</td><td>DN50</td><td>m</td><td>…</td><td>Ống chính mạch vòng</td></tr>
++<tr><td>2</td><td>Tê đều</td><td>DN50</td><td>cái</td><td>…</td><td></td></tr>
++<tr><td>3</td><td>Co 90°</td><td>DN50</td><td>cái</td><td>…</td><td></td></tr>
++<tr><td>4</td><td>Nối nhanh lấy khí</td><td>DN50 ra 1/2"</td><td>cái</td><td>…</td><td>Số điểm dùng khí</td></tr>
++<tr><td>5</td><td>Van bi</td><td>DN25</td><td>cái</td><td>…</td><td>Van đầu nhánh</td></tr>
++<tr><td>6</td><td>Kẹp treo</td><td>DN50</td><td>bộ</td><td>…</td><td>Theo khoảng cách treo</td></tr>
++</tbody></table></div>
++<p>Chưa có BOQ? Gửi bản vẽ để được <a href="bao-gia.html#boc-tach">bóc tách khối lượng</a>. Cách đếm phụ kiện và coupling: <a href="phu-kien-ong-nhom-khi-nen.html">phụ kiện ống nhôm theo DN</a>, <a href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">bóc tách ống PCCC</a>.</p>
++<figure style="margin:24px 0"><img src="img/ong-nhom-khi-nen-airpipe-520.webp" srcset="img/ong-nhom-khi-nen-airpipe-520.webp 520w, img/ong-nhom-khi-nen-airpipe-800.webp 800w, img/ong-nhom-khi-nen-airpipe-1040.webp 1040w, img/ong-nhom-khi-nen-airpipe-1844.webp 1844w" sizes="(max-width:860px) 100vw, 760px" width="1844" height="1653" alt="Trục ống hợp kim nhôm khí nén AIRpipe màu xanh với van chặn và tê chia nhánh trong nhà máy" loading="lazy" decoding="async"><figcaption class="src">Trục ống nhôm với tê chia nhánh và van chặn: mỗi nút là một dòng phụ kiện trong BOQ. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<h2 id="quy-trinh">Quy trình và thời gian báo giá</h2>
++<ol>
++<li>Gửi yêu cầu qua <a href="bao-gia.html">form báo giá</a> (một tệp tối đa 10 MB), Zalo 0399 926 695 hoặc email Son-sale@airpipetech.com cho nhiều tệp.</li>
++<li>Kỹ thuật kiểm tra khối lượng, hỏi lại các điểm thiếu.</li>
++<li>Gửi báo giá theo mã hàng, kèm tiến độ giao và hồ sơ vật tư; phản hồi trong ngày làm việc với yêu cầu đủ thông tin. Bản vẽ lớn cần bóc tách có thể lâu hơn, sẽ báo trước thời gian.</li>
++</ol>
++<p>Mua và nhận hàng: <a href="mua-ong-airpipe.html">kho 2 miền, giao toàn quốc</a>.</p>
++<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
++<div class="faq"><details><summary>Giá ống AIRpipe bao nhiêu một mét?</summary><p>Giá phụ thuộc dòng ống, cỡ DN, khối lượng và điều kiện giao, nên không có một con số chung. Gửi cỡ ống và khối lượng để nhận đơn giá theo mã hàng.</p></details><details><summary>Vì sao website không đăng bảng giá?</summary><p>Tổng tiền một hệ ống phụ thuộc nhiều vào phụ kiện, coupling và khối lượng thực của từng công trình. Báo giá theo BOQ giúp dự toán sát hơn bảng giá rời từng mã.</p></details><details><summary>Bao lâu thì nhận được báo giá?</summary><p>Phản hồi trong ngày làm việc với yêu cầu đủ thông tin. Bản vẽ lớn cần bóc tách khối lượng có thể lâu hơn và sẽ được báo trước thời gian.</p></details><details><summary>Chưa có BOQ thì báo giá được không?</summary><p>Được. Gửi bản vẽ PDF hoặc DWG, kỹ thuật bóc tách khối lượng ống, phụ kiện và coupling rồi báo giá theo mã hàng.</p></details><details><summary>Ống nhôm khí nén có đắt hơn ống thép mạ kẽm không?</summary><p>Giá vật tư ống nhôm thường cao hơn, nhưng tổng chi phí còn gồm nhân công, thời gian dừng sản xuất, tiền điện do sụt áp, rò rỉ và chi phí sửa đổi. Nên so sánh theo chi phí vòng đời.</p></details><details><summary>Báo giá đã gồm vận chuyển chưa?</summary><p>Báo giá ghi rõ hình thức giao: lấy tại kho Hưng Yên, Long An hoặc giao tới chân công trình, kèm điều kiện cho từng trường hợp.</p></details></div>
++
++<h2>Bài liên quan</h2><ul><li><a href="bao-gia.html">Gửi yêu cầu báo giá dự án</a></li><li><a href="mua-ong-airpipe.html">Mua ống AIRpipe ở đâu</a></li><li><a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Ống nhôm hay ống mạ kẽm: chi phí vòng đời</a></li></ul>
++</article>
++</div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>Nhận báo giá theo BOQ</h2><p>Gửi BOQ hoặc bản vẽ, nhận báo giá theo mã hàng trong ngày làm việc.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
++<div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a><a class="btn btn-ghost" href="tai-lieu/airpipe-catalogue-ong-nhom-2025.pdf" download>Tải catalogue (20,6 MB)</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
++<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
++<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
++<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
++</div>
++<div class="ffactory"><b>Trụ sở chính Công ty TNHH Airpipe Việt Nam</b><span>132 Đường 2, Khu nhà ở Vạn Phúc 1, phường Hiệp Bình (TP. Thủ Đức cũ), TP. Hồ Chí Minh</span></div>
++<div class="ffactory ffactory-2"><b>Trụ sở tổng bộ AIRpipe (Trung Quốc)</b><span>Zhejiang Compressed Fluid Technology Co., Ltd, Tòa A10, nhà số 5, số 96 đường Mujin, khu Công nghệ cao, TP. Ninh Ba (Ningbo), tỉnh Chiết Giang, Trung Quốc</span></div>
++<div class="legal"><p>Sản phẩm, hóa đơn và bảo hành do Công ty TNHH Airpipe Việt Nam cung cấp. MST 0315138121.</p><p>© 2026 Airpipe Việt Nam. AIRpipe và AQUApipe là thương hiệu của tập đoàn AIRpipe.</p></div>
++</div></footer>
++
++<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
++<script src="js/main.js?v=20261129b" defer></script>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/bao-gia.html b/bao-gia.html
+index c9ff402..1f84fcb 100644
+--- a/bao-gia.html
++++ b/bao-gia.html
+@@ -88,7 +88,7 @@
+ <div class="form-alert" role="alert" aria-live="assertive"></div>
+ <button class="btn btn-send" type="submit"><span class="row"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>Gửi yêu cầu báo giá</span><span class="sub">Phản hồi trong ngày làm việc</span></button>
+ </form></div><aside class="aside"><h2 class="aside-h">Cần trao đổi ngay?</h2><a class="phone" href="tel:+84399926695">+84399926695</a>
+-<ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li><a href="https://zalo.me/0399926695">Nhắn Zalo, gửi bản vẽ nhiều tệp</a></li><li><a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên (miền Bắc), Long An (miền Nam)</li><li>Kỹ sư gặp tại công trình gần bạn, khắp Việt Nam</li></ul><div class="factory"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 25V12l7 4v-4l7 4V6h5v19z"/><path d="M8 21h2M14 21h2M20 21h2"/></svg><div><b>Trụ sở chính Công ty TNHH Airpipe Việt Nam</b><p>132 Đường 2, Khu nhà ở Vạn Phúc 1, phường Hiệp Bình (TP. Thủ Đức cũ), TP. Hồ Chí Minh</p><p class="fx-cn"><b>Trụ sở tổng bộ AIRpipe (Trung Quốc)</b>Zhejiang Compressed Fluid Technology Co., Ltd<br>Tòa A10, nhà số 5, số 96 đường Mujin, khu Công nghệ cao, TP. Ninh Ba (Ningbo), tỉnh Chiết Giang, Trung Quốc</p><small>Kho tại Việt Nam: Hưng Yên và Long An.</small></div></div></aside></div></section>
++<ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li><a href="https://zalo.me/0399926695">Nhắn Zalo, gửi bản vẽ nhiều tệp</a></li><li><a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên (miền Bắc), Long An (miền Nam)</li><li><a href="bao-gia-ong-airpipe.html">Giá ống AIRpipe phụ thuộc vào gì</a></li><li>Kỹ sư gặp tại công trình gần bạn, khắp Việt Nam</li></ul><div class="factory"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 25V12l7 4v-4l7 4V6h5v19z"/><path d="M8 21h2M14 21h2M20 21h2"/></svg><div><b>Trụ sở chính Công ty TNHH Airpipe Việt Nam</b><p>132 Đường 2, Khu nhà ở Vạn Phúc 1, phường Hiệp Bình (TP. Thủ Đức cũ), TP. Hồ Chí Minh</p><p class="fx-cn"><b>Trụ sở tổng bộ AIRpipe (Trung Quốc)</b>Zhejiang Compressed Fluid Technology Co., Ltd<br>Tòa A10, nhà số 5, số 96 đường Mujin, khu Công nghệ cao, TP. Ninh Ba (Ningbo), tỉnh Chiết Giang, Trung Quốc</p><small>Kho tại Việt Nam: Hưng Yên và Long An.</small></div></div></aside></div></section>
+ </main>
+ <footer class="site"><div class="wrap">
+ <div class="cols">
+diff --git a/sitemap.xml b/sitemap.xml
+index fddaa1b..377dd0f 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -30,4 +30,5 @@
+   <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipevn.com/bao-gia-ong-airpipe.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+ </urlset>

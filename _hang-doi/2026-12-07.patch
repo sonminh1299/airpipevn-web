@@ -1,0 +1,172 @@
+diff --git a/kien-thuc-bao-tri-he-thong-khi-nen.html b/kien-thuc-bao-tri-he-thong-khi-nen.html
+new file mode 100644
+index 0000000..4d239be
+--- /dev/null
++++ b/kien-thuc-bao-tri-he-thong-khi-nen.html
+@@ -0,0 +1,142 @@
++<!DOCTYPE html>
++<html lang="vi">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Bảo trì hệ thống ống khí nén: lịch kiểm tra, dò rò rỉ</title>
++<meta name="description" content="Bảo trì hệ thống ống khí nén theo ngày, tuần, tháng, năm: dò rò rỉ, xả nước ngưng, thay lọc, kiểm tra mối nối, van, ống mềm. Kèm bảng kiểm tra mẫu.">
++<link rel="canonical" href="https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html">
++<meta property="og:type" content="website">
++<meta property="og:locale" content="vi_VN">
++<meta property="og:site_name" content="Airpipe Việt Nam">
++<meta property="og:title" content="Bảo trì hệ thống ống khí nén: lịch kiểm tra, dò rò rỉ">
++<meta property="og:description" content="Bảo trì hệ thống ống khí nén theo ngày, tuần, tháng, năm: dò rò rỉ, xả nước ngưng, thay lọc, kiểm tra mối nối, van, ống mềm. Kèm bảng kiểm tra mẫu.">
++<meta property="og:url" content="https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html">
++<meta property="og:image" content="https://airpipevn.com/img/ct-loc-khi-hcm-1000.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="preconnect" href="https://fonts.googleapis.com">
++<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
++<script>document.documentElement.classList.add('js')</script>
++<link rel="stylesheet" href="css/style.css?v=20261129b">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm", "item": "https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm", "description": "Bảo trì hệ thống ống khí nén theo ngày, tuần, tháng, năm: dò rò rỉ, xả nước ngưng, thay lọc, kiểm tra mối nối, van, ống mềm. Kèm bảng kiểm tra mẫu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-loc-khi-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bao lâu nên bảo trì đường ống khí nén một lần?", "acceptedAnswer": {"@type": "Answer", "text": "Kiểm tra nhanh áp suất và van xả hằng ngày, đi dò rò rỉ và đo chênh áp lọc hằng tháng, đóng mở thử van và kiểm tra giá đỡ hằng quý, đo tổng rò rỉ và cập nhật sơ đồ hằng năm. Xưởng chạy 3 ca hoặc môi trường ẩm nên làm dày hơn."}}, {"@type": "Question", "name": "Làm sao biết hệ thống khí nén đang rò rỉ nhiều?", "acceptedAnswer": {"@type": "Answer", "text": "Tắt mọi thiết bị dùng khí, cho máy nén chạy và ghi thời gian chạy tải T và không tải t. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy. Máy vẫn chạy tải đều đặn khi xưởng nghỉ là dấu hiệu rò nhiều."}}, {"@type": "Question", "name": "Dò rò rỉ khí nén bằng cách nào?", "acceptedAnswer": {"@type": "Answer", "text": "Nghe khi xưởng yên tĩnh để tìm điểm rò lớn, quét nước xà phòng lên mối nối để xác định chính xác, hoặc dùng máy dò siêu âm để dò toàn tuyến khi xưởng đang chạy. Đánh số từng điểm rò, sửa và ghi sổ."}}, {"@type": "Question", "name": "Vì sao có nước ở đầu súng khí, xi lanh?", "acceptedAnswer": {"@type": "Answer", "text": "Thường do máy sấy không đạt, van xả nước tự động bị kẹt, hoặc điểm lấy khí đặt ở đáy ống chính. Kiểm tra máy sấy, van xả ở điểm thấp và chuyển điểm lấy khí lên phía trên ống chính."}}, {"@type": "Question", "name": "Ống hợp kim nhôm có cần bảo trì không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, nhưng ít hơn ống thép vì không gỉ. Việc chính là kiểm tra mối nối, van, ống mềm và xả nước. Khi sửa mối nối phải xả áp trước, kiểm tra chiều sâu cắm, gioăng và lực siết theo catalogue rồi mới lắp lại."}}, {"@type": "Question", "name": "Khi nào nên thay cả đường ống thay vì sửa?", "acceptedAnswer": {"@type": "Answer", "text": "Khi ống thép đã gỉ bên trong, rò ở nhiều mối ren, sụt áp lớn dù lọc sạch, hoặc xưởng thay đổi bố trí. Có thể thay dần từng khu bằng ống hợp kim nhôm mà không dừng cả xưởng."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
++<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap">
++<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm</h1><p class="lead">Bảo trì hệ thống ống khí nén gồm bốn việc chính: dò và sửa rò rỉ, xả nước ngưng, theo dõi sụt áp qua bộ lọc, kiểm tra mối nối, van và ống mềm. Làm theo lịch cố định (hằng ngày, tuần, tháng, năm) giúp giữ áp ổn định ở điểm dùng, giảm tiền điện máy nén và tránh dừng máy đột ngột.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 07/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
++</div></section>
++<section class="section"><div class="wrap layout-side">
++<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#vi-sao">Vì sao phải bảo trì đường ống</a></li><li><a href="#lich">Lịch bảo trì theo tần suất</a></li><li><a href="#ro-ri">Dò và sửa rò rỉ</a></li><li><a href="#nuoc">Xả nước ngưng</a></li><li><a href="#loc">Bộ lọc và sụt áp</a></li><li><a href="#moi-noi">Mối nối, van, ống mềm</a></li><li><a href="#ong-nhom">Lưu ý riêng với ống hợp kim nhôm</a></li><li><a href="#so-tay">Sổ theo dõi bảo trì</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
++<article class="article prose">
++<h2 id="vi-sao">Vì sao phải bảo trì đường ống khí nén</h2>
++<p>Máy nén thường được bảo dưỡng theo giờ chạy, còn đường ống hay bị bỏ quên vì "không có bộ phận chuyển động". Thực tế phần lớn hao phí của mạng khí nén nằm ở đường ống:</p>
++<ul>
++<li><b>Rò rỉ</b> ở khớp nối, van, ống mềm, đầu nối nhanh làm máy nén chạy tải lâu hơn dù xưởng không dùng thêm khí.</li>
++<li><b>Nước ngưng</b> không được xả sẽ theo dòng khí vào xi lanh, van điện từ, súng phun, gây gỉ và hỏng gioăng thiết bị.</li>
++<li><b>Bộ lọc bẩn</b> làm sụt áp, buộc phải tăng áp đặt ở máy nén để bù, tốn điện.</li>
++<li><b>Ống thép cũ</b> bong gỉ, cặn theo khí làm tắc lọc và đầu phun.</li>
++</ul>
++<figure style="margin:24px 0"><img src="img/ct-loc-khi-hcm-600.webp" srcset="img/ct-loc-khi-hcm-600.webp 600w, img/ct-loc-khi-hcm-1000.webp 1000w, img/ct-loc-khi-hcm-1500.webp 1500w" sizes="(max-width:860px) 100vw, 760px" width="1500" height="1260" alt="Cụm bộ lọc khí nén và van chặn trên đường ống hợp kim nhôm AIRpipe màu xanh trong phòng máy, TP. Hồ Chí Minh" loading="lazy" decoding="async"><figcaption class="src">Cụm lọc và van chặn sau máy sấy: điểm cần kiểm tra chênh áp và xả nước định kỳ. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<h2 id="lich">Lịch bảo trì hệ thống ống khí nén theo tần suất</h2>
++<p>Bảng dưới là khung tham khảo cho nhà xưởng chạy 1–2 ca. Xưởng chạy 3 ca, môi trường nóng ẩm hoặc nhiều bụi nên rút ngắn chu kỳ. Hạng mục của máy nén, máy sấy làm theo hướng dẫn của nhà sản xuất thiết bị đó.</p>
++<div class="table-wrap"><table class="t"><thead><tr><th>Tần suất</th><th>Hạng mục đường ống</th><th>Cách làm</th></tr></thead><tbody>
++<tr><td>Hằng ngày</td><td>Áp suất tại phòng máy và điểm xa nhất</td><td>Ghi hai đồng hồ đầu ca; chênh lệch tăng dần là dấu hiệu lọc bẩn, rò rỉ hoặc ống thiếu cỡ</td></tr>
++<tr><td>Hằng ngày</td><td>Van xả nước tự động</td><td>Nghe tiếng xả, nhìn đầu ra; van kẹt đóng thì nước dồn vào mạng, kẹt mở thì xì khí liên tục</td></tr>
++<tr><td>Hằng tuần</td><td>Ống mềm, đầu nối nhanh ở điểm dùng</td><td>Đi một vòng khi xưởng yên tĩnh, nghe tiếng xì; thay ống mềm nứt, đầu nối mòn</td></tr>
++<tr><td>Hằng tháng</td><td>Chênh áp qua bộ lọc đường ống</td><td>Đọc đồng hồ chênh áp hoặc so áp trước, sau lọc; thay lõi khi chạm mức nhà sản xuất lọc khuyến nghị</td></tr>
++<tr><td>Hằng tháng</td><td>Dò rò rỉ toàn tuyến</td><td>Nước xà phòng hoặc máy dò siêu âm, dán thẻ đánh số từng điểm rò, sửa và ghi sổ</td></tr>
++<tr><td>Hằng quý</td><td>Van chặn khu vực</td><td>Đóng, mở thử để van không bị kẹt; kiểm tra rò ở thân và trục van</td></tr>
++<tr><td>Hằng quý</td><td>Giá đỡ, kẹp treo</td><td>Kiểm tra kẹp lỏng, ống võng, va chạm với xe nâng, cầu trục</td></tr>
++<tr><td>Hằng năm</td><td>Đo tổng lượng rò rỉ</td><td>Thử giữ áp khi xưởng nghỉ (mục dưới), so với năm trước</td></tr>
++<tr><td>Hằng năm</td><td>Rà soát sơ đồ mạng</td><td>Cập nhật bản vẽ theo các nhánh đã thêm, bỏ nhánh chết không còn dùng</td></tr>
++</tbody></table></div>
++
++<h2 id="ro-ri">Dò và sửa rò rỉ khí nén</h2>
++<p>Rò rỉ là hạng mục đáng làm nhất vì sửa rẻ mà tiết kiệm điện ngay. Ba cách dò thường dùng:</p>
++<ol>
++<li><b>Nghe khi xưởng yên tĩnh</b> (giờ nghỉ trưa, cuối ca): đủ để tìm các điểm rò lớn ở ống mềm, đầu nối nhanh.</li>
++<li><b>Nước xà phòng</b>: quét lên mối nối, van, ren; bọt nổi là rò. Rẻ, chính xác, nhưng chậm với tuyến dài trên cao.</li>
++<li><b>Máy dò rò rỉ siêu âm</b>: nghe được điểm rò nhỏ ở xa, kể cả khi xưởng đang chạy ồn. Phù hợp đợt dò toàn tuyến hằng tháng.</li>
++</ol>
++<p><b>Ước lượng tổng rò rỉ bằng thử giữ áp:</b> khi mọi thiết bị dùng khí đã tắt, cho máy nén chạy và ghi thời gian chạy tải <i>T</i> và thời gian không tải <i>t</i> qua vài chu kỳ. Tỷ lệ rò rỉ xấp xỉ <b>T / (T + t) × 100%</b> lưu lượng máy nén. Ví dụ máy chạy tải 30 giây rồi nghỉ 90 giây: rò rỉ khoảng 25% lưu lượng máy. Làm lại sau mỗi đợt sửa để thấy kết quả.</p>
++<p>Chỗ hay rò nhất, theo thứ tự nên kiểm tra: ống mềm và đầu nối nhanh ở điểm dùng; bộ lọc, điều áp, bôi trơn (FRL) cạnh máy; van xả nước kẹt; mối ren trên ống thép cũ; van tay quên đóng ở nhánh bỏ không.</p>
++
++<h2 id="nuoc">Xả nước ngưng trên đường ống</h2>
++<ul>
++<li>Kiểm tra van xả tự động ở <b>điểm thấp</b> của mạng: sau bình chứa, cuối tuyến, chân trục đứng.</li>
++<li>Van xả bị kẹt thường do cặn bẩn; vệ sinh lưới lọc của van theo hướng dẫn nhà sản xuất van.</li>
++<li>Thấy nước ở điểm dùng khí là dấu hiệu máy sấy không đạt hoặc ống lấy khí từ đáy ống chính. Điểm lấy khí đúng là <b>từ phía trên ống chính</b>.</li>
++<li>Nước ngưng từ máy nén có dầu không đổ thẳng ra cống: thu gom và xử lý theo quy định môi trường của khu công nghiệp.</li>
++</ul>
++<figure style="margin:24px 0"><img src="img/ct-ong-nhom-binh-chua-600.webp" srcset="img/ct-ong-nhom-binh-chua-600.webp 600w, img/ct-ong-nhom-binh-chua-1000.webp 1000w, img/ct-ong-nhom-binh-chua-1600.webp 1600w" sizes="(max-width:860px) 100vw, 760px" width="1600" height="1200" alt="Bình chứa khí nén, bộ lọc và van bi nối vào đường ống hợp kim nhôm AIRpipe trong phòng máy" loading="lazy" decoding="async"><figcaption class="src">Bình chứa, bộ lọc và van bi: van xả đáy bình và chênh áp qua lọc là hai điểm kiểm tra hằng ngày, hằng tháng. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<h2 id="loc">Bộ lọc và sụt áp</h2>
++<p>Lõi lọc bẩn dần nên chênh áp qua lọc tăng theo thời gian. Mỗi 1 bar mất ở lọc và đường ống là 1 bar máy nén phải bù bằng áp đặt cao hơn. Nên:</p>
++<ul>
++<li>Lắp đồng hồ chênh áp hoặc hai đồng hồ trước, sau mỗi cụm lọc chính để đọc nhanh.</li>
++<li>Thay lõi theo chênh áp hoặc theo giờ, tùy mốc nào đến trước, theo hướng dẫn nhà sản xuất lọc.</li>
++<li>Ghi áp ở phòng máy và ở điểm xa nhất hằng ngày. Chênh lệch tăng mà lọc còn sạch thì kiểm tra rò rỉ và cỡ ống nhánh.</li>
++</ul>
++<p>Cách tìm nguyên nhân sụt áp chi tiết hơn sẽ có ở bài riêng về rò rỉ và sụt áp. Chọn lại cỡ ống: <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">chọn đường kính ống khí nén</a>.</p>
++
++<h2 id="moi-noi">Mối nối, van, ống mềm</h2>
++<ul>
++<li><b>Mối ren trên ống thép</b>: rò thường xuất hiện sau vài năm do gỉ và băng tan lão hóa. Sửa phải xả áp, tháo, làm lại ren.</li>
++<li><b>Van bi, van bướm</b>: đóng mở định kỳ; van khó xoay hoặc rò trục thì thay.</li>
++<li><b>Ống mềm</b>: thay khi nứt, phồng, cứng; dùng đúng đầu nối, không dùng dây buộc tạm.</li>
++<li><b>Nhánh chết</b>: nhánh không còn dùng nên tháo hoặc chặn ngay sát ống chính để bớt điểm rò và chỗ đọng nước.</li>
++</ul>
++
++<h2 id="ong-nhom">Lưu ý riêng khi bảo trì ống hợp kim nhôm khí nén</h2>
++<ul>
++<li>Ống nhôm không gỉ nên không có cặn gỉ đi theo khí; việc bảo trì chủ yếu là mối nối, van và ống mềm.</li>
++<li>Mối nối rò: <b>xả áp trước</b>, rồi kiểm tra chiều sâu cắm ống, gioăng, số vấu và lực siết theo bảng của catalogue, sau đó mới lắp lại. Không siết thêm khi đang có áp. Chi tiết: <a href="lap-dat-ong-nhom-khi-nen.html">lắp đặt ống nhôm khí nén</a>.</li>
++<li>Thêm điểm lấy khí: lắp nối nhanh lấy khí lên đỉnh ống chính sau khi khoan lỗ, không cắt ống. Làm sạch phoi trước khi cấp khí lại.</li>
++<li>Thay đổi bố trí xưởng: ống và phụ kiện tháo ra lắp lại được, kiểm tra gioăng trước khi dùng lại.</li>
++</ul>
++<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/airpipe-ong-nhom-diem-lay-khi.webp" width="402" height="302" alt="Điểm lấy khí trên ống chính hợp kim nhôm AIRpipe với van bi và ống xuống thiết bị" loading="lazy" decoding="async"><figcaption class="small muted">Điểm lấy khí lắp trên đỉnh ống chính.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-nhanh-xuong-may.webp" width="402" height="302" alt="Nhánh ống hợp kim nhôm AIRpipe xuống máy sản xuất trong nhà xưởng" loading="lazy" decoding="async"><figcaption class="small muted">Nhánh xuống máy có van riêng để cô lập khi bảo trì.</figcaption></figure></div><p class="src">Ảnh: catalogue AIRpipe 2025.</p>
++<h2 id="so-tay">Sổ theo dõi bảo trì</h2>
++<p>Một bảng tính đơn giản là đủ. Mỗi dòng ghi: ngày, khu vực, hạng mục, áp phòng máy, áp điểm xa, chênh áp lọc, số điểm rò tìm thấy, số điểm đã sửa, người kiểm tra. Sau vài tháng, bảng cho thấy khu nào hay rò, lọc nào bẩn nhanh, từ đó quyết định thay ống mềm, đầu nối hay cải tạo một đoạn ống.</p>
++<p>Nhà xưởng đang dùng ống thép cũ, rò nhiều và sụt áp lớn có thể thay dần từng khu bằng ống hợp kim nhôm trong lúc xưởng vẫn chạy. Xem so sánh: <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">ống nhôm hay ống mạ kẽm</a>.</p>
++<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
++<div class="faq"><details><summary>Bao lâu nên bảo trì đường ống khí nén một lần?</summary><p>Kiểm tra nhanh áp suất và van xả hằng ngày, đi dò rò rỉ và đo chênh áp lọc hằng tháng, đóng mở thử van và kiểm tra giá đỡ hằng quý, đo tổng rò rỉ và cập nhật sơ đồ hằng năm. Xưởng chạy 3 ca hoặc môi trường ẩm nên làm dày hơn.</p></details><details><summary>Làm sao biết hệ thống khí nén đang rò rỉ nhiều?</summary><p>Tắt mọi thiết bị dùng khí, cho máy nén chạy và ghi thời gian chạy tải T và không tải t. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy. Máy vẫn chạy tải đều đặn khi xưởng nghỉ là dấu hiệu rò nhiều.</p></details><details><summary>Dò rò rỉ khí nén bằng cách nào?</summary><p>Nghe khi xưởng yên tĩnh để tìm điểm rò lớn, quét nước xà phòng lên mối nối để xác định chính xác, hoặc dùng máy dò siêu âm để dò toàn tuyến khi xưởng đang chạy. Đánh số từng điểm rò, sửa và ghi sổ.</p></details><details><summary>Vì sao có nước ở đầu súng khí, xi lanh?</summary><p>Thường do máy sấy không đạt, van xả nước tự động bị kẹt, hoặc điểm lấy khí đặt ở đáy ống chính. Kiểm tra máy sấy, van xả ở điểm thấp và chuyển điểm lấy khí lên phía trên ống chính.</p></details><details><summary>Ống hợp kim nhôm có cần bảo trì không?</summary><p>Có, nhưng ít hơn ống thép vì không gỉ. Việc chính là kiểm tra mối nối, van, ống mềm và xả nước. Khi sửa mối nối phải xả áp trước, kiểm tra chiều sâu cắm, gioăng và lực siết theo catalogue rồi mới lắp lại.</p></details><details><summary>Khi nào nên thay cả đường ống thay vì sửa?</summary><p>Khi ống thép đã gỉ bên trong, rò ở nhiều mối ren, sụt áp lớn dù lọc sạch, hoặc xưởng thay đổi bố trí. Có thể thay dần từng khu bằng ống hợp kim nhôm mà không dừng cả xưởng.</p></details></div>
++
++<h2>Bài liên quan</h2><ul><li><a href="kien-thuc-mach-vong-khi-nen.html">Mạch vòng hay mạch nhánh cho đường ống khí nén</a></li><li><a href="lap-dat-ong-nhom-khi-nen.html">Lắp đặt ống nhôm khí nén DN20–DN200</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Thiết kế đường ống khí nén nhà máy</a></li></ul>
++</article>
++</div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>Đường ống cũ rò nhiều, sụt áp?</h2><p>Gửi sơ đồ và ảnh hiện trạng, kỹ thuật đề xuất phương án cải tạo từng khu và danh mục vật tư.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
++<div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a><a class="btn btn-ghost" href="tai-lieu/airpipe-catalogue-ong-nhom-2025.pdf" download>Tải catalogue (20,6 MB)</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
++<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
++<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
++<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
++</div>
++<div class="ffactory"><b>Trụ sở chính Công ty TNHH Airpipe Việt Nam</b><span>132 Đường 2, Khu nhà ở Vạn Phúc 1, phường Hiệp Bình (TP. Thủ Đức cũ), TP. Hồ Chí Minh</span></div>
++<div class="ffactory ffactory-2"><b>Trụ sở tổng bộ AIRpipe (Trung Quốc)</b><span>Zhejiang Compressed Fluid Technology Co., Ltd, Tòa A10, nhà số 5, số 96 đường Mujin, khu Công nghệ cao, TP. Ninh Ba (Ningbo), tỉnh Chiết Giang, Trung Quốc</span></div>
++<div class="legal"><p>Sản phẩm, hóa đơn và bảo hành do Công ty TNHH Airpipe Việt Nam cung cấp. MST 0315138121.</p><p>© 2026 Airpipe Việt Nam. AIRpipe và AQUApipe là thương hiệu của tập đoàn AIRpipe.</p></div>
++</div></footer>
++
++<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
++<script src="js/main.js?v=20261129b" defer></script>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/kien-thuc.html b/kien-thuc.html
+index 1164ead..2707ead 100644
+--- a/kien-thuc.html
++++ b/kien-thuc.html
+@@ -38,7 +38,7 @@
+ <section class="phero text-only"><div class="wrap">
+ <div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Kiến thức</span></nav><h1>Kiến thức đường ống công nghiệp</h1><p class="lead">Bài viết kỹ thuật cho kỹ sư thiết kế, nhà thầu M&E và bộ phận mua hàng. Mỗi bài trả lời một câu hỏi cụ thể, số liệu ghi nguồn.</p></div>
+ 
+-</div></section><section class="section"><div class="wrap"><div class="cards-2"><div class="card"><h3>Mạch vòng hay mạch nhánh cho đường ống khí nén</h3><p>Hai kiểu mạch khác nhau thế nào, khi nào dùng kiểu nào, cách bố trí van, điểm lấy khí, xả nước và ảnh hưởng tới cỡ ống.</p><a class="link" href="kien-thuc-mach-vong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Lắp đặt ống hợp kim nhôm khí nén từ DN20 đến DN200</h3><p>Dụng cụ, chiều sâu cắm ống, lực siết khớp nối và coupling, số vấu dập, thử kín và lỗi thi công thường gặp.</p><a class="link" href="lap-dat-ong-nhom-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div><div class="card"><h3>Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài</h3><p>Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.</p><a class="link" href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div><div class="card"><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div><div class="card"><h3>Bấm ép hay coupling rãnh: nối ống thép PCCC thế nào cho đúng</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div><div class="card"><h3>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</h3><p>So sánh 8 tiêu chí: gỉ trong ống, rò rỉ, tổn thất áp suất và tiền điện, thi công, mở rộng, tái sử dụng, chi phí vòng đời.</p><a class="link" href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Đọc bài</a></div></div></div></section><section class="cta-band on-dark"><div class="wrap">
++</div></section><section class="section"><div class="wrap"><div class="cards-2"><div class="card"><h3>Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm</h3><p>Lịch kiểm tra theo ngày, tuần, tháng, năm; dò rò rỉ, ước lượng tỷ lệ rò, xả nước ngưng, bộ lọc và lưu ý với ống hợp kim nhôm.</p><a class="link" href="kien-thuc-bao-tri-he-thong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Mạch vòng hay mạch nhánh cho đường ống khí nén</h3><p>Hai kiểu mạch khác nhau thế nào, khi nào dùng kiểu nào, cách bố trí van, điểm lấy khí, xả nước và ảnh hưởng tới cỡ ống.</p><a class="link" href="kien-thuc-mach-vong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Lắp đặt ống hợp kim nhôm khí nén từ DN20 đến DN200</h3><p>Dụng cụ, chiều sâu cắm ống, lực siết khớp nối và coupling, số vấu dập, thử kín và lỗi thi công thường gặp.</p><a class="link" href="lap-dat-ong-nhom-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div><div class="card"><h3>Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài</h3><p>Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.</p><a class="link" href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div><div class="card"><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div><div class="card"><h3>Bấm ép hay coupling rãnh: nối ống thép PCCC thế nào cho đúng</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div><div class="card"><h3>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</h3><p>So sánh 8 tiêu chí: gỉ trong ống, rò rỉ, tổn thất áp suất và tiền điện, thi công, mở rộng, tái sử dụng, chi phí vòng đời.</p><a class="link" href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Đọc bài</a></div></div></div></section><section class="cta-band on-dark"><div class="wrap">
+ <div><h2>Gửi bản vẽ P&amp;ID hoặc CAD mặt bằng hệ thống</h2><p>Kỹ thuật bên Airpipe sẽ bóc tách khối lượng chi tiết và đề xuất phương án đường ống, chứng nhận cho hồ sơ dự án của bạn.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
+ <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
+ </div></section>
+diff --git a/sitemap.xml b/sitemap.xml
+index 6065932..438a728 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -26,4 +26,5 @@
+   <url><loc>https://airpipevn.com/lap-dat-ong-nhom-khi-nen.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/ong-thep-khi-nen.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+ </urlset>

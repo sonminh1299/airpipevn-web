@@ -1,0 +1,166 @@
+diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
+new file mode 100644
+index 0000000..629147b
+--- /dev/null
++++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
+@@ -0,0 +1,136 @@
++<!DOCTYPE html>
++<html lang="vi">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Tiêu chuẩn đường ống khí nén: màu sơn, độ dốc, thử áp</title>
++<meta name="description" content="Tiêu chuẩn đường ống khí nén nhà máy: chất lượng khí ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc, giá đỡ, thử áp và hồ sơ nghiệm thu.">
++<link rel="canonical" href="https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html">
++<meta property="og:type" content="website">
++<meta property="og:locale" content="vi_VN">
++<meta property="og:site_name" content="Airpipe Việt Nam">
++<meta property="og:title" content="Tiêu chuẩn đường ống khí nén: màu sơn, độ dốc, thử áp">
++<meta property="og:description" content="Tiêu chuẩn đường ống khí nén nhà máy: chất lượng khí ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc, giá đỡ, thử áp và hồ sơ nghiệm thu.">
++<meta property="og:url" content="https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html">
++<meta property="og:image" content="https://airpipevn.com/img/ct-truc-dung-ninh-binh-1000.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="preconnect" href="https://fonts.googleapis.com">
++<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
++<script>document.documentElement.classList.add('js')</script>
++<link rel="stylesheet" href="css/style.css?v=20261129b">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "item": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "description": "Tiêu chuẩn đường ống khí nén nhà máy: chất lượng khí ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc, giá đỡ, thử áp và hồ sơ nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-truc-dung-ninh-binh-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Đường ống khí nén sơn màu gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiều nhà máy dùng màu xanh dương nhạt cho khí nén, kèm nhãn và mũi tên chiều dòng. Màu cụ thể phải theo quy định áp dụng cho dự án. Ống hợp kim nhôm AIRpipe cho khí nén có sẵn màu xanh dương từ nhà máy."}}, {"@type": "Question", "name": "Đường ống khí nén có phải đi dốc không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm xả nước ngưng, có van xả tự động ở điểm thấp. Độ dốc cụ thể ghi trong hồ sơ thiết kế."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt giới hạn của ống, phụ kiện và thiết bị trên tuyến. Thiết bị không chịu được áp thử phải tách ra trước khi thử."}}, {"@type": "Question", "name": "Ống khí nén AIRpipe đạt tiêu chuẩn gì?", "acceptedAnswer": {"@type": "Answer", "text": "Theo hồ sơ của hãng: CE PED 2014/68/EU do TÜV Rheinland cấp, đánh giá theo ASME B31.1 và B31.3 trong chứng nhận PED, tài liệu nhà sản xuất ghi chất lượng khí ISO 8573-1 Class 1.1.1, nhà sản xuất có ISO 9001, 14001, 45001."}}, {"@type": "Question", "name": "Bình chứa khí nén có phải kiểm định không?", "acceptedAnswer": {"@type": "Answer", "text": "Bình chứa khí nén là thiết bị chịu áp và thuộc diện kiểm định an toàn theo quy định hiện hành. Danh mục, chu kỳ và hồ sơ cụ thể cần đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình."}}, {"@type": "Question", "name": "ISO 8573-1 Class 1.1.1 nghĩa là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Là cấp cao nhất được ghi cho cả ba thành phần: hạt rắn cấp 1, nước cấp 1, dầu cấp 1. Cấp khí thực tế tại điểm dùng còn phụ thuộc máy nén, máy sấy, lọc và cần đo sau khi lắp nếu dự án yêu cầu."}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
++<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap">
++<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp</h1><p class="lead">Không có một tiêu chuẩn duy nhất cho đường ống khí nén. Một hệ đạt yêu cầu thường căn cứ vào: tiêu chuẩn chất lượng khí (ISO 8573-1), tiêu chuẩn thiết bị chịu áp của ống và phụ kiện (như PED 2014/68/EU, ASME B31), quy định nhận biết đường ống, cùng các yêu cầu thi công, thử áp ghi trong hồ sơ thiết kế của dự án. Bài này gom các yêu cầu đó thành danh mục để kiểm tra.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 09/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
++</div></section>
++<section class="section"><div class="wrap layout-side">
++<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khung">Các nhóm tiêu chuẩn cần biết</a></li><li><a href="#iso-8573">Chất lượng khí ISO 8573-1</a></li><li><a href="#chiu-ap">Tiêu chuẩn ống và phụ kiện chịu áp</a></li><li><a href="#mau">Màu sơn và nhận biết đường ống</a></li><li><a href="#do-doc">Độ dốc, xả nước, điểm lấy khí</a></li><li><a href="#gia-do">Giá đỡ và khoảng cách treo</a></li><li><a href="#thu-ap">Thử áp và nghiệm thu</a></li><li><a href="#kiem-dinh">Kiểm định thiết bị chịu áp</a></li><li><a href="#ho-so">Hồ sơ vật tư cần chuẩn bị</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
++<article class="article prose">
++<h2 id="khung">Các nhóm tiêu chuẩn cần biết cho đường ống khí nén</h2>
++<div class="table-wrap"><table class="t"><thead><tr><th>Nhóm</th><th>Trả lời câu hỏi</th><th>Ví dụ</th></tr></thead><tbody>
++<tr><td>Chất lượng khí</td><td>Khí tại điểm dùng sạch đến đâu</td><td>ISO 8573-1</td></tr>
++<tr><td>Ống và phụ kiện chịu áp</td><td>Vật tư có được đánh giá cho áp làm việc không</td><td>PED 2014/68/EU, ASME B31.1, B31.3</td></tr>
++<tr><td>Nhận biết đường ống</td><td>Nhìn ống biết môi chất, chiều dòng</td><td>Màu sơn, nhãn, mũi tên theo quy định dự án</td></tr>
++<tr><td>Thiết kế, thi công</td><td>Cỡ ống, độ dốc, giá đỡ, xả nước</td><td>Hồ sơ thiết kế, chỉ dẫn kỹ thuật dự án, hướng dẫn nhà sản xuất</td></tr>
++<tr><td>Thử áp, nghiệm thu</td><td>Hệ có kín và chịu áp không</td><td>Áp thử, thời gian giữ áp theo hồ sơ thiết kế</td></tr>
++<tr><td>An toàn thiết bị</td><td>Thiết bị chịu áp có được phép vận hành không</td><td>Quy định kiểm định an toàn hiện hành</td></tr>
++</tbody></table></div>
++
++<h2 id="iso-8573">Chất lượng khí nén theo ISO 8573-1</h2>
++<p>ISO 8573-1 phân cấp khí nén theo hạt rắn, nước và dầu, ghi thành ba số (ví dụ Class 1.4.1). Chủ đầu tư hoặc đơn vị thiết kế chọn cấp theo ứng dụng; máy sấy, bộ lọc và vật liệu ống phải giữ được cấp đó tới điểm dùng.</p>
++<p>Với ống hợp kim nhôm AIRpipe, tài liệu nhà sản xuất ghi ISO 8573-1 Class 1.1.1. Tải: <a href="tai-lieu/tai-lieu-iso-8573-1-airpipe.pdf">tài liệu ISO 8573-1 của nhà sản xuất (PDF)</a>. Đây là tài liệu của nhà sản xuất, không phải giấy chứng nhận của bên thứ ba; dự án cần đo cấp khí thực tế thì đo tại điểm dùng sau khi lắp.</p>
++
++<h2 id="chiu-ap">Tiêu chuẩn ống và phụ kiện chịu áp</h2>
++<p>Ống và phụ kiện khí nén là thiết bị chịu áp. Hồ sơ vật tư nên có chứng nhận hoặc đánh giá theo một bộ tiêu chuẩn được chấp nhận. Với ống hợp kim nhôm AIRpipe, theo hồ sơ của hãng:</p>
++<ul>
++<li>CE PED 2014/68/EU do TÜV Rheinland cấp: DN63–DN200 theo mô-đun A2, DN20–DN50 theo Điều 4.3. <a href="tai-lieu/chung-nhan-ce-ped-tuv.pdf">Xem chứng nhận</a>.</li>
++<li>ASME B31.1, B31.3: được đánh giá trong chứng nhận PED của TÜV Rheinland.</li>
++<li>Áp lực làm việc theo catalogue 2025: 16 bar ở −20 đến +45 °C, 15 bar đến +80 °C; riêng DN200 là 13 bar.</li>
++</ul>
++<p>Phân biệt áp lực làm việc, áp thử và áp phá hủy: <a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">đọc bài giải thích</a>.</p>
++<figure style="margin:24px 0"><img src="img/ct-truc-dung-ninh-binh-600.webp" srcset="img/ct-truc-dung-ninh-binh-600.webp 600w, img/ct-truc-dung-ninh-binh-1000.webp 1000w, img/ct-truc-dung-ninh-binh-1500.webp 1500w" sizes="(max-width:860px) 100vw, 760px" width="1500" height="1181" alt="Trục ống hợp kim nhôm AIRpipe màu xanh dọc cột nhà xưởng, các nhánh có van bi, Ninh Bình" loading="lazy" decoding="async"><figcaption class="src">Ống khí nén màu xanh dương, nhánh có van bi, đi dọc cột tại một nhà xưởng ở Ninh Bình. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<h2 id="mau">Màu sơn và nhận biết đường ống khí nén</h2>
++<p>Đường ống công nghiệp được nhận biết bằng màu và nhãn để người vận hành không nhầm môi chất. Trong nhiều nhà máy, <b>khí nén dùng màu xanh dương nhạt</b>; nhưng màu cụ thể, chữ và mũi tên chiều dòng phải theo quy định áp dụng cho dự án (tiêu chuẩn của chủ đầu tư, tập đoàn mẹ hoặc chỉ dẫn kỹ thuật).</p>
++<ul>
++<li>Dán nhãn "KHÍ NÉN", áp làm việc và mũi tên chiều dòng ở đầu tuyến, sau van, chỗ xuyên tường và mỗi đoạn dài theo quy định dự án.</li>
++<li>Ống khí nén cạnh ống nitơ, chân không, nước làm mát cần phân biệt rõ để tránh đấu nhầm khi mở rộng.</li>
++<li>Ống hợp kim nhôm AIRpipe cho khí nén được sơn phủ bột màu xanh dương từ nhà máy, không phải sơn lại tại công trình.</li>
++</ul>
++
++<h2 id="do-doc">Độ dốc, xả nước và điểm lấy khí</h2>
++<ul>
++<li>Ống chính đi <b>dốc nhẹ theo chiều dòng khí</b> về điểm xả. Độ dốc cụ thể lấy theo hồ sơ thiết kế.</li>
++<li>Van xả nước tự động đặt ở điểm thấp: sau bình chứa, cuối tuyến, chân trục đứng.</li>
++<li>Điểm lấy khí đi <b>từ phía trên ống chính</b> (cổ ngỗng hoặc nối nhanh lấy khí trên đỉnh ống) để nước không chảy xuống thiết bị.</li>
++<li>Van chặn chia khu để bảo trì từng đoạn.</li>
++</ul>
++<p>Cách bố trí đầy đủ: <a href="giai-phap-khi-nen-nha-may.html">thiết kế đường ống khí nén nhà máy</a>.</p>
++<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/airpipe-ong-nhom-nha-xuong-lon.webp" width="402" height="302" alt="Mạng ống hợp kim nhôm AIRpipe trên cao trong nhà xưởng lớn" loading="lazy" decoding="async"><figcaption class="small muted">Ống chính đi trên cao dọc nhà xưởng.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-nhanh-xuong-may.webp" width="402" height="302" alt="Nhánh ống hợp kim nhôm AIRpipe xuống máy sản xuất" loading="lazy" decoding="async"><figcaption class="small muted">Nhánh xuống máy lấy từ phía trên ống chính.</figcaption></figure></div><p class="src">Ảnh: catalogue AIRpipe 2025.</p>
++<h2 id="gia-do">Giá đỡ và khoảng cách treo</h2>
++<p>Khoảng cách giá đỡ phụ thuộc cỡ ống, vật liệu và kết cấu nhà xưởng. Với ống hợp kim nhôm, dùng kẹp treo cùng hệ và khoảng cách theo bảng của catalogue cho từng DN; tuyến dài cần tính giãn nở nhiệt và bố trí điểm cố định, điểm trượt theo hướng dẫn nhà sản xuất. Ống không được làm giá đỡ cho thiết bị khác, và phải tránh vùng va chạm của xe nâng, cầu trục.</p>
++
++<h2 id="thu-ap">Thử áp và nghiệm thu đường ống khí nén</h2>
++<ol>
++<li>Kiểm tra trước thử: đủ giá đỡ, mối nối đã siết đúng lực, đầu chờ đã bịt, thiết bị không chịu được áp thử đã tách ra.</li>
++<li>Tăng áp từ từ theo từng nấc, giữ áp theo thời gian quy định trong hồ sơ thiết kế.</li>
++<li>Kiểm tra từng mối nối bằng nước xà phòng hoặc thiết bị dò rò.</li>
++<li>Mối nối rò: xả áp, sửa, rồi thử lại. Không sửa khi đang có áp.</li>
++<li>Lập biên bản thử áp, kèm sơ đồ tuyến đã lắp.</li>
++</ol>
++<p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án. Quy trình với ống nhôm: <a href="lap-dat-ong-nhom-khi-nen.html">thử kín đường ống nhôm khí nén</a>.</p>
++
++<h2 id="kiem-dinh">Kiểm định thiết bị chịu áp</h2>
++<p>Bình chứa khí nén và một số thiết bị chịu áp trong hệ thuộc diện phải kiểm định an toàn trước khi đưa vào sử dụng và định kỳ theo quy định hiện hành. Danh mục thiết bị phải kiểm định, chu kỳ và hồ sơ cụ thể cần do đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình. Chủ đầu tư nên đưa hạng mục này vào kế hoạch nghiệm thu ngay từ đầu.</p>
++
++<h2 id="ho-so">Hồ sơ vật tư cần chuẩn bị cho nghiệm thu</h2>
++<ul>
++<li>Catalogue kỹ thuật: <a href="tai-lieu/airpipe-catalogue-ong-nhom-2025.pdf">ống hợp kim nhôm AIRpipe 2025</a>.</li>
++<li>Chứng nhận PED, chứng nhận hệ thống quản lý ISO 9001, 14001, 45001 của nhà sản xuất: <a href="tai-lieu.html">thư viện tài liệu</a>.</li>
++<li>Tài liệu chất lượng khí ISO 8573-1 và tóm tắt thử nghiệm tiếp xúc thực phẩm (nếu dự án yêu cầu).</li>
++<li>Biên bản thử áp, bản vẽ hoàn công tuyến ống.</li>
++</ul>
++<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
++<div class="faq"><details><summary>Đường ống khí nén sơn màu gì?</summary><p>Nhiều nhà máy dùng màu xanh dương nhạt cho khí nén, kèm nhãn và mũi tên chiều dòng. Màu cụ thể phải theo quy định áp dụng cho dự án. Ống hợp kim nhôm AIRpipe cho khí nén có sẵn màu xanh dương từ nhà máy.</p></details><details><summary>Đường ống khí nén có phải đi dốc không?</summary><p>Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm xả nước ngưng, có van xả tự động ở điểm thấp. Độ dốc cụ thể ghi trong hồ sơ thiết kế.</p></details><details><summary>Thử áp đường ống khí nén bao nhiêu bar?</summary><p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt giới hạn của ống, phụ kiện và thiết bị trên tuyến. Thiết bị không chịu được áp thử phải tách ra trước khi thử.</p></details><details><summary>Ống khí nén AIRpipe đạt tiêu chuẩn gì?</summary><p>Theo hồ sơ của hãng: CE PED 2014/68/EU do TÜV Rheinland cấp, đánh giá theo ASME B31.1 và B31.3 trong chứng nhận PED, tài liệu nhà sản xuất ghi chất lượng khí ISO 8573-1 Class 1.1.1, nhà sản xuất có ISO 9001, 14001, 45001.</p></details><details><summary>Bình chứa khí nén có phải kiểm định không?</summary><p>Bình chứa khí nén là thiết bị chịu áp và thuộc diện kiểm định an toàn theo quy định hiện hành. Danh mục, chu kỳ và hồ sơ cụ thể cần đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình.</p></details><details><summary>ISO 8573-1 Class 1.1.1 nghĩa là gì?</summary><p>Là cấp cao nhất được ghi cho cả ba thành phần: hạt rắn cấp 1, nước cấp 1, dầu cấp 1. Cấp khí thực tế tại điểm dùng còn phụ thuộc máy nén, máy sấy, lọc và cần đo sau khi lắp nếu dự án yêu cầu.</p></details></div>
++
++<h2>Bài liên quan</h2><ul><li><a href="giai-phap-khi-nen-nha-may.html">Thiết kế đường ống khí nén nhà máy</a></li><li><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Áp lực làm việc, áp thử và áp phá hủy</a></li><li><a href="he-thong-khi-nen-cong-nghiep.html">Hệ thống khí nén công nghiệp là gì</a></li></ul>
++</article>
++</div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>Cần hồ sơ vật tư cho dự án?</h2><p>Gửi danh mục yêu cầu của chủ đầu tư, kỹ thuật gom catalogue, chứng nhận và tài liệu theo đúng hạng mục.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
++<div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a><a class="btn btn-ghost" href="tai-lieu/airpipe-catalogue-ong-nhom-2025.pdf" download>Tải catalogue (20,6 MB)</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
++<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống hợp kim nhôm khí nén AIRpipe</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
++<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
++<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
++</div>
++<div class="ffactory"><b>Trụ sở chính Công ty TNHH Airpipe Việt Nam</b><span>132 Đường 2, Khu nhà ở Vạn Phúc 1, phường Hiệp Bình (TP. Thủ Đức cũ), TP. Hồ Chí Minh</span></div>
++<div class="ffactory ffactory-2"><b>Trụ sở tổng bộ AIRpipe (Trung Quốc)</b><span>Zhejiang Compressed Fluid Technology Co., Ltd, Tòa A10, nhà số 5, số 96 đường Mujin, khu Công nghệ cao, TP. Ninh Ba (Ningbo), tỉnh Chiết Giang, Trung Quốc</span></div>
++<div class="legal"><p>Sản phẩm, hóa đơn và bảo hành do Công ty TNHH Airpipe Việt Nam cung cấp. MST 0315138121.</p><p>© 2026 Airpipe Việt Nam. AIRpipe và AQUApipe là thương hiệu của tập đoàn AIRpipe.</p></div>
++</div></footer>
++
++<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
++<script src="js/main.js?v=20261129b" defer></script>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/kien-thuc.html b/kien-thuc.html
+index e0b7e9a..bab3473 100644
+--- a/kien-thuc.html
++++ b/kien-thuc.html
+@@ -38,7 +38,7 @@
+ <section class="phero text-only"><div class="wrap">
+ <div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Kiến thức</span></nav><h1>Kiến thức đường ống công nghiệp</h1><p class="lead">Bài viết kỹ thuật cho kỹ sư thiết kế, nhà thầu M&E và bộ phận mua hàng. Mỗi bài trả lời một câu hỏi cụ thể, số liệu ghi nguồn.</p></div>
+ 
+-</div></section><section class="section"><div class="wrap"><div class="cards-2"><div class="card"><h3>Hệ thống khí nén công nghiệp là gì? Thành phần và cách chọn</h3><p>Máy nén, bình chứa, máy sấy, bộ lọc, đường ống và điểm dùng khí; ISO 8573-1, chọn vật liệu ống và lỗi hay gặp ở nhà máy.</p><a class="link" href="he-thong-khi-nen-cong-nghiep.html">Đọc bài</a></div><div class="card"><h3>Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm</h3><p>Lịch kiểm tra theo ngày, tuần, tháng, năm; dò rò rỉ, ước lượng tỷ lệ rò, xả nước ngưng, bộ lọc và lưu ý với ống hợp kim nhôm.</p><a class="link" href="kien-thuc-bao-tri-he-thong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Mạch vòng hay mạch nhánh cho đường ống khí nén</h3><p>Hai kiểu mạch khác nhau thế nào, khi nào dùng kiểu nào, cách bố trí van, điểm lấy khí, xả nước và ảnh hưởng tới cỡ ống.</p><a class="link" href="kien-thuc-mach-vong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Lắp đặt ống hợp kim nhôm khí nén từ DN20 đến DN200</h3><p>Dụng cụ, chiều sâu cắm ống, lực siết khớp nối và coupling, số vấu dập, thử kín và lỗi thi công thường gặp.</p><a class="link" href="lap-dat-ong-nhom-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div><div class="card"><h3>Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài</h3><p>Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.</p><a class="link" href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div><div class="card"><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div><div class="card"><h3>Bấm ép hay coupling rãnh: nối ống thép PCCC thế nào cho đúng</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div><div class="card"><h3>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</h3><p>So sánh 8 tiêu chí: gỉ trong ống, rò rỉ, tổn thất áp suất và tiền điện, thi công, mở rộng, tái sử dụng, chi phí vòng đời.</p><a class="link" href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Đọc bài</a></div></div></div></section><section class="cta-band on-dark"><div class="wrap">
++</div></section><section class="section"><div class="wrap"><div class="cards-2"><div class="card"><h3>Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp</h3><p>ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc và xả nước, giá đỡ, thử áp, kiểm định thiết bị chịu áp và hồ sơ nghiệm thu.</p><a class="link" href="kien-thuc-tieu-chuan-duong-ong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Hệ thống khí nén công nghiệp là gì? Thành phần và cách chọn</h3><p>Máy nén, bình chứa, máy sấy, bộ lọc, đường ống và điểm dùng khí; ISO 8573-1, chọn vật liệu ống và lỗi hay gặp ở nhà máy.</p><a class="link" href="he-thong-khi-nen-cong-nghiep.html">Đọc bài</a></div><div class="card"><h3>Bảo trì hệ thống ống khí nén: lịch kiểm tra và cách làm</h3><p>Lịch kiểm tra theo ngày, tuần, tháng, năm; dò rò rỉ, ước lượng tỷ lệ rò, xả nước ngưng, bộ lọc và lưu ý với ống hợp kim nhôm.</p><a class="link" href="kien-thuc-bao-tri-he-thong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Mạch vòng hay mạch nhánh cho đường ống khí nén</h3><p>Hai kiểu mạch khác nhau thế nào, khi nào dùng kiểu nào, cách bố trí van, điểm lấy khí, xả nước và ảnh hưởng tới cỡ ống.</p><a class="link" href="kien-thuc-mach-vong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Lắp đặt ống hợp kim nhôm khí nén từ DN20 đến DN200</h3><p>Dụng cụ, chiều sâu cắm ống, lực siết khớp nối và coupling, số vấu dập, thử kín và lỗi thi công thường gặp.</p><a class="link" href="lap-dat-ong-nhom-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div><div class="card"><h3>Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài</h3><p>Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.</p><a class="link" href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Đọc bài</a></div><div class="card"><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div><div class="card"><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div><div class="card"><h3>Bấm ép hay coupling rãnh: nối ống thép PCCC thế nào cho đúng</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div><div class="card"><h3>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</h3><p>So sánh 8 tiêu chí: gỉ trong ống, rò rỉ, tổn thất áp suất và tiền điện, thi công, mở rộng, tái sử dụng, chi phí vòng đời.</p><a class="link" href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Đọc bài</a></div></div></div></section><section class="cta-band on-dark"><div class="wrap">
+ <div><h2>Gửi bản vẽ P&amp;ID hoặc CAD mặt bằng hệ thống</h2><p>Kỹ thuật bên Airpipe sẽ bóc tách khối lượng chi tiết và đề xuất phương án đường ống, chứng nhận cho hồ sơ dự án của bạn.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
+ <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
+ </div></section>
+diff --git a/sitemap.xml b/sitemap.xml
+index 04202fc..70dbbac 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -28,4 +28,5 @@
+   <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+ </urlset>
