@@ -22,3 +22,11 @@ jobs:
           BEFORE: ${{ github.event.before }}
           FULL: ${{ github.event.inputs.full }}
         run: python3 .github/scripts/deploy.py
+      - name: Bao cho cong cu tim kiem (IndexNow, Google sitemap)
+        continue-on-error: true
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          pip install -q google-auth requests || true
+          python3 .github/scripts/bao-tim-kiem.py
