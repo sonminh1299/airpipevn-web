@@ -136,10 +136,10 @@ index 0000000..5293b81
 +</html>
 \ No newline at end of file
 diff --git a/sitemap.xml b/sitemap.xml
-index 70dbbac..fddaa1b 100644
+index 43af011..8c682f3 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -29,4 +29,5 @@
+@@ -30,4 +30,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
