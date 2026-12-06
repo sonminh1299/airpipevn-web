@@ -27,6 +27,7 @@ jobs:
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
           BEFORE: ${{ github.event.before }}
+          FORCE: ${{ contains(github.event.head_commit.message, '[bao-tim-kiem]') }}
         run: |
           pip install -q google-auth requests || true
           python3 .github/scripts/bao-tim-kiem.py

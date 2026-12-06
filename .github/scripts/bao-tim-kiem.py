@@ -28,7 +28,8 @@ if urls and keys:
         print('Canh bao IndexNow:', e)
 
 sa = os.environ.get('GSC_SA_JSON', '').strip()
-if urls and sa:
+force = os.environ.get('FORCE', '') == 'true'
+if (urls or force) and sa:
     try:
         from google.oauth2 import service_account
         from google.auth.transport.requests import Request
