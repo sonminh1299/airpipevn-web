@@ -1,6 +1,6 @@
 diff --git a/kien-thuc-duong-ong-khi-nito.html b/kien-thuc-duong-ong-khi-nito.html
 new file mode 100644
-index 0000000..56ae73f
+index 0000000..55b4d1e
 --- /dev/null
 +++ b/kien-thuc-duong-ong-khi-nito.html
 @@ -0,0 +1,126 @@
@@ -10,13 +10,13 @@ index 0000000..56ae73f
 +<meta charset="utf-8">
 +<meta name="viewport" content="width=device-width, initial-scale=1">
 +<title>Đường ống khí nitơ trong nhà máy: chọn ống, an toàn</title>
-+<meta name="description" content="Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén và an toàn ngạt khí khi rò nitơ trong phòng kín.">
++<meta name="description" content="Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén, an toàn ngạt khí khi rò trong phòng kín.">
 +<link rel="canonical" href="https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html">
 +<meta property="og:type" content="website">
 +<meta property="og:locale" content="vi_VN">
 +<meta property="og:site_name" content="Airpipe Việt Nam">
 +<meta property="og:title" content="Đường ống khí nitơ trong nhà máy: chọn ống, an toàn">
-+<meta property="og:description" content="Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén và an toàn ngạt khí khi rò nitơ trong phòng kín.">
++<meta property="og:description" content="Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén, an toàn ngạt khí khi rò trong phòng kín.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html">
 +<meta property="og:image" content="https://airpipevn.com/img/ct-ong-nhom-binh-chua-1000.webp">
 +<meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@ index 0000000..56ae73f
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261129b">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Đường ống khí nitơ trong nhà máy: chọn ống, áp lực và an toàn", "item": "https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Đường ống khí nitơ trong nhà máy: chọn ống, áp lực và an toàn", "description": "Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén và an toàn ngạt khí khi rò nitơ trong phòng kín.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-ong-nhom-binh-chua-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Đường ống khí nitơ trong nhà máy: chọn ống, áp lực và an toàn", "description": "Đường ống khí nitơ trong nhà máy: nguồn nitơ, chọn vật liệu ống, áp lực, phân biệt màu, chống nhầm với khí nén, an toàn ngạt khí khi rò trong phòng kín.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-ong-nhom-binh-chua-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống nhôm khí nén có dùng cho khí nitơ được không?", "acceptedAnswer": {"@type": "Answer", "text": "Hệ ống hợp kim nhôm AIRpipe được nhà sản xuất công bố dùng cho khí nén, chân không và khí trơ như nitơ, áp lực làm việc 16 bar (DN200: 13 bar). Đoạn áp cao hơn, ví dụ sau bộ tăng áp cho máy cắt laser, cần vật liệu có công bố áp lực tương ứng."}}, {"@type": "Question", "name": "Đường ống nitơ sơn màu gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nên dùng màu khác khí nén. Ống AIRpipe màu xanh lá thường dùng cho khí trơ. Ngoài màu, cần nhãn N2 và mũi tên chiều dòng dọc tuyến."}}, {"@type": "Question", "name": "Nitơ có độc không?", "acceptedAnswer": {"@type": "Answer", "text": "Nitơ không độc, nhưng khi nồng độ cao đẩy oxy ra khỏi không gian kín sẽ gây ngạt. Nitơ không màu, không mùi nên không cảm nhận được; cần thông gió và thiết bị đo oxy."}}, {"@type": "Question", "name": "Máy tạo nitơ cần khí nén thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Máy tạo nitơ PSA hoặc màng dùng khí nén làm đầu vào, cần khí sạch, khô theo yêu cầu của hãng máy. Vì vậy đường khí nén cấp cho máy tạo nitơ cũng phải có máy sấy và lọc phù hợp."}}, {"@type": "Question", "name": "Có cần thử kín đường ống nitơ không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Thử kín theo hồ sơ dự án và thổi sạch trước khi đưa vào dùng. Rò nitơ vừa tốn tiền vừa làm tăng rủi ro thiếu oxy trong phòng kín."}}]}</script>
 +</head>
 +<body>
@@ -66,7 +66,7 @@ index 0000000..56ae73f
 +<p>Máy tạo nitơ lấy khí nén làm nguyên liệu, nên chất lượng khí nén (dầu, nước, hạt) ảnh hưởng trực tiếp tới máy. Xem <a href="kien-thuc-loc-khi-nen.html">bộ lọc khí nén</a> và <a href="kien-thuc-diem-suong-may-say-khi-nen.html">máy sấy khí nén</a>.</p>
 +
 +<h2 id="ap">Áp suất và lưu lượng</h2>
-+<p>Phần lớn điểm dùng nitơ trong nhà máy làm việc ở áp suất tương tự khí nén. Riêng máy cắt laser sợi quang dùng nitơ áp cao hơn: Atlas Copco ghi thường cần 8 đến 20 bar tùy vật liệu và chiều dày, nhiều hệ dùng bộ tăng áp và bình chứa áp cao riêng.</p>
++<p>Phần lớn điểm dùng nitơ trong nhà máy làm việc ở áp suất tương tự khí nén. Riêng máy cắt laser sợi quang dùng nitơ áp cao hơn: tài liệu của các hãng thiết bị khí ghi thường cần khoảng 8 đến 20 bar tùy vật liệu và chiều dày, nhiều hệ dùng bộ tăng áp và bình chứa áp cao riêng.</p>
 +<p>Ống hợp kim nhôm AIRpipe làm việc 16 bar ở −20 đến +45 °C, 15 bar đến +80 °C, DN200 13 bar (catalogue 2025). Đoạn có áp lớn hơn mức này, ví dụ sau bộ tăng áp cho laser, phải dùng ống và phụ kiện có công bố áp lực tương ứng. Cỡ ống chọn theo lưu lượng và sụt áp như với khí nén: <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">chọn đường kính ống</a>.</p>
 +
 +<h2 id="vat-lieu">Chọn vật liệu ống nitơ</h2>
@@ -101,7 +101,7 @@ index 0000000..56ae73f
 +<li>Thử kín theo hồ sơ dự án; thổi sạch trước khi đưa vào dùng.</li>
 +<li>Bản vẽ hoàn công ghi rõ tuyến nitơ, tách bạch với tuyến khí nén.</li>
 +</ul>
-+<h2 id="nguon">Nguồn tham khảo</h2><ul class="small"><li><a href="https://www.csb.gov/hazards-of-nitrogen-asphyxiation" target="_blank" rel="nofollow noopener">U.S. Chemical Safety Board (CSB), Safety Bulletin: Hazards of Nitrogen Asphyxiation (2003)</a></li><li><a href="https://www.atlascopco.com/en-ly/compressors/industry-solutions/laser-cutting" target="_blank" rel="nofollow noopener">Atlas Copco, khí nén và nitơ cho cắt laser</a></li><li><a href="https://airpipevn.com/tai-lieu.html" target="_blank" rel="nofollow noopener">Catalogue ống hợp kim nhôm AIRpipe 2025</a></li></ul>
++<h2 id="nguon">Nguồn tham khảo</h2><ul class="small"><li><a href="https://www.csb.gov/hazards-of-nitrogen-asphyxiation" target="_blank" rel="nofollow noopener">U.S. Chemical Safety Board (CSB), Safety Bulletin: Hazards of Nitrogen Asphyxiation (2003)</a></li><li><a href="https://airpipevn.com/tai-lieu.html" target="_blank" rel="nofollow noopener">Catalogue ống hợp kim nhôm AIRpipe 2025</a></li></ul>
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
 +<div class="faq"><details><summary>Ống nhôm khí nén có dùng cho khí nitơ được không?</summary><p>Hệ ống hợp kim nhôm AIRpipe được nhà sản xuất công bố dùng cho khí nén, chân không và khí trơ như nitơ, áp lực làm việc 16 bar (DN200: 13 bar). Đoạn áp cao hơn, ví dụ sau bộ tăng áp cho máy cắt laser, cần vật liệu có công bố áp lực tương ứng.</p></details><details><summary>Đường ống nitơ sơn màu gì?</summary><p>Nên dùng màu khác khí nén. Ống AIRpipe màu xanh lá thường dùng cho khí trơ. Ngoài màu, cần nhãn N2 và mũi tên chiều dòng dọc tuyến.</p></details><details><summary>Nitơ có độc không?</summary><p>Nitơ không độc, nhưng khi nồng độ cao đẩy oxy ra khỏi không gian kín sẽ gây ngạt. Nitơ không màu, không mùi nên không cảm nhận được; cần thông gió và thiết bị đo oxy.</p></details><details><summary>Máy tạo nitơ cần khí nén thế nào?</summary><p>Máy tạo nitơ PSA hoặc màng dùng khí nén làm đầu vào, cần khí sạch, khô theo yêu cầu của hãng máy. Vì vậy đường khí nén cấp cho máy tạo nitơ cũng phải có máy sấy và lọc phù hợp.</p></details><details><summary>Có cần thử kín đường ống nitơ không?</summary><p>Có. Thử kín theo hồ sơ dự án và thổi sạch trước khi đưa vào dùng. Rò nitơ vừa tốn tiền vừa làm tăng rủi ro thiếu oxy trong phòng kín.</p></details></div>
 +

@@ -13,7 +13,7 @@ index 13d9253..2c5ee58 100644
  <h2 id="loi">Lỗi hay gặp ở hệ thống khí nén nhà máy</h2>
 diff --git a/kien-thuc-khi-nen-xuong-may.html b/kien-thuc-khi-nen-xuong-may.html
 new file mode 100644
-index 0000000..e37b59f
+index 0000000..421c833
 --- /dev/null
 +++ b/kien-thuc-khi-nen-xuong-may.html
 @@ -0,0 +1,129 @@
@@ -70,8 +70,8 @@ index 0000000..e37b59f
 +<tr><td>Hoàn thiện</td><td>Máy ép nhiệt, ép keo, in chuyển nhiệt; máy định hình</td></tr>
 +<tr><td>Chung</td><td>Súng thổi vệ sinh bụi chỉ, hệ thống treo chuyền, đóng gói</td></tr>
 +</tbody></table></div>
-+<p class="src">Tổng hợp từ tài liệu của chương trình SWITCH-Asia (EU) về khí nén trong nhà máy may và tài liệu ngành may của hãng máy nén ELGi.</p>
-+<p>Theo ELGi, nếu không có khí nén, máy phải dừng định kỳ để làm nguội điểm may và cắt chỉ thừa bằng tay. Điều đó cho thấy khí nén ở xưởng may không phải tiện ích phụ: thiếu áp hoặc khí bẩn là chuyền chậm lại ngay.</p>
++<p class="src">Tổng hợp từ tài liệu của chương trình SWITCH-Asia (EU) về khí nén trong nhà máy may và tài liệu kỹ thuật ngành may.</p>
++<p>Tài liệu ngành may ghi nhận: nếu không có khí nén, máy phải dừng định kỳ để làm nguội điểm may và cắt chỉ thừa bằng tay. Điều đó cho thấy khí nén ở xưởng may không phải tiện ích phụ: thiếu áp hoặc khí bẩn là chuyền chậm lại ngay.</p>
 +
 +<h2 id="chat-luong">Chất lượng khí: khô và sạch dầu</h2>
 +<ul>
@@ -117,7 +117,7 @@ index 0000000..e37b59f
 +
 +<h2 id="vat-lieu">Chọn ống cho xưởng may</h2>
 +<p>Ống thép mạ kẽm nối ren rẻ nhưng gỉ ở mối ren, cặn gỉ đi theo khí vào máy may tự động; mỗi lần đổi chuyền phải cắt, ren. Ống hợp kim nhôm không gỉ, lắp nguội không hàn không ren, thêm điểm lấy khí dễ và tháo lắp lại được khi bố trí lại xưởng. Xưởng có khu ẩm hoặc giặt có thể dùng ống inox cho khu đó. So sánh: <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">ống hợp kim nhôm hay ống mạ kẽm</a>.</p>
-+<h2 id="nguon">Nguồn tham khảo</h2><ul class="small"><li><a href="https://switch-asia.eu/site/assets/files/3850/3__air_system-en.pdf" target="_blank" rel="nofollow noopener">SWITCH-Asia (EU), tài liệu hệ thống khí nén cho ngành may</a></li><li><a href="https://elgi.com/in/?p=4565" target="_blank" rel="nofollow noopener">ELGi, vai trò của khí nén trong may mặc</a></li><li><a href="https://www.ingersollrand.com/en-gb/industries-and-application/textiles-ac/" target="_blank" rel="nofollow noopener">Ingersoll Rand, khí nén trong ngành dệt may</a></li></ul>
++<h2 id="nguon">Nguồn tham khảo</h2><ul class="small"><li><a href="https://switch-asia.eu/site/assets/files/3850/3__air_system-en.pdf" target="_blank" rel="nofollow noopener">SWITCH-Asia (EU), tài liệu hệ thống khí nén cho ngành may</a></li></ul>
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
 +<div class="faq"><details><summary>Xưởng may dùng khí nén để làm gì?</summary><p>Cho máy may tự động (cắt chỉ, hút chỉ, làm mát kim, nâng chân vịt), máy ép nhiệt, máy dập cúc, máy in pad, súng thổi bụi chỉ, hệ thống treo chuyền và các cơ cấu kẹp.</p></details><details><summary>Vì sao khí nén xưởng may cần sạch dầu?</summary><p>Hạt dầu theo khí thổi vào vải để lại vết ố khó tẩy, nhất là vải sáng màu. Nước ngưng cũng gây ố vải và gỉ chi tiết máy, nên cần máy sấy và lọc.</p></details><details><summary>Xưởng may nên dùng máy nén có dầu hay không dầu?</summary><p>Máy không dầu loại bỏ nguồn dầu từ buồng nén. Máy có dầu dùng được nếu có lọc tách dầu và lọc than hoạt tính đủ cấp tại điểm thổi vào sản phẩm và thay lõi đúng hạn.</p></details><details><summary>Bố trí đường ống khí nén cho chuyền may thế nào?</summary><p>Ống chính mạch vòng trên trần, mỗi chuyền một nhánh có van, lấy khí từ đỉnh ống chính, cuối nhánh có lọc và điều áp, điểm thấp có van xả nước.</p></details><details><summary>Đổi chuyền may có phải làm lại đường ống không?</summary><p>Với ống hợp kim nhôm, chỉ cần khoan và lắp thêm nối nhanh lấy khí lên ống chính, hoặc tháo nhánh cũ lắp sang vị trí mới, không cần cắt, hàn, ren.</p></details></div>
 +
