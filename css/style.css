@@ -965,6 +965,9 @@ h1,h2{text-wrap:balance}
 .vc-fig img{display:block;width:100%;height:auto}
 .vc-video{margin:0;border-radius:14px;overflow:hidden;background:var(--navy);box-shadow:0 30px 60px -40px var(--c-20-36-56-6)}
 .vc-video video{display:block;width:100%;height:auto;aspect-ratio:640/368}
+.vc-vids{display:flex;flex-direction:column}
+.vc-cap{margin:8px 2px 18px}
+.vc-vids .vc-cap:last-child{margin-bottom:0}
 
 /* ===== Thanh liên hệ dính trên trang sản phẩm ===== */
 .stickybar{position:fixed;left:0;right:0;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 10px 24px -18px var(--c-20-36-56-5);transform:translateY(-110%);visibility:hidden;transition:transform var(--dur-short) var(--ease-in),visibility 0s linear var(--dur-short)}
