@@ -62,4 +62,16 @@ for f in fl:
     except Exception as e:
         err += 1; print('LỖI', e)
     time.sleep(0.3)
+# file đã xóa khỏi git: xóa luôn trên hosting (chỉ khi đẩy theo thay đổi)
+before = os.environ.get('BEFORE', '')
+if os.environ.get('FULL') != '1' and before and set(before) != {'0'}:
+    gone = subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=D', before, 'HEAD'], text=True)
+    for f in [x for x in gone.split('\n') if x and not x.startswith(SKIP)]:
+        d, n = os.path.split(ROOT + f)
+        try:
+            t = call(urllib.parse.urlencode({'action': 'multiple', 'button': 'delete', 'path': d,
+                                             'select0': d + '/' + n}).encode(), 'application/x-www-form-urlencoded')
+            print('xoa', f, t[:60])
+        except Exception as e:
+            print('LỖI xóa', f, e)
 sys.exit(1 if err else 0)
