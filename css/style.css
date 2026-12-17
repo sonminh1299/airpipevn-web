@@ -1153,3 +1153,9 @@ footer.site .ffactory-2{margin-top:0;border-top:0;padding-top:0}
 .gal figure{margin:0;display:grid;gap:8px;align-content:start}
 .gal img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);background:var(--line)}
 .gal figcaption{color:var(--ink-2);font-size:.94em}
+
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;margin-bottom:24px}
+.calc h3{margin:0 0 16px}
+.calc .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.calc-out{margin-top:16px}
+@media (max-width:720px){.calc .grid{grid-template-columns:1fr}}
