@@ -1,0 +1,14 @@
+{
+  "_huong_dan": "Mỗi mục là 1 video chờ đăng YouTube. status: pending = chờ đăng, posted = đã đăng. File mp4 nằm cùng nhánh video-queue. Chỉ thêm video đã được Mr Minh Sơn duyệt nội dung.",
+  "items": [
+    {
+      "file": "04-ong-nhom-khi-nen.mp4",
+      "status": "posted",
+      "posted_at": "2026-12-18",
+      "url": "https://youtube.com/shorts/wYWak3RRPBw",
+      "title": "Ống nhôm khí nén AIRpipe – lắp không hàn, áp suất tới 16 bar #shorts",
+      "tags": ["ống nhôm khí nén","đường ống khí nén","ống khí nén nhà xưởng","AIRpipe","AIRpipe Việt Nam","ống nhôm AIRpipe","hệ thống khí nén"],
+      "ai_label": true
+    }
+  ]
+}
