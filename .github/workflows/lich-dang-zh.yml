@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: deploy-zh
+concurrency: deploy
 jobs:
   publish:
     runs-on: ubuntu-latest
