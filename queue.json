@@ -1,32 +1,252 @@
 {
-  "_huong_dan": "Mỗi mục là 1 video chờ đăng YouTube. status: pending = chờ đăng, posted = đã đăng. File mp4 nằm cùng nhánh video-queue. Chỉ thêm video đã được Mr Minh Sơn duyệt nội dung.",
-  "items": [
-    {
-      "file": "04-ong-nhom-khi-nen.mp4",
-      "status": "posted",
-      "posted_at": "2026-12-18",
-      "url": "https://youtube.com/shorts/wYWak3RRPBw",
-      "title": "Ống nhôm khí nén AIRpipe – lắp không hàn, áp suất tới 16 bar #shorts",
-      "tags": [
-        "ống nhôm khí nén",
-        "đường ống khí nén",
-        "ống khí nén nhà xưởng",
-        "AIRpipe",
-        "AIRpipe Việt Nam",
-        "ống nhôm AIRpipe",
-        "hệ thống khí nén"
-      ],
-      "ai_label": true
-    },
-    {
-      "file": "05-khach-tham-nha-may-airpipe.mp4",
-      "status": "posted",
-      "posted_at": "2026-12-18",
-      "url": "https://youtu.be/68BFq5kDWFQ",
-      "type": "video ngang",
-      "source": "Douyin 康帕斯 (7712423381613710634), them logo + Zalo/web",
-      "title": "Đoàn Chủ đầu tư & Tổng thầu Việt Nam thăm trụ sở và nhà máy AIRpipe",
-      "ai_label": false
-    }
-  ]
+ "_huong_dan": "Mỗi mục là 1 video chờ đăng YouTube. status: pending = chờ đăng, posted = đã đăng. File mp4 nằm cùng nhánh video-queue. Chỉ thêm video đã được Mr Minh Sơn duyệt nội dung.",
+ "items": [
+  {
+   "file": "04-ong-nhom-khi-nen.mp4",
+   "status": "posted",
+   "posted_at": "2026-12-18",
+   "url": "https://youtube.com/shorts/wYWak3RRPBw",
+   "title": "Ống nhôm khí nén AIRpipe – lắp không hàn, áp suất tới 16 bar #shorts",
+   "tags": [
+    "ống nhôm khí nén",
+    "đường ống khí nén",
+    "ống khí nén nhà xưởng",
+    "AIRpipe",
+    "AIRpipe Việt Nam",
+    "ống nhôm AIRpipe",
+    "hệ thống khí nén"
+   ],
+   "ai_label": true
+  },
+  {
+   "file": "05-khach-tham-nha-may-airpipe.mp4",
+   "status": "posted",
+   "posted_at": "2026-12-18",
+   "url": "https://youtu.be/68BFq5kDWFQ",
+   "type": "video ngang",
+   "source": "Douyin 康帕斯 (7712423381613710634), them logo + Zalo/web",
+   "title": "Đoàn Chủ đầu tư & Tổng thầu Việt Nam thăm trụ sở và nhà máy AIRpipe",
+   "ai_label": false
+  },
+  {
+   "file": "07-airpipe-comvac-asia-2026.mp4",
+   "status": "posted",
+   "posted_at": "2026-12-18",
+   "url": "https://youtu.be/ND540iPOOyc",
+   "source": "douyin 7704986262368832795",
+   "title": "AIRpipe tại ComVac Asia 2026 – Triển lãm máy nén khí Thượng Hải | Hệ ống khí nén AIRpipe",
+   "ai_label": false
+  }
+ ],
+ "douyin_channel": {
+  "name": "康帕斯股份 (AIRpipeGroup)",
+  "sec_uid": "MS4wLjABAAAAUlVrnEniZxx-4hoRwKFzbq-QRMBh50c0WBk0xxMofPgQDBlp7BE20KMLrlQS2vM2"
+ },
+ "douyin_queue": [
+  {
+   "id": "7271441101284822307",
+   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之Gardner Denver #铝合金管路   #铝合金管路系统   #压缩空气管路",
+   "status": "pending"
+  },
+  {
+   "id": "7259576082012147003",
+   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之开山 KAISHAN#铝合金管路  #铝合金管路系统  #压缩空气管路",
+   "status": "pending"
+  },
+  {
+   "id": "7176816630230453541",
+   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之寿力 SULLAIR#铝合金管道 #压缩空气管路 #空压机",
+   "status": "pending"
+  },
+  {
+   "id": "7155660089611816223",
+   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之KAESER#铝合金管 #铝合金管道 #压缩空气管路 ",
+   "status": "pending"
+  },
+  {
+   "id": "7158714279347178765",
+   "desc": "AIRpipe颇具科技感的展位设计让观众印象深刻。我们的创造力不仅仅体现在产品上，步履不停，创新不止！#展会 #压缩空气管道#铝合金管道   ",
+   "status": "pending"
+  },
+  {
+   "id": "7710178212923428130",
+   "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
+   "status": "pending"
+  },
+  {
+   "id": "7111258404592700685",
+   "desc": "掌握核心技术，引领行业健康、稳定发展，坚持高标准、高品质，为客户提供优质的产品和服务#康帕斯 #铝合金管 #桥架 ",
+   "status": "pending"
+  },
+  {
+   "id": "7199441611254779194",
+   "desc": "祝贺印度康帕斯第8届经销商会议圆满成功#铝合金管 #铝合金管道 #压缩空气管路",
+   "status": "pending"
+  },
+  {
+   "id": "7313856619924688162",
+   "desc": "专业”智”造|数字化分条线塑高效生产新格局！ #康帕斯   #管材管件  #不锈钢管材  #不锈钢管件  #智能制造",
+   "status": "pending"
+  },
+  {
+   "id": "7305216807864896809",
+   "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
+   "status": "pending"
+  },
+  {
+   "id": "7520050705743236371",
+   "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
+   "status": "pending"
+  },
+  {
+   "id": "7702009011968822528",
+   "desc": "给排水行业专家莅临康帕斯总部参观交流 #康帕斯  #第18届给水排水大会  #建筑给排水  #消防管道  #管道系统方案",
+   "status": "pending"
+  },
+  {
+   "id": "7706105636123184384",
+   "desc": "浙江· 宁波｜康帕斯赴约建筑给水排水2026设备展 深耕管路品质，聚焦管路长期可靠性。\\n#康帕斯  #建筑给排水  #消防管道  #设计院  #建筑学会",
+   "status": "pending"
+  },
+  {
+   "id": "7659699299982331187",
+   "desc": "深耕越南市场 8 年！ 客户团到访康帕斯总部开展消防管路全链路技术交流。#康帕斯 始终以本地工程需求为核心，推动产品与服务的持续优化。  #消防管道 #消防喷淋管",
+   "status": "pending"
+  },
+  {
+   "id": "7418898013348728101",
+   "desc": "超耐腐碳钢消防管路系统在实际项目中的应用 #康帕斯 #消防 #消防管道安装 #喷淋系统",
+   "status": "pending"
+  },
+  {
+   "id": "7520521529025727783",
+   "desc": "康帕斯超耐腐碳钢消防管 | 为26栋5层标准化厂房+2栋宿舍楼提供安全可靠的消防系统供水保障 #康帕斯 #消防 #消防安全 #喷淋 #安装现场",
+   "status": "pending"
+  },
+  {
+   "id": "7660434800758623503",
+   "desc": "NFPA 2026，LAS VEGAS 全球布局进阶｜康帕斯亮相美国顶级消防盛会，硬核管路方案适配北美严苛标准。\\n#消防管路  #消防喷淋管  #康帕斯",
+   "status": "pending"
+  },
+  {
+   "id": "7658158168647716131",
+   "desc": "康帕斯携创新管道方案，亮相全球消防行业顶流盛会。 #消防展 #消防管道 #消防喷淋管",
+   "status": "pending"
+  },
+  {
+   "id": "7488658804716932406",
+   "desc": "Hannover Messe 2025 | 欧洲康帕斯亮相德国汉诺威工业博览会 #汉诺威工业博览会 #康帕斯 #展会现场 #管材管件 #全球化",
+   "status": "pending"
+  },
+  {
+   "id": "7346543799943974178",
+   "desc": "AQUApipe在轨道交通中的应用 #康帕斯 #不锈钢管 #管件管材 #地铁 #轨道交通",
+   "status": "pending"
+  },
+  {
+   "id": "7359824106616851751",
+   "desc": "直击2024水协年会现场，康帕斯高光时刻精彩再现！#铝合金管路  #不锈钢管路  #定制管路  #管路系统",
+   "status": "pending"
+  },
+  {
+   "id": "7494568276308069686",
+   "desc": "2025中国水协年会 | 跟随康帕斯直击盛会现场 #康帕斯 #水务 #水协年会 #不锈钢管 #饮用水安全",
+   "status": "pending"
+  },
+  {
+   "id": "7108630980281240839",
+   "desc": "康帕斯股份入驻抖音啦！快来了解我们的一站式绿能工程服务吧！#康帕斯 #康帕斯股份 #康帕斯流体  ",
+   "status": "pending"
+  },
+  {
+   "id": "7109408000535694629",
+   "desc": "听说康帕斯的海外子公司火了，来了来了，有图有真相 #康帕斯硬实力 #康帕斯超级管道#康帕斯 ",
+   "status": "pending"
+  },
+  {
+   "id": "7701308171993845002",
+   "desc": "深耕十载·合势共进丨康帕斯美国子公司核心团队到访总部 #康帕斯#全球化布局 #消防管道  #海外业务 #不锈钢管",
+   "status": "pending"
+  },
+  {
+   "id": "7416299489478118665",
+   "desc": "重磅消息 | 国家级专精特新“小巨人”企业，康帕斯复核通过！#康帕斯 #国家级专精特新小巨人企业 #专精特新 #实力厂家",
+   "status": "pending"
+  },
+  {
+   "id": "7295304069671963954",
+   "desc": "智融在水 · 质潜于心，直击康帕斯珠海水展精彩瞬间\\n#展会现场 #康帕斯 #不锈钢管 #管件管材 #抱箍",
+   "status": "pending"
+  },
+  {
+   "id": "7700951261226536242",
+   "desc": "第18届建筑给水排水大会在宁波圆满落幕，康帕斯与行业专家共话技术发展\\n#建筑给排水  #消防管道  #设计院  #给排水  #消防管道安装",
+   "status": "pending"
+  },
+  {
+   "id": "7629354539104205745",
+   "desc": "诚邀莅临，共话城镇给排水优质发展 #康帕斯 #不锈钢管 #展会现场 #供水排水 #消防管道",
+   "status": "pending"
+  },
+  {
+   "id": "7473807670265269516",
+   "desc": "管通百业 · 热传万家 | 跟随康帕斯直击中国供热展ISH China & CIHE现场 #康帕斯 #中国供热展 #展会现场 #管材管件",
+   "status": "pending"
+  },
+  {
+   "id": "7370126121947483418",
+   "desc": "展会速递 | 康帕斯亮相ISH中国供热展 #康帕斯 #暖通工程 #展会现场 #超耐腐碳钢",
+   "status": "pending"
+  },
+  {
+   "id": "7703489477133536538",
+   "desc": "陕西·西安丨康帕斯亮相第28届燃气供热展 以可靠燃气输送管路解决方案，守护城市燃气输送安全。\\n#康帕斯#西安燃气展#燃气管路#不锈钢燃气管 #碳钢燃气管",
+   "status": "pending"
+  },
+  {
+   "id": "7509422495200447798",
+   "desc": "WGC · 2025 - 世界燃气大会 | 跟随康帕斯直击盛会现场，用技术保障燃气系统安全运行 #康帕斯 #燃气 #世界燃气大会 #管材管件",
+   "status": "pending"
+  },
+  {
+   "id": "7582506777422515513",
+   "desc": "第27届燃气供热展 | 跟随康帕斯直击盛会现场#康帕斯 #燃气 #第二十七届燃气供热展 #管材管件",
+   "status": "pending"
+  },
+  {
+   "id": "7431128399160118528",
+   "desc": "展会速递 | 创新驱动新质发展 （康帕斯2024年中国国际燃气展览会精彩回顾）#康帕斯 #燃气 #展会现场 #超耐腐碳钢 #不锈钢",
+   "status": "pending"
+  },
+  {
+   "id": "7229593552236334396",
+   "desc": "展会直击！ 康帕斯携卡压系列管路产品亮相中国国际燃气、供热技术与设备展览会#燃气管道 #燃气",
+   "status": "pending"
+  },
+  {
+   "id": "7370125577228979483",
+   "desc": "展会速递 | 康帕斯四川燃协年会精彩回顾 #康帕斯 #四川燃气 #展会现场 #超耐腐碳钢",
+   "status": "pending"
+  },
+  {
+   "id": "7345752306891181339",
+   "desc": "印度康帕斯第九届经销商大会 | 志合心连，携手共进！ #康帕斯 #经销商合作 #印度 #海外",
+   "status": "pending"
+  },
+  {
+   "id": "7457489035519462697",
+   "desc": "乘势而上踏新征，实干创新赢未来 | 康帕斯2024年度销售大会圆满举行！#康帕斯 #年终总结 #会议记录 #2024",
+   "status": "pending"
+  },
+  {
+   "id": "7325764463984954675",
+   "desc": "服务为先 · 点滴为您 | 康帕斯23年年度销售大会圆满举行 #康帕斯 #总结会 #团队力量",
+   "status": "pending"
+  }
+ ],
+ "douyin_done": [
+  "7712423381613710634",
+  "7704986262368832795"
+ ],
+ "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan."
 }
