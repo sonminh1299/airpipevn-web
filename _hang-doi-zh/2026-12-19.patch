@@ -1,0 +1,444 @@
+diff --git a/zh/404.html b/zh/404.html
+index b6254c3..24552a2 100644
+--- a/zh/404.html
++++ b/zh/404.html
+@@ -30,7 +30,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><h1>页面不存在</h1><p class="lead">您访问的页面已移动或不存在。</p><p><a class="btn btn-primary" href="/index.html">返回首页</a> <a class="btn btn-ghost" href="/quote.html">提交询价</a></p></div></div></section>
+@@ -41,7 +41,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/about.html b/zh/about.html
+index 55e94ab..c15c594 100644
+--- a/zh/about.html
++++ b/zh/about.html
+@@ -32,7 +32,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html" aria-current="page">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html" aria-current="page">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero"><div class="wrap">
+@@ -68,7 +68,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/aluminum-air-pipe-sizing.html b/zh/aluminum-air-pipe-sizing.html
+new file mode 100644
+index 0000000..4b93702
+--- /dev/null
++++ b/zh/aluminum-air-pipe-sizing.html
+@@ -0,0 +1,88 @@
++<!DOCTYPE html>
++<html lang="zh-Hans">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>压缩空气铝合金管道管径怎么选：流量×长度速查表 | AIRpipe</title>
++<meta name="description" content="压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。">
++<link rel="canonical" href="https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html">
++<meta property="og:type" content="article">
++<meta property="og:locale" content="zh_CN">
++<meta property="og:site_name" content="AIRpipe 越南工业管道">
++<meta property="og:title" content="压缩空气铝合金管道管径怎么选：流量×长度速查表 | AIRpipe">
++<meta property="og:description" content="压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。">
++<meta property="og:url" content="https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html">
++<meta property="og:image" content="https://airpipecongnghiep.com/img/khi-nen-nha-xuong-1258.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="stylesheet" href="css/style.css">
++<link rel="stylesheet" href="css/zh.css">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://airpipecongnghiep.com/knowledge.html"}, {"@type": "ListItem", "position": 3, "name": "压缩空气铝合金管道管径怎么选：流量×长度速查表", "item": "https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "压缩空气铝合金管道管径怎么选：流量×长度速查表", "description": "压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。", "inLanguage": "zh-Hans", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Person", "name": "Minh Sơn", "jobTitle": "项目部经理"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam"}, "mainEntityOfPage": "https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html", "image": "https://airpipecongnghiep.com/img/khi-nen-nha-xuong-1258.webp"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "空压机 10 m³/min、管路 150 m，选多大的铝管？", "acceptedAnswer": {"@type": "Answer", "text": "10 m³/min 约等于 600 Nm³/h，在表中位于 500 和 1,000 之间，取 1,000 一行；150 m 一列对应 DN63。"}}, {"@type": "Question", "name": "为什么表格要求环形管网？", "acceptedAnswer": {"@type": "Answer", "text": "环形管网从两个方向供气，同样管径下压降更小。枝状管网建议在表格结果上放大一级。"}}, {"@type": "Question", "name": "8 bar 以外的压力能用这张表吗？", "acceptedAnswer": {"@type": "Answer", "text": "可作初步估算。工作压力较低时，同样流量需要更大的管径。精确选型请发送空压机参数和平面图给我们核算。"}}, {"@type": "Question", "name": "DN63 和 DN50 之间连接要注意什么？", "acceptedAnswer": {"@type": "Answer", "text": "DN50 及以下为快插接头，DN63 及以上为卡箍（coupling），两者之间用对应的异径管件，材料清单里要单独列出。"}}, {"@type": "Question", "name": "可以帮忙按图纸选型吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。发送平面图、空压机型号和用气点位置，我们按目录核算管径并列出材料清单。电话、微信：+84 399 926 695（越南籍工程师接听）。"}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">跳到正文</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货 · <a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi">Tiếng Việt</a></span>
++<span class="contact"><a href="tel:+84399926695">+84 399 926 695</a><em class="kisu">越南籍工程师接听</em><a href="https://zalo.me/0399926695">Zalo</a><span class="wx">微信 +84 399 926 695</span><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="knowledge.html">技术文章</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">压缩空气铝合金管道管径怎么选：流量×长度速查表</span></nav><span class="kicker">选型 · 铝合金管道</span><h1>压缩空气铝合金管道管径怎么选：流量×长度速查表</h1><p class="lead">铝合金压缩空气管道的管径，由两个数决定：空压机总流量（Nm³/h）和主管路长度（m）。在下表中找到流量所在行、长度所在列，交叉处就是建议管径。例如 1,000 Nm³/h、主管 500 m，选 DN63。</p><p class="small muted">作者：Mr. Minh Sơn，Công ty TNHH Airpipe Việt Nam 项目部经理 · 发布：2026-12-19</p><div class="cta"><a class="btn btn-primary" href="quote.html">发送图纸询价</a><a class="btn btn-ghost" href="aluminum-pipe.html">铝合金管道规格</a></div></div></div></section>
++<section class="section"><div class="wrap">
++<div class="sec-head"><div><span class="kicker">速查表</span><h2>按流量和长度选管径</h2></div><p>表格条件：环形管网，工作压力 8 bar，总压降约 0.4 bar。长度指从空压机房到最远用气点的主管长度。</p></div>
++<div class="table-wrap"><table class="t"><thead><tr><th>流量 (Nm³/h)</th><th>50 m</th><th>150 m</th><th>500 m</th><th>1,000 m</th><th>2,000 m</th></tr></thead><tbody><tr><td>10</td><td>DN20</td><td>DN20</td><td>DN20</td><td>DN20</td><td>DN25</td></tr><tr><td>50</td><td>DN20</td><td>DN25</td><td>DN25</td><td>DN40</td><td>DN40</td></tr><tr><td>100</td><td>DN25</td><td>DN25</td><td>DN40</td><td>DN40</td><td>DN50</td></tr><tr><td>250</td><td>DN40</td><td>DN40</td><td>DN50</td><td>DN50</td><td>DN50</td></tr><tr><td>500</td><td>DN40</td><td>DN50</td><td>DN63</td><td>DN63</td><td>DN63</td></tr><tr><td>1,000</td><td>DN50</td><td>DN63</td><td>DN63</td><td>DN80</td><td>DN100</td></tr><tr><td>1,500</td><td>DN50</td><td>DN63</td><td>DN80</td><td>DN100</td><td>DN100</td></tr><tr><td>2,000</td><td>DN63</td><td>DN80</td><td>DN100</td><td>DN100</td><td>DN150</td></tr><tr><td>3,000</td><td>DN80</td><td>DN80</td><td>DN100</td><td>DN150</td><td>DN150</td></tr><tr><td>5,000</td><td>DN80</td><td>DN100</td><td>DN150</td><td>DN150</td><td>DN150</td></tr><tr><td>8,000</td><td>DN200</td><td>DN200</td><td>DN200</td><td>DN200</td><td>DN200</td></tr></tbody></table></div>
++<p class="src small muted">数据来源：AIRpipe 铝合金管道目录 2025。</p>
++</div></section>
++<section class="section alt"><div class="wrap two even">
++<div class="prose"><span class="kicker">第一步</span><h2>先把流量算对</h2>
++<ul><li>空压机铭牌上的排气量通常是 m³/min，乘以 60 得到 m³/h。例如 10 m³/min ≈ 600 m³/h。</li>
++<li>多台空压机并联时，按同时运行的台数相加；备用机不计入。</li>
++<li>预计两三年内扩产的，按扩产后的流量选主管，支管按现有设备选。</li>
++<li>表中流量为标准状态（Nm³/h）。手头只有设备用气量时，把各设备耗气量相加，再乘以同时使用系数。</li></ul></div>
++<div class="prose"><span class="kicker">第二步</span><h2>长度怎么量</h2>
++<ul><li>环形管网：取空压机房到最远用气点沿管路的距离，而不是整圈周长。</li>
++<li>枝状管网：取最长一条路径，压降会比环形大，建议在表中结果上再放大一级。</li>
++<li>弯头、三通、阀门会增加阻力；管件很多的车间，长度按实际的 1.3–1.5 倍估算。</li>
++<li>结果落在两列之间时，取较长的一列。</li></ul></div>
++</div></section>
++<section class="section"><div class="wrap">
++<div class="sec-head"><div><span class="kicker">规格</span><h2>各管径的外径、内径和连接方式</h2></div><p>DN50 及以下用快插接头，DN63 及以上用卡箍（coupling）。管径跨越这条分界时，需要相应的异径管件。</p></div>
++<div class="table-wrap"><table class="t"><thead><tr><th>规格</th><th>外径 (mm)</th><th>内径 (mm)</th><th>连接方式</th></tr></thead><tbody><tr><td>DN20</td><td>19.7</td><td>17.5</td><td>快插接头</td></tr><tr><td>DN25</td><td>24.7</td><td>22.5</td><td>快插接头</td></tr><tr><td>DN40</td><td>39.7</td><td>36.5</td><td>快插接头</td></tr><tr><td>DN50</td><td>49.3</td><td>45.7</td><td>快插接头</td></tr><tr><td>DN63</td><td>67.0</td><td>63.0</td><td>卡箍（coupling）</td></tr><tr><td>DN80</td><td>84.4</td><td>80.0</td><td>卡箍（coupling）</td></tr><tr><td>DN100</td><td>101.8</td><td>96.8</td><td>卡箍（coupling）</td></tr><tr><td>DN150</td><td>153.0</td><td>147.5</td><td>卡箍（coupling）</td></tr><tr><td>DN200</td><td>204.2</td><td>197.8</td><td>卡箍（coupling）</td></tr></tbody></table></div>
++<p class="src small muted">数据来源：AIRpipe 铝合金管道目录 2025。</p>
++</div></section>
++<section class="section alt"><div class="wrap two">
++<div><span class="kicker">常见错误</span><h2>选型时最常见的四个错误</h2></div>
++<div class="prose"><ol><li><b>主管按现有设备选。</b>新厂第二期上线后主管偏小，末端压力不足，只能加大空压机出口压力，耗电增加。</li>
++<li><b>支管和主管同径。</b>支管按单台设备用气量选即可，过粗只增加成本。</li>
++<li><b>忽略最远点。</b>按平均距离选管，远端设备压力不够。</li>
++<li><b>用国内图纸直接换品牌。</b>不同品牌铝管的外径不同，管件一般不能混用，换成 AIRpipe 时要按本表核对外径。</li></ol></div>
++</div></section>
++<section class="section"><div class="wrap two"><div><span class="kicker">常见问题</span><h2>常见问题</h2></div><div class="faq"><details><summary>空压机 10 m³/min、管路 150 m，选多大的铝管？</summary><p>10 m³/min 约等于 600 Nm³/h，在表中位于 500 和 1,000 之间，取 1,000 一行；150 m 一列对应 DN63。</p></details><details><summary>为什么表格要求环形管网？</summary><p>环形管网从两个方向供气，同样管径下压降更小。枝状管网建议在表格结果上放大一级。</p></details><details><summary>8 bar 以外的压力能用这张表吗？</summary><p>可作初步估算。工作压力较低时，同样流量需要更大的管径。精确选型请发送空压机参数和平面图给我们核算。</p></details><details><summary>DN63 和 DN50 之间连接要注意什么？</summary><p>DN50 及以下为快插接头，DN63 及以上为卡箍（coupling），两者之间用对应的异径管件，材料清单里要单独列出。</p></details><details><summary>可以帮忙按图纸选型吗？</summary><p>可以。发送平面图、空压机型号和用气点位置，我们按目录核算管径并列出材料清单。电话、微信：+84 399 926 695（<em class="kisu">越南籍工程师接听</em>）。</p></details></div></div></section>
++<section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="kicker">相关阅读</span><h2>相关页面</h2></div></div><ul class="plist"><li><a href="aluminum-pipe.html"><b>铝合金压缩空气管道规格</b></a></li><li><a href="compressed-air-system.html"><b>越南工厂压缩空气管网方案</b></a></li></ul></div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
++<div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
++<div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
++</div>
++<div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
++</div></footer>
++<nav class="mbar" aria-label="快速联系"><a href="tel:+84399926695">电话</a><a href="https://zalo.me/0399926695">Zalo</a><a href="quote.html">询价</a></nav>
++<script src="js/main-zh.js" defer></script>
++</body>
++</html>
+diff --git a/zh/aluminum-pipe.html b/zh/aluminum-pipe.html
+index 757aa0f..d5ad828 100644
+--- a/zh/aluminum-pipe.html
++++ b/zh/aluminum-pipe.html
+@@ -33,7 +33,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero"><div class="wrap">
+@@ -95,7 +95,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/compressed-air-system.html b/zh/compressed-air-system.html
+index 976bb7e..095c9ec 100644
+--- a/zh/compressed-air-system.html
++++ b/zh/compressed-air-system.html
+@@ -33,7 +33,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero"><div class="wrap">
+@@ -91,7 +91,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/downloads.html b/zh/downloads.html
+index 520c624..6ad50d2 100644
+--- a/zh/downloads.html
++++ b/zh/downloads.html
+@@ -32,7 +32,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html" aria-current="page">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html" aria-current="page">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">资料下载</span></nav><h1>技术资料下载</h1><p class="lead">产品目录、测试结果和施工指南。带下载按钮的为可公开资料；其他资料在项目材料报审时按需提供。</p></div></div></section>
+@@ -74,7 +74,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/index.html b/zh/index.html
+index 2498889..7629ed1 100644
+--- a/zh/index.html
++++ b/zh/index.html
+@@ -32,7 +32,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="hero2"><div class="wrap hero2-grid">
+@@ -122,7 +122,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/knowledge.html b/zh/knowledge.html
+new file mode 100644
+index 0000000..e933d84
+--- /dev/null
++++ b/zh/knowledge.html
+@@ -0,0 +1,56 @@
++<!DOCTYPE html>
++<html lang="zh-Hans">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>铝合金压缩空气管道技术文章：选型、安装、算量 | AIRpipe 越南</title>
++<meta name="description" content="铝合金压缩空气管道技术文章：管径选型、安装步骤、管件清单、BOQ 算量、管网设计与改造，适用于在越南建厂的工厂。">
++<link rel="canonical" href="https://airpipecongnghiep.com/knowledge.html">
++<meta property="og:type" content="website">
++<meta property="og:locale" content="zh_CN">
++<meta property="og:site_name" content="AIRpipe 越南工业管道">
++<meta property="og:title" content="铝合金压缩空气管道技术文章：选型、安装、算量 | AIRpipe 越南">
++<meta property="og:description" content="铝合金压缩空气管道技术文章：管径选型、安装步骤、管件清单、BOQ 算量、管网设计与改造，适用于在越南建厂的工厂。">
++<meta property="og:url" content="https://airpipecongnghiep.com/knowledge.html">
++<meta property="og:image" content="https://airpipecongnghiep.com/img/nha-may-airpipe-1192.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="stylesheet" href="css/style.css">
++<link rel="stylesheet" href="css/zh.css">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "关于我们", "item": "https://airpipecongnghiep.com/about.html"}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">跳到正文</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货 · <a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi">Tiếng Việt</a></span>
++<span class="contact"><a href="tel:+84399926695">+84 399 926 695</a><em class="kisu">越南籍工程师接听</em><a href="https://zalo.me/0399926695">Zalo</a><span class="wx">微信 +84 399 926 695</span><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">技术文章</span></nav><h1>铝合金压缩空气管道技术文章</h1><p class="lead">压缩空气管道选型、安装、算量与改造：写给在越南建厂的中资企业工程和采购人员。</p></div></div></section>
++<section class="section"><div class="wrap"><div class="apps"><article class="app"><h3><a href="aluminum-air-pipe-sizing.html">压缩空气铝合金管道管径怎么选：流量×长度速查表</a></h3><p>压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。</p><p class="small muted">2026-12-19</p></article></div></div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
++<div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
++<div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
++</div>
++<div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
++</div></footer>
++<nav class="mbar" aria-label="快速联系"><a href="tel:+84399926695">电话</a><a href="https://zalo.me/0399926695">Zalo</a><a href="quote.html">询价</a></nav>
++<script src="js/main-zh.js" defer></script>
++</body>
++</html>
+diff --git a/zh/privacy.html b/zh/privacy.html
+index 4ee00d6..0ef4711 100644
+--- a/zh/privacy.html
++++ b/zh/privacy.html
+@@ -32,7 +32,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">隐私政策</span></nav><h1>隐私政策</h1></div></div></section>
+@@ -50,7 +50,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/projects.html b/zh/projects.html
+index 971a691..1371863 100644
+--- a/zh/projects.html
++++ b/zh/projects.html
+@@ -58,7 +58,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/quote.html b/zh/quote.html
+index 50187e4..4642a78 100644
+--- a/zh/quote.html
++++ b/zh/quote.html
+@@ -32,7 +32,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">询价</span></nav><h1>项目询价</h1><p class="lead">三步：联系方式、项目与系统、可选的技术参数。附上图纸或 BOQ 可获得更准确的报价。可用中文填写。</p></div></div></section>
+@@ -83,7 +83,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/sitemap.xml b/zh/sitemap.xml
+index 4f3acfe..3bc4c8d 100644
+--- a/zh/sitemap.xml
++++ b/zh/sitemap.xml
+@@ -11,4 +11,6 @@
+   <url><loc>https://airpipecongnghiep.com/downloads.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+   <url><loc>https://airpipecongnghiep.com/about.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+   <url><loc>https://airpipecongnghiep.com/privacy.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
++  <url><loc>https://airpipecongnghiep.com/knowledge.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
++  <url><loc>https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+ </urlset>
+diff --git a/zh/stainless-pipe.html b/zh/stainless-pipe.html
+index 0ed7f5e..7a7154d 100644
+--- a/zh/stainless-pipe.html
++++ b/zh/stainless-pipe.html
+@@ -33,7 +33,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero"><div class="wrap">
+@@ -86,7 +86,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/steel-pipe.html b/zh/steel-pipe.html
+index 0e21dfc..0346d59 100644
+--- a/zh/steel-pipe.html
++++ b/zh/steel-pipe.html
+@@ -33,7 +33,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero"><div class="wrap">
+@@ -74,7 +74,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/thanks.html b/zh/thanks.html
+index 39afe7d..b4c0e2f 100644
+--- a/zh/thanks.html
++++ b/zh/thanks.html
+@@ -30,7 +30,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><h1>已收到您的询价</h1><p class="lead">我们会在工作时间内回复。如需尽快处理，请拨打 <a href="tel:+84399926695">+84 399 926 695</a>（<em class="kisu">越南籍工程师接听</em>）或发送邮件至 <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a>。</p><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><p><a class="btn btn-primary" href="index.html">返回首页</a></p></div></div></section>
+@@ -41,7 +41,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
+diff --git a/zh/vietnam-sourcing-guide.html b/zh/vietnam-sourcing-guide.html
+index 1427019..62af897 100644
+--- a/zh/vietnam-sourcing-guide.html
++++ b/zh/vietnam-sourcing-guide.html
+@@ -31,7 +31,7 @@
+ <header class="site"><div class="wrap">
+ <a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+-<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">越南建厂管道采购指南</span></nav><span class="kicker">指南</span><h1>在越南建厂：工业管道采购指南</h1><p class="lead">写给在越南新建或扩建工厂的中资企业采购、工程和设备负责人：从国内图纸到越南工地，管道采购要走哪几步、需要准备什么、常见在哪里出问题。</p></div></div></section>
+@@ -83,7 +83,7 @@
+ <div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
+ <p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
+ <div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
+-<div><h4>信息</h4><ul><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
+ <div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
+ </div>
+ <div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
