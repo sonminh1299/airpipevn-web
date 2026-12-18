@@ -1,0 +1,25 @@
+name: Dang len hosting airpipecongnghiep.com (tieng Trung)
+on:
+  push:
+    branches: [main]
+    paths: ['zh/**']
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Day lai toan bo file zh/ (1) hay chi file thay doi (0)'
+        default: '0'
+concurrency: deploy-zh
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Day file zh/ len airpipecongnghiep.com
+        env:
+          DA_USER_ZH: ${{ secrets.DA_USER_ZH }}
+          DA_KEY_ZH: ${{ secrets.DA_KEY_ZH }}
+          BEFORE: ${{ github.event.before }}
+          FULL: ${{ github.event.inputs.full }}
+        run: python3 .github/scripts/deploy-zh.py

@@ -1,0 +1,15 @@
+/* Bản tiếng Trung: dùng font hệ thống có chữ Hán, không tải Google Fonts */
+:root{
+  --head:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,sans-serif;
+  --body:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,sans-serif;
+}
+html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3{letter-spacing:0}
+html[lang="zh-Hans"] body{line-height:1.75}
+.kisu{font-style:normal;font-size:12px;font-weight:600;background:#e8f1fb;color:#0b5ea8;border-radius:999px;padding:2px 9px;margin:0 8px;white-space:nowrap}
+.on-dark .kisu,footer.site .kisu{background:rgba(255,255,255,.14);color:#fff}
+.topbar a.lang{margin-left:6px;text-decoration:underline}
+.topbar .wx{margin:0 8px;white-space:nowrap}
+.wxqr{margin:0 0 12px;display:inline-block;background:#fff;padding:8px 8px 6px;border-radius:10px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.wxqr img{display:block;width:132px;height:132px}
+.wxqr figcaption{color:#142438;font-size:12px;margin-top:4px;font-weight:600}
+.cta-band .acts{flex-wrap:wrap;align-items:center}
