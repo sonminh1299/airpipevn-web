@@ -248,5 +248,36 @@
   "7712423381613710634",
   "7704986262368832795"
  ],
- "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan."
+ "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
+ "lich": {
+  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai.",
+  "next_type": "reel"
+ },
+ "reels": [
+  {
+   "spec": "tools/reels/specs/r02-thay-ong-thep-ma-kem.json",
+   "status": "cho_duyet",
+   "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
+   "file_tiktok": "reel-r02-thay-ong-thep-ma-kem-TIKTOK.mp4",
+   "voice": "tools/reels/specs/r02-adam.wav",
+   "note": "Gửi anh Sơn xem 18/12 tối"
+  },
+  {
+   "spec": "tools/reels/specs/r03-chon-co-ong.json",
+   "status": "pending"
+  },
+  {
+   "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
+   "status": "pending"
+  },
+  {
+   "spec": "tools/reels/specs/r06-nha-may-airpipe.json",
+   "status": "pending"
+  },
+  {
+   "spec": "tools/reels/specs/r05-hang-san-kho.json",
+   "status": "cho_anh",
+   "note": "Ảnh kho hiện có là ống thép (màu bạc), không dùng cho reels ống nhôm. Chờ anh Sơn gửi ảnh kho ống nhôm (ống xanh)."
+  }
+ ]
 }
