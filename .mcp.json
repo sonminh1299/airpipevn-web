@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cad-boc-tach": {
+      "command": "python3",
+      "args": ["tools/cad-mcp/server.py"]
+    }
+  }
+}
