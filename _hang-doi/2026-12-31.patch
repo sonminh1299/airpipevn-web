@@ -1,5 +1,5 @@
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 8172887..1fa4169 100644
+index bf52906..6f7af44 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -100,7 +100,7 @@
@@ -13,7 +13,7 @@ index 8172887..1fa4169 100644
  <li><b>Dệt may, da giày</b>: máy may, máy ép, súng bắn đinh. Xem <a href="kien-thuc-khi-nen-xuong-may.html">khí nén cho xưởng may</a>.</li>
 diff --git a/kien-thuc-khi-nen-xuong-co-khi-gara.html b/kien-thuc-khi-nen-xuong-co-khi-gara.html
 new file mode 100644
-index 0000000..76edfa1
+index 0000000..a06f856
 --- /dev/null
 +++ b/kien-thuc-khi-nen-xuong-co-khi-gara.html
 @@ -0,0 +1,125 @@
@@ -31,7 +31,7 @@ index 0000000..76edfa1
 +<meta property="og:title" content="Đường ống khí nén cho xưởng cơ khí, gara ô tô">
 +<meta property="og:description" content="Đường ống khí nén cho xưởng cơ khí, gara ô tô: dụng cụ dùng khí, mạch vòng quanh xưởng, nhánh từng khoang, cụm lọc điều áp, khí riêng cho phòng sơn.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html">
-+<meta property="og:image" content="https://airpipevn.com/img/airpipe-ong-nhom-diem-lay-khi.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-xuong-lap-rap-xe-tai.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -43,7 +43,7 @@ index 0000000..76edfa1
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: bố trí và chọn ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: bố trí và chọn ống", "description": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: dụng cụ dùng khí, mạch vòng quanh xưởng, nhánh từng khoang, cụm lọc điều áp, khí riêng cho phòng sơn.", "inLanguage": "vi", "image": "https://airpipevn.com/img/airpipe-ong-nhom-diem-lay-khi.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: bố trí và chọn ống", "description": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: dụng cụ dùng khí, mạch vòng quanh xưởng, nhánh từng khoang, cụm lọc điều áp, khí riêng cho phòng sơn.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-xuong-lap-rap-xe-tai.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gara ô tô nên bố trí đường ống khí nén thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống chính mạch vòng quanh tường trên tầm đầu người, mỗi khoang một nhánh thả xuống lấy khí từ đỉnh ống chính, có van, lọc, điều áp và cuộn dây khí; phòng sơn có nhánh và lọc riêng."}}, {"@type": "Question", "name": "Dụng cụ khí nén yếu thì có nên tăng áp máy nén không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên kiểm tra trước cỡ ống chính, độ dài và cỡ dây hơi, số khớp nối và rò rỉ. Tăng áp máy nén chỉ che lỗi và làm tốn điện thêm."}}, {"@type": "Question", "name": "Phòng sơn cần khí nén thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khí khô, sạch dầu và hạt rắn: có máy sấy, lọc tinh, lọc than hoạt tính khi máy nén có dầu, không dùng bộ tra dầu trên nhánh súng sơn."}}, {"@type": "Question", "name": "Súng thổi vệ sinh dùng áp bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "OSHA yêu cầu khí nén dùng để vệ sinh phải giảm xuống dưới 30 psi (khoảng 2 bar), có bảo vệ chống phoi và kính bảo hộ. Không thổi khí vào người."}}, {"@type": "Question", "name": "Ống khí nén cho gara nên dùng loại nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống hợp kim nhôm không gỉ, lắp nguội và dễ thêm điểm lấy khí. Tránh ống nhựa PPR, PVC cho ống chính và hạn chế ống thép mạ kẽm cho nhánh phòng sơn."}}]}</script>
 +</head>
 +<body>
@@ -81,7 +81,7 @@ index 0000000..76edfa1
 +<li><b>Nhánh riêng cho phòng sơn</b>, có lọc riêng.</li>
 +</ul>
 +<p>Mạch vòng giúp áp ở khoang xa phòng máy gần bằng khoang gần: <a href="kien-thuc-mach-vong-khi-nen.html">mạch vòng khí nén</a>.</p>
-+<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/airpipe-ong-nhom-diem-lay-khi.webp" width="402" height="302" alt="Bảng lấy khí cuối nhánh với ống nhôm khí nén AIRpipe, van và cuộn dây khí" loading="lazy" decoding="async"><figcaption class="small muted">Điểm lấy khí cuối nhánh: van và cuộn dây khí.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-nha-xuong-lon.webp" width="402" height="302" alt="Mạng ống hợp kim nhôm AIRpipe trên cao trong nhà xưởng lớn" loading="lazy" decoding="async"><figcaption class="small muted">Ống chính đi trên cao.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-co-lon-kho-hang.webp" width="379" height="284" alt="Ống nhôm khí nén AIRpipe cỡ lớn chuyển hướng bằng co trên cao trong kho hàng" loading="lazy" decoding="async"><figcaption class="small muted">Chuyển hướng bằng co, giữ tiết diện.</figcaption></figure></div><p class="src">Ảnh: catalogue AIRpipe 2025.</p>
++<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/ap-xuong-lap-rap-xe-tai.webp" width="480" height="360" alt="Xưởng lắp ráp xe tải với đường ống khí nén trên cao" loading="lazy" decoding="async"><figcaption class="small muted">Xưởng lắp ráp: ống chính đi trên cao.</figcaption></figure><figure><img src="img/ap-xuong-than-vo-o-to.webp" width="480" height="360" alt="Xưởng thân vỏ ô tô có đường ống khí nén dọc khung nhà" loading="lazy" decoding="async"><figcaption class="small muted">Ống đi theo khung nhà xưởng.</figcaption></figure><figure><img src="img/ap-xuong-co-khi-may-nen.webp" width="480" height="360" alt="Ống khí nén hợp kim nhôm màu xanh nối từ máy nén trong xưởng cơ khí" loading="lazy" decoding="async"><figcaption class="small muted">Ống ra từ máy nén, có van cô lập.</figcaption></figure></div><p class="src">Ảnh: công trình tham khảo trong tài liệu hãng AIRpipe.</p>
 +<h2 id="diem-dung">Cụm thiết bị tại điểm dùng</h2>
 +<ol>
 +<li>Van khóa đầu nhánh.</li>
@@ -144,7 +144,7 @@ index 0000000..76edfa1
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index b55aedd..1a4577d 100644
+index 9abd67e..9997119 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -157,10 +157,10 @@ index b55aedd..1a4577d 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/sitemap.xml b/sitemap.xml
-index fbed42e..80d8c24 100644
+index afe1662..9838511 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -51,4 +51,5 @@
+@@ -54,4 +54,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>

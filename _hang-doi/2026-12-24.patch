@@ -1,6 +1,6 @@
 diff --git a/kien-thuc-boc-tach-ong-nhom-khi-nen.html b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 new file mode 100644
-index 0000000..9d1fcf8
+index 0000000..5c14242
 --- /dev/null
 +++ b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 @@ -0,0 +1,143 @@
@@ -18,7 +18,7 @@ index 0000000..9d1fcf8
 +<meta property="og:title" content="Bóc tách khối lượng ống nhôm khí nén từ bản vẽ (BOQ)">
 +<meta property="og:description" content="Cách bóc tách khối lượng ống nhôm khí nén: tách tuyến theo DN, đổi mét ra cây 5,8 m, đếm khớp nối, co, tê, van, nối nhanh lấy khí, kẹp treo; kèm mẫu BOQ.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html">
-+<meta property="og:image" content="https://airpipevn.com/img/kho-hang-1274.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-kho-ong-va-phu-kien-1284.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -30,7 +30,7 @@ index 0000000..9d1fcf8
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Bóc tách khối lượng ống nhôm khí nén từ bản vẽ: cách đếm và mẫu BOQ", "item": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bóc tách khối lượng ống nhôm khí nén từ bản vẽ: cách đếm và mẫu BOQ", "description": "Cách bóc tách khối lượng ống nhôm khí nén: tách tuyến theo DN, đổi mét ra cây 5,8 m, đếm khớp nối, co, tê, van, nối nhanh lấy khí, kẹp treo; kèm mẫu BOQ.", "inLanguage": "vi", "image": "https://airpipevn.com/img/kho-hang-1274.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bóc tách khối lượng ống nhôm khí nén từ bản vẽ: cách đếm và mẫu BOQ", "description": "Cách bóc tách khối lượng ống nhôm khí nén: tách tuyến theo DN, đổi mét ra cây 5,8 m, đếm khớp nối, co, tê, van, nối nhanh lấy khí, kẹp treo; kèm mẫu BOQ.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-kho-ong-va-phu-kien-1284.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Một cây ống nhôm khí nén AIRpipe dài bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Theo catalogue 2025, cây tiêu chuẩn dài 5,8 m; có loại 2,9 m theo yêu cầu."}}, {"@type": "Question", "name": "Đếm khớp nối thẳng thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Với mỗi đoạn thẳng nằm giữa hai phụ kiện, số khớp nối thẳng bằng số cây ống trong đoạn trừ 1. Cộng tất cả các đoạn lại."}}, {"@type": "Question", "name": "Nhánh nhỏ nên dùng tê giảm hay nối nhanh lấy khí?", "acceptedAnswer": {"@type": "Answer", "text": "Nối nhanh lấy khí lắp thẳng lên ống chính bằng cách khoan lỗ, không phải cắt ống, nên tiện khi thêm điểm dùng về sau. Tê giảm dùng khi thiết kế cần tiết diện lớn hơn hoặc theo chỉ định của tư vấn."}}, {"@type": "Question", "name": "Có cần cộng hao hụt khi bóc tách ống nhôm không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên cộng một ít dự phòng cho ống do cắt đoạn ngắn và cho phụ kiện nhỏ dễ thất lạc. Mức dự phòng do chủ đầu tư và nhà thầu thống nhất, ghi rõ trong BOQ."}}, {"@type": "Question", "name": "Airpipe Việt Nam có bóc tách giúp không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Gửi bản vẽ mặt bằng và sơ đồ nguyên lý, kỹ thuật bóc tách theo mã hàng và gửi lại BOQ cùng báo giá."}}]}</script>
 +</head>
 +<body>
@@ -78,7 +78,7 @@ index 0000000..9d1fcf8
 +<tr><td>Cuối tuyến cụt</td><td>Bịt cuối, van xả nước</td><td>Mỗi đầu cụt và điểm thấp</td></tr>
 +</tbody></table></div>
 +<p>Mã hàng từng loại theo DN: <a href="phu-kien-ong-nhom-khi-nen.html">phụ kiện ống nhôm khí nén</a>.</p>
-+<figure style="margin:24px 0"><img src="img/kho-hang-800.webp" srcset="img/kho-hang-800.webp 800w, img/kho-hang-1274.webp 1274w" sizes="(max-width:860px) 100vw, 760px" width="1274" height="956" alt="Kho hàng ống và phụ kiện AIRpipe với kệ cao và hàng đóng thùng" loading="lazy" decoding="async"><figcaption class="src">Phụ kiện được giao theo mã hàng trong BOQ. Ảnh: kho Airpipe Việt Nam</figcaption></figure>
++<figure style="margin:24px 0"><img src="img/ap-kho-ong-va-phu-kien-600.webp" srcset="img/ap-kho-ong-va-phu-kien-600.webp 600w, img/ap-kho-ong-va-phu-kien-1000.webp 1000w, img/ap-kho-ong-va-phu-kien-1284.webp 1284w" sizes="(max-width:860px) 100vw, 760px" width="1284" height="986" alt="Kho ống và thùng phụ kiện AIRpipe xếp trên kệ" loading="lazy" decoding="async"><figcaption class="src">Phụ kiện được giao theo mã hàng trong BOQ. Ảnh: Airpipe Việt Nam.</figcaption></figure>
 +<h2 id="treo">Vật tư treo đỡ và dụng cụ</h2>
 +<ul>
 +<li><b>Kẹp treo</b>: số kẹp mỗi đoạn = chiều dài chia khoảng cách treo theo thiết kế, làm tròn lên, cộng 1; thêm kẹp gần co, tê, van và điểm lấy khí.</li>
@@ -149,7 +149,7 @@ index 0000000..9d1fcf8
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 34a18fa..e644920 100644
+index 1fa2d18..ae66794 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -162,7 +162,7 @@ index 34a18fa..e644920 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/phu-kien-ong-nhom-khi-nen.html b/phu-kien-ong-nhom-khi-nen.html
-index d324575..2e64f68 100644
+index 4d295dc..6dd448b 100644
 --- a/phu-kien-ong-nhom-khi-nen.html
 +++ b/phu-kien-ong-nhom-khi-nen.html
 @@ -60,7 +60,7 @@
@@ -175,10 +175,10 @@ index d324575..2e64f68 100644
  <li><b>Đếm theo bản vẽ mặt bằng:</b> mỗi chỗ đổi hướng là một co, mỗi nhánh là một tê hoặc một nối nhanh lấy khí, mỗi chỗ giảm cỡ là một côn thu, đầu tuyến cụt là nút bịt.</li>
  <li><b>Ống dài 5,8 m:</b> mỗi chỗ nối hai cây ống là một khớp nối thẳng (DN63 trở lên là một coupling).</li>
 diff --git a/sitemap.xml b/sitemap.xml
-index 922e194..a3414fb 100644
+index fd64c0a..d2aed7e 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -44,4 +44,5 @@
+@@ -47,4 +47,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-chon-ong-nhom-khi-nen.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>

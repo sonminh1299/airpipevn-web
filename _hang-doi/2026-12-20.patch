@@ -1,6 +1,6 @@
 diff --git a/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html b/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..449cb38
+index 0000000..6f8a288
 --- /dev/null
 +++ b/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html
 @@ -0,0 +1,113 @@
@@ -18,7 +18,7 @@ index 0000000..449cb38
 +<meta property="og:title" content="Chi phí lắp đặt đường ống khí nén gồm những gì?">
 +<meta property="og:description" content="Chi phí lắp đặt đường ống khí nén gồm vật tư, nhân công, thời gian dừng sản xuất, tiền điện vận hành. Cách lập dự toán và so sánh các phương án ống.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html">
-+<meta property="og:image" content="https://airpipevn.com/img/lap-coupling-900.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-mang-ong-nha-may-van-chan-1240.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -30,7 +30,7 @@ index 0000000..449cb38
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Chi phí lắp đặt đường ống khí nén gồm những gì và cách dự toán", "item": "https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chi phí lắp đặt đường ống khí nén gồm những gì và cách dự toán", "description": "Chi phí lắp đặt đường ống khí nén gồm vật tư, nhân công, thời gian dừng sản xuất, tiền điện vận hành. Cách lập dự toán và so sánh các phương án ống.", "inLanguage": "vi", "image": "https://airpipevn.com/img/lap-coupling-900.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-20", "dateModified": "2026-12-20", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chi phí lắp đặt đường ống khí nén gồm những gì và cách dự toán", "description": "Chi phí lắp đặt đường ống khí nén gồm vật tư, nhân công, thời gian dừng sản xuất, tiền điện vận hành. Cách lập dự toán và so sánh các phương án ống.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-mang-ong-nha-may-van-chan-1240.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-20", "dateModified": "2026-12-20", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chi phí lắp đặt đường ống khí nén gồm những gì?", "acceptedAnswer": {"@type": "Answer", "text": "Gồm vật tư (ống, phụ kiện, coupling, van, giá đỡ), nhân công, thiết bị thi công, thời gian dừng sản xuất khi cải tạo, và chi phí vận hành do sụt áp, rò rỉ trong nhiều năm."}}, {"@type": "Question", "name": "Lắp đường ống khí nén hết bao nhiêu tiền một mét?", "acceptedAnswer": {"@type": "Answer", "text": "Không có con số chung: giá phụ thuộc cỡ ống, số phụ kiện, độ cao lắp, vật liệu và mặt bằng. Lập BOQ theo tuyến thực tế rồi gửi để nhận báo giá theo mã hàng."}}, {"@type": "Question", "name": "Phần nào chiếm nhiều chi phí vật tư nhất?", "acceptedAnswer": {"@type": "Answer", "text": "Thường là ống và phụ kiện cỡ lớn của tuyến chính, cùng phụ kiện ở những tuyến nhiều điểm lấy khí. Giá đỡ, kẹp treo hay bị bỏ sót khi dự toán."}}, {"@type": "Question", "name": "Ống nhôm có rẻ hơn ống thép khi tính tổng chi phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Giá vật tư ống nhôm thường cao hơn, nhưng nhân công, thời gian dừng sản xuất, tiền điện do sụt áp, rò rỉ và chi phí sửa đổi thường thấp hơn. Cần so sánh theo tổng chi phí của từng dự án."}}, {"@type": "Question", "name": "Làm sao dự toán nhanh khi chưa có bản vẽ chi tiết?", "acceptedAnswer": {"@type": "Answer", "text": "Có mặt bằng, vị trí phòng máy và danh sách điểm dùng là có thể vạch tuyến sơ bộ, chọn cỡ và đếm vật tư. Gửi các thông tin này để được bóc tách."}}, {"@type": "Question", "name": "Có cách nào giảm chi phí mà không giảm chất lượng?", "acceptedAnswer": {"@type": "Answer", "text": "Chọn đúng cỡ có dự phòng, tuyến ngắn, mạch vòng, gom điểm lấy khí theo cụm và cải tạo theo khu ưu tiên."}}]}</script>
 +</head>
 +<body>
@@ -58,7 +58,7 @@ index 0000000..449cb38
 +<tr><td>Vận hành</td><td>Điện máy nén do sụt áp, rò rỉ; bảo trì</td><td>Cỡ ống, số mối nối, vật liệu ống</td></tr>
 +<tr><td>Thay đổi sau này</td><td>Thêm điểm lấy khí, đổi bố trí</td><td>Khả năng tháo lắp lại của hệ ống</td></tr>
 +</tbody></table></div>
-+<figure style="margin:24px 0"><img src="img/lap-coupling-600.webp" srcset="img/lap-coupling-600.webp 600w, img/lap-coupling-900.webp 900w, img/lap-coupling-1073.webp 1073w" sizes="(max-width:860px) 100vw, 760px" width="1073" height="1341" alt="Kỹ thuật viên siết coupling nối ống cỡ lớn" loading="lazy" decoding="async"><figcaption class="src">Ống cỡ lớn và coupling thường chiếm phần lớn giá trị vật tư. Ảnh: catalogue AIRpipe</figcaption></figure>
++<figure style="margin:24px 0"><img src="img/ap-mang-ong-nha-may-van-chan-600.webp" srcset="img/ap-mang-ong-nha-may-van-chan-600.webp 600w, img/ap-mang-ong-nha-may-van-chan-1000.webp 1000w, img/ap-mang-ong-nha-may-van-chan-1240.webp 1240w" sizes="(max-width:860px) 100vw, 760px" width="1240" height="827" alt="Đường ống khí nén hợp kim nhôm AIRpipe cỡ lớn với van chặn trong nhà máy" loading="lazy" decoding="async"><figcaption class="src">Ống cỡ lớn, van và phụ kiện thường chiếm phần lớn giá trị vật tư. Ảnh: tài liệu hãng AIRpipe.</figcaption></figure>
 +<h2 id="vat-tu">Vật tư: phần nào chiếm nhiều</h2>
 +<ul>
 +<li><b>Ống và phụ kiện cỡ lớn</b> của tuyến chính, nhất là từ DN63 trở lên nối coupling.</li>
@@ -69,7 +69,7 @@ index 0000000..449cb38
 +
 +<h2 id="nhan-cong">Nhân công và thời gian thi công</h2>
 +<p>Với ống thép hàn hoặc ren, phần lớn thời gian nằm ở cắt, ren, hàn, sơn tại chỗ và xử lý mối nối trên cao. Ống hợp kim nhôm nối nhanh, coupling không cần hàn, ren nên giảm thời gian thao tác và không cần giấy phép công việc nóng trong nhà máy đang chạy. Mức chênh cụ thể phụ thuộc mặt bằng, độ cao và đội thi công, nên được tính theo từng dự án.</p>
-+<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/airpipe-ong-nhom-nha-xuong-lon.webp" width="402" height="302" alt="Mạng ống hợp kim nhôm AIRpipe trên cao trong nhà xưởng lớn" loading="lazy" decoding="async"><figcaption class="small muted">Tuyến ống trên cao: chi phí giàn giáo, xe nâng người đáng kể.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-diem-lay-khi.webp" width="402" height="302" alt="Điểm lấy khí trên ống chính hợp kim nhôm AIRpipe" loading="lazy" decoding="async"><figcaption class="small muted">Thêm điểm lấy khí sau này không phải cắt ống.</figcaption></figure></div><p class="src">Ảnh: catalogue AIRpipe 2025.</p>
++<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/ap-lap-ong-tren-cao-xe-nang.webp" width="480" height="360" alt="Công nhân dùng xe nâng người lắp ống khí nén trên cao trong nhà xưởng" loading="lazy" decoding="async"><figcaption class="small muted">Tuyến ống trên cao: chi phí giàn giáo, xe nâng người đáng kể.</figcaption></figure><figure><img src="img/ap-nhanh-tha-xuong-xuong-lap-rap.webp" width="480" height="360" alt="Mạng ống khí nén trên trần với nhánh thả xuống trong xưởng lắp ráp" loading="lazy" decoding="async"><figcaption class="small muted">Nhánh thả xuống từng vị trí dùng khí.</figcaption></figure></div><p class="src">Ảnh: công trình tham khảo trong tài liệu hãng AIRpipe.</p>
 +<h2 id="van-hanh">Chi phí vận hành nhiều năm</h2>
 +<p>Điện cho máy nén là khoản lớn nhất trong vòng đời hệ khí nén. Đường ống ảnh hưởng tới khoản này qua sụt áp (phải đặt áp máy nén cao hơn) và rò rỉ (máy chạy tải lâu hơn). Ống đủ cỡ, mạch vòng, ít mối rò giúp giảm tiền điện hằng năm. Xem <a href="kien-thuc-ro-ri-sut-ap-khi-nen.html">rò rỉ và sụt áp khí nén</a> và so sánh vật liệu: <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">ống nhôm hay ống mạ kẽm</a>.</p>
 +
@@ -119,7 +119,7 @@ index 0000000..449cb38
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index bfef656..369db47 100644
+index 5a45bff..d0cf609 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -132,10 +132,10 @@ index bfef656..369db47 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/sitemap.xml b/sitemap.xml
-index ac237f9..f338af9 100644
+index bb47f0b..220f5a5 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -40,4 +40,5 @@
+@@ -43,4 +43,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-diem-suong-may-say-khi-nen.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-binh-chua-khi-nen.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-loc-khi-nen.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>

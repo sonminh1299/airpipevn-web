@@ -1,5 +1,5 @@
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 13d9253..2c5ee58 100644
+index 150db84..21207de 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -103,7 +103,7 @@
@@ -13,7 +13,7 @@ index 13d9253..2c5ee58 100644
  <h2 id="loi">Lỗi hay gặp ở hệ thống khí nén nhà máy</h2>
 diff --git a/kien-thuc-khi-nen-xuong-may.html b/kien-thuc-khi-nen-xuong-may.html
 new file mode 100644
-index 0000000..421c833
+index 0000000..8207a76
 --- /dev/null
 +++ b/kien-thuc-khi-nen-xuong-may.html
 @@ -0,0 +1,129 @@
@@ -31,7 +31,7 @@ index 0000000..421c833
 +<meta property="og:title" content="Hệ thống khí nén cho xưởng may: máy nén, đường ống">
 +<meta property="og:description" content="Hệ thống khí nén cho xưởng may: thiết bị dùng khí, yêu cầu khí khô không dầu để không ố vải, bố trí đường ống theo chuyền may, chọn máy nén, máy sấy, lọc.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html">
-+<meta property="og:image" content="https://airpipevn.com/img/airpipe-ong-nhom-nhanh-xuong-may.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-nha-may-det-soi-ong-tren-tran.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -43,7 +43,7 @@ index 0000000..421c833
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống", "description": "Hệ thống khí nén cho xưởng may: thiết bị dùng khí, yêu cầu khí khô không dầu để không ố vải, bố trí đường ống theo chuyền may, chọn máy nén, máy sấy, lọc.", "inLanguage": "vi", "image": "https://airpipevn.com/img/airpipe-ong-nhom-nhanh-xuong-may.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống", "description": "Hệ thống khí nén cho xưởng may: thiết bị dùng khí, yêu cầu khí khô không dầu để không ố vải, bố trí đường ống theo chuyền may, chọn máy nén, máy sấy, lọc.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-nha-may-det-soi-ong-tren-tran.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Xưởng may dùng khí nén để làm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Cho máy may tự động (cắt chỉ, hút chỉ, làm mát kim, nâng chân vịt), máy ép nhiệt, máy dập cúc, máy in pad, súng thổi bụi chỉ, hệ thống treo chuyền và các cơ cấu kẹp."}}, {"@type": "Question", "name": "Vì sao khí nén xưởng may cần sạch dầu?", "acceptedAnswer": {"@type": "Answer", "text": "Hạt dầu theo khí thổi vào vải để lại vết ố khó tẩy, nhất là vải sáng màu. Nước ngưng cũng gây ố vải và gỉ chi tiết máy, nên cần máy sấy và lọc."}}, {"@type": "Question", "name": "Xưởng may nên dùng máy nén có dầu hay không dầu?", "acceptedAnswer": {"@type": "Answer", "text": "Máy không dầu loại bỏ nguồn dầu từ buồng nén. Máy có dầu dùng được nếu có lọc tách dầu và lọc than hoạt tính đủ cấp tại điểm thổi vào sản phẩm và thay lõi đúng hạn."}}, {"@type": "Question", "name": "Bố trí đường ống khí nén cho chuyền may thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống chính mạch vòng trên trần, mỗi chuyền một nhánh có van, lấy khí từ đỉnh ống chính, cuối nhánh có lọc và điều áp, điểm thấp có van xả nước."}}, {"@type": "Question", "name": "Đổi chuyền may có phải làm lại đường ống không?", "acceptedAnswer": {"@type": "Answer", "text": "Với ống hợp kim nhôm, chỉ cần khoan và lắp thêm nối nhanh lấy khí lên ống chính, hoặc tháo nhánh cũ lắp sang vị trí mới, không cần cắt, hàn, ren."}}]}</script>
 +</head>
 +<body>
@@ -80,7 +80,7 @@ index 0000000..421c833
 +<li><b>Hạt rắn</b>: gỉ từ ống thép cũ làm kẹt van điện từ nhỏ trên máy may tự động.</li>
 +</ul>
 +<p>Mức cụ thể theo ISO 8573-1 do nhà máy chọn, thường căn cứ yêu cầu của nhãn hàng và hướng dẫn của hãng máy may. Cách đọc cấp ISO 8573-1 và chọn máy sấy: <a href="kien-thuc-diem-suong-may-say-khi-nen.html">điểm sương và máy sấy khí nén</a>.</p>
-+<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/airpipe-ong-nhom-nhanh-xuong-may.webp" width="402" height="302" alt="Các nhánh ống nhôm khí nén AIRpipe thả xuống từng máy trên dây chuyền sản xuất" loading="lazy" decoding="async"><figcaption class="small muted">Nhánh thả xuống từng máy.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-diem-lay-khi.webp" width="402" height="302" alt="Điểm lấy khí trên đỉnh ống chính hợp kim nhôm AIRpipe với van bi" loading="lazy" decoding="async"><figcaption class="small muted">Lấy khí từ đỉnh ống chính.</figcaption></figure><figure><img src="img/airpipe-ong-nhom-day-chuyen-tu-dong.webp" width="379" height="284" alt="Đường ống hợp kim nhôm AIRpipe cấp khí cho dây chuyền tự động" loading="lazy" decoding="async"><figcaption class="small muted">Ống chính trên trần dọc dây chuyền.</figcaption></figure></div><p class="src">Ảnh: catalogue AIRpipe 2025.</p>
++<div class="gallery" style="margin:24px 0 8px"><figure><img src="img/ap-nha-may-det-soi-ong-tren-tran.webp" width="480" height="360" alt="Nhà máy dệt sợi với đường ống khí nén chạy trên dàn máy" loading="lazy" decoding="async"><figcaption class="small muted">Nhà máy dệt: ống chạy dọc dàn máy.</figcaption></figure><figure><img src="img/ap-day-chuyen-nhanh-tha-xuong.webp" width="480" height="360" alt="Xưởng sản xuất với ống khí nén chạy dọc các chuyền" loading="lazy" decoding="async"><figcaption class="small muted">Ống chạy dọc từng chuyền.</figcaption></figure><figure><img src="img/ap-xuong-det-nhanh-xanh.webp" width="480" height="360" alt="Xưởng dệt với nhánh ống khí nén thả xuống từng cụm máy" loading="lazy" decoding="async"><figcaption class="small muted">Nhánh thả xuống từng cụm máy.</figcaption></figure></div><p class="src">Ảnh: công trình tham khảo trong tài liệu hãng AIRpipe.</p>
 +<h2 id="luu-luong">Tính lưu lượng cho xưởng may</h2>
 +<ol>
 +<li>Lập danh sách máy dùng khí theo từng chuyền, lấy lượng khí tiêu thụ trong tài liệu của hãng máy (thường ghi lít/phút ở một áp suất).</li>
@@ -148,7 +148,7 @@ index 0000000..421c833
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index c776207..9fc93d7 100644
+index 1de90cd..82c7ff3 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -161,10 +161,10 @@ index c776207..9fc93d7 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/sitemap.xml b/sitemap.xml
-index 4cebf09..510a116 100644
+index 2486bec..8f2fc90 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -46,4 +46,5 @@
+@@ -49,4 +49,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>

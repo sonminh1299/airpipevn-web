@@ -1,5 +1,5 @@
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 2c5ee58..8172887 100644
+index 21207de..bf52906 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -99,7 +99,7 @@
@@ -13,7 +13,7 @@ index 2c5ee58..8172887 100644
  <li><b>Thực phẩm, đồ uống, dược</b>: khí tiếp xúc sản phẩm, yêu cầu cấp sạch cao, thường dùng ống inox.</li>
 diff --git a/kien-thuc-khi-nen-nha-may-dien-tu.html b/kien-thuc-khi-nen-nha-may-dien-tu.html
 new file mode 100644
-index 0000000..70a1055
+index 0000000..4686f88
 --- /dev/null
 +++ b/kien-thuc-khi-nen-nha-may-dien-tu.html
 @@ -0,0 +1,121 @@
@@ -31,7 +31,7 @@ index 0000000..70a1055
 +<meta property="og:title" content="Khí nén cho nhà máy điện tử: khí sạch, áp ổn định">
 +<meta property="og:description" content="Khí nén cho nhà máy điện tử: máy SMT, feeder, robot cần khí sạch khô, áp ổn định; chọn cấp sạch, máy sấy, lọc, bố trí đường ống, mở rộng dây chuyền.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html">
-+<meta property="og:image" content="https://airpipevn.com/img/airpipe-ong-nhom-day-chuyen-tu-dong.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-xuong-sach-nhanh-tha-xuong-696.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -43,7 +43,7 @@ index 0000000..70a1055
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống", "description": "Khí nén cho nhà máy điện tử: máy SMT, feeder, robot cần khí sạch khô, áp ổn định; chọn cấp sạch, máy sấy, lọc, bố trí đường ống, mở rộng dây chuyền.", "inLanguage": "vi", "image": "https://airpipevn.com/img/airpipe-ong-nhom-day-chuyen-tu-dong.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-29", "dateModified": "2026-12-29", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống", "description": "Khí nén cho nhà máy điện tử: máy SMT, feeder, robot cần khí sạch khô, áp ổn định; chọn cấp sạch, máy sấy, lọc, bố trí đường ống, mở rộng dây chuyền.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-xuong-sach-nhanh-tha-xuong-696.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-29", "dateModified": "2026-12-29", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Máy SMT cần khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy hãng và model. Nhiều thiết bị SMT làm việc khoảng 0,5–0,7 MPa (5–7 bar); ví dụ tài liệu của một dòng máy gắp đặt ghi tối thiểu 0,5 MPa và 200 lít/phút mỗi máy. Luôn đọc tài liệu của đúng model."}}, {"@type": "Question", "name": "Khí nén cho nhà máy điện tử cần sạch đến mức nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cấp sạch theo ISO 8573-1 do nhà máy chọn theo tài liệu máy và yêu cầu khách hàng. Nhìn chung cần khí khô, sạch dầu và hạt rắn để tránh kẹt feeder, van và lỗi gắp linh kiện."}}, {"@type": "Question", "name": "Vì sao áp khí nén dao động ở dây chuyền SMT?", "acceptedAnswer": {"@type": "Answer", "text": "Thường do ống chính nhỏ, nhánh dài, thiếu bình chứa gần khu tiêu thụ hoặc rò rỉ. Mạch vòng, ống đủ cỡ và bình chứa giúp áp ổn định."}}, {"@type": "Question", "name": "Nhà máy điện tử nên dùng ống gì cho khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Ống hợp kim nhôm phù hợp phần lớn khu sản xuất: không gỉ, lắp nguội không hàn, dễ mở rộng. Đoạn trong phòng sạch có thể dùng ống inox."}}, {"@type": "Question", "name": "Có cần đường ống nitơ riêng không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, nếu nhà máy dùng nitơ. Đường nitơ phải tách riêng, khác màu và nhãn với khí nén, và có biện pháp chống ngạt."}}]}</script>
 +</head>
 +<body>
@@ -86,7 +86,7 @@ index 0000000..70a1055
 +<li>Lọc ở phòng máy và lọc tại đầu mỗi dây chuyền SMT: <a href="kien-thuc-loc-khi-nen.html">bộ lọc khí nén</a>.</li>
 +<li>Đường ống không sinh cặn gỉ, để khí sạch sau lọc vẫn sạch tới máy. Ống thép mạ kẽm cũ là nguồn hạt rắn thường bị bỏ qua.</li>
 +</ul>
-+<figure style="margin:24px 0"><img src="img/ct-loc-khi-hcm-600.webp" srcset="img/ct-loc-khi-hcm-600.webp 600w, img/ct-loc-khi-hcm-1000.webp 1000w, img/ct-loc-khi-hcm-1500.webp 1500w" sizes="(max-width:860px) 100vw, 760px" width="1500" height="1260" alt="Cụm bộ lọc khí nén và van chặn trên đường ống hợp kim nhôm AIRpipe màu xanh trong phòng máy, TP. Hồ Chí Minh" loading="lazy" decoding="async"><figcaption class="src">Cụm lọc và van chặn trên tuyến ống hợp kim nhôm sau máy sấy. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<figure style="margin:24px 0"><img src="img/ap-xuong-sach-nhanh-tha-xuong-600.webp" srcset="img/ap-xuong-sach-nhanh-tha-xuong-600.webp 600w, img/ap-xuong-sach-nhanh-tha-xuong-696.webp 696w" sizes="(max-width:860px) 100vw, 760px" width="696" height="467" alt="Nhà xưởng sạch với ống khí nén trên trần và nhánh thả xuống" loading="lazy" decoding="async"><figcaption class="src">Xưởng sạch: ống chính trên trần, nhánh thả xuống từng trạm. Ảnh: công trình tham khảo trong tài liệu hãng AIRpipe.</figcaption></figure>
 +<h2 id="on-dinh">Giữ áp ổn định cho dây chuyền</h2>
 +<ul>
 +<li>Ống chính đủ cỡ và chạy mạch vòng quanh khu sản xuất, để áp ở dây chuyền cuối gần bằng dây chuyền đầu: <a href="kien-thuc-mach-vong-khi-nen.html">mạch vòng khí nén</a>.</li>
@@ -140,7 +140,7 @@ index 0000000..70a1055
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 334b6ef..4ae072e 100644
+index 65201a1..5180ed0 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -153,10 +153,10 @@ index 334b6ef..4ae072e 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/sitemap.xml b/sitemap.xml
-index 75aca4c..489b21d 100644
+index 91a3a42..3093868 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -49,4 +49,5 @@
+@@ -52,4 +52,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>

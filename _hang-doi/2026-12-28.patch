@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 5253c6d..ca872aa 100644
+index 6fd7d13..ff2a8b0 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -117,7 +117,7 @@
@@ -13,7 +13,7 @@ index 5253c6d..ca872aa 100644
  <section class="cta-band on-dark"><div class="wrap">
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..2f003a2
+index 0000000..44027ab
 --- /dev/null
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 @@ -0,0 +1,150 @@
@@ -31,7 +31,7 @@ index 0000000..2f003a2
 +<meta property="og:title" content="Thi công đường ống khí nén nhà xưởng: quy trình 10 bước">
 +<meta property="og:description" content="Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html">
-+<meta property="og:image" content="https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -43,7 +43,7 @@ index 0000000..2f003a2
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "item": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "description": "Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "description": "Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thi công đường ống khí nén gồm những bước nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao."}}, {"@type": "Question", "name": "Thi công đường ống khí nén có phải dừng xưởng không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện."}}, {"@type": "Question", "name": "Vì sao phải lấy khí từ đỉnh ống chính?", "acceptedAnswer": {"@type": "Answer", "text": "Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp."}}, {"@type": "Question", "name": "Hồ sơ bàn giao đường ống khí nén gồm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Bản vẽ hoàn công, biên bản thử áp, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành."}}]}</script>
 +</head>
 +<body>
@@ -108,7 +108,7 @@ index 0000000..2f003a2
 +<li><b>Đấu nối phòng máy</b>: ống mềm cách rung ở đầu ra máy nén, van cô lập để bảo trì từng thiết bị, đường bypass cho máy sấy và lọc nếu thiết kế có.</li>
 +</ol>
 +<p>Thông số lắp ống nhôm (chiều sâu cắm, mô-men siết, số vấu): <a href="lap-dat-ong-nhom-khi-nen.html">lắp đặt ống nhôm khí nén</a>.</p>
-+<figure style="margin:24px 0"><img src="img/ct-phong-may-nen-hcm-600.webp" srcset="img/ct-phong-may-nen-hcm-600.webp 600w, img/ct-phong-may-nen-hcm-1000.webp 1000w, img/ct-phong-may-nen-hcm-1600.webp 1600w, img/ct-phong-may-nen-hcm-2000.webp 2000w" sizes="(max-width:860px) 100vw, 760px" width="2000" height="795" alt="Phòng máy nén khí với đường ống hợp kim nhôm AIRpipe màu xanh nối máy nén, máy sấy và bình chứa, TP. Hồ Chí Minh" loading="lazy" decoding="async"><figcaption class="src">Phòng máy đấu nối bằng ống hợp kim nhôm: van cô lập từng thiết bị. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<figure style="margin:24px 0"><img src="img/ap-doi-thi-cong-phong-may-600.webp" srcset="img/ap-doi-thi-cong-phong-may-600.webp 600w, img/ap-doi-thi-cong-phong-may-1000.webp 1000w, img/ap-doi-thi-cong-phong-may-1069.webp 1069w" sizes="(max-width:860px) 100vw, 760px" width="1069" height="802" alt="Kỹ thuật viên lắp đường ống hợp kim nhôm nối máy sấy và máy nén" loading="lazy" decoding="async"><figcaption class="src">Phòng máy đấu nối bằng ống hợp kim nhôm: van cô lập từng thiết bị. Ảnh: tài liệu hãng AIRpipe.</figcaption></figure>
 +<h2 id="thu">Bước 9: thổi sạch và thử áp</h2>
 +<ul>
 +<li>Thổi sạch tuyến để đẩy phoi cắt, phoi khoan ra ngoài trước khi nối thiết bị.</li>
@@ -169,7 +169,7 @@ index 0000000..2f003a2
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index acfb9ea..334b6ef 100644
+index 029049e..65201a1 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -182,10 +182,10 @@ index acfb9ea..334b6ef 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/sitemap.xml b/sitemap.xml
-index 9293223..75aca4c 100644
+index c7e1029..91a3a42 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -48,4 +48,5 @@
+@@ -51,4 +51,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>

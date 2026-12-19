@@ -1,6 +1,6 @@
 diff --git a/kien-thuc-ong-hop-kim-nhom.html b/kien-thuc-ong-hop-kim-nhom.html
 new file mode 100644
-index 0000000..34ac2f0
+index 0000000..ae87a4c
 --- /dev/null
 +++ b/kien-thuc-ong-hop-kim-nhom.html
 @@ -0,0 +1,137 @@
@@ -18,7 +18,7 @@ index 0000000..34ac2f0
 +<meta property="og:title" content="Ống hợp kim nhôm là gì? Mác nhôm, đặc tính, ứng dụng">
 +<meta property="og:description" content="Ống hợp kim nhôm là gì: nhóm hợp kim 6xxx, ống đùn, sơn phủ, so với ống thép. Khác nhau giữa ống nhôm thường và ống hợp kim nhôm dẫn khí nén.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html">
-+<meta property="og:image" content="https://airpipevn.com/img/ong-nhom-khi-nen-airpipe-1040.webp">
++<meta property="og:image" content="https://airpipevn.com/img/ap-ong-hop-kim-nhom-cac-co-763.webp">
 +<meta name="twitter:card" content="summary_large_image">
 +<meta name="theme-color" content="#142438">
 +<link rel="icon" href="favicon.ico" sizes="32x32">
@@ -30,7 +30,7 @@ index 0000000..34ac2f0
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261217">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Ống hợp kim nhôm là gì? Mác nhôm, đặc tính và ứng dụng làm ống khí nén", "item": "https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống hợp kim nhôm là gì? Mác nhôm, đặc tính và ứng dụng làm ống khí nén", "description": "Ống hợp kim nhôm là gì: nhóm hợp kim 6xxx, ống đùn, sơn phủ, so với ống thép. Khác nhau giữa ống nhôm thường và ống hợp kim nhôm dẫn khí nén.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ong-nhom-khi-nen-airpipe-1040.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống hợp kim nhôm là gì? Mác nhôm, đặc tính và ứng dụng làm ống khí nén", "description": "Ống hợp kim nhôm là gì: nhóm hợp kim 6xxx, ống đùn, sơn phủ, so với ống thép. Khác nhau giữa ống nhôm thường và ống hợp kim nhôm dẫn khí nén.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-ong-hop-kim-nhom-cac-co-763.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống hợp kim nhôm có bị gỉ không?", "acceptedAnswer": {"@type": "Answer", "text": "Không gỉ đỏ như thép. Nhôm tự tạo lớp oxit mỏng bảo vệ bề mặt. Tuy vậy nhôm vẫn bị ăn mòn trong môi trường kiềm hoặc axit mạnh, hoặc khi nước muối đọng lâu ngày, nên cần chọn vị trí đặt ống phù hợp."}}, {"@type": "Question", "name": "Ống nhôm 6061 và 6063 khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cả hai thuộc nhóm 6xxx (nhôm, magie, silic). 6063 đùn ép dễ, bề mặt đẹp, dùng nhiều cho ống và profile; 6061 có độ bền cao hơn, dùng nhiều cho chi tiết cơ khí. Độ bền thực tế còn phụ thuộc trạng thái nhiệt luyện như T5, T6."}}, {"@type": "Question", "name": "Mua ống nhôm thường về làm đường ống khí nén được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nên. Ống nhôm định hình thông thường không công bố áp lực, dung sai không tính cho gioăng và không có khớp nối chịu áp cùng hệ. Đường ống khí nén nên dùng hệ ống có chứng nhận áp lực và hướng dẫn lắp của nhà sản xuất."}}, {"@type": "Question", "name": "Ống hợp kim nhôm khí nén chịu áp bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy hệ ống. Theo catalogue 2025, ống AIRpipe làm việc 16 bar ở −20 đến +45 °C, 15 bar đến +80 °C; riêng DN200 là 13 bar."}}, {"@type": "Question", "name": "Ống hợp kim nhôm nhẹ hơn ống thép bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Khối lượng riêng của nhôm khoảng 2,7 g/cm³, của thép khoảng 7,85 g/cm³, nên cùng kích thước, ống nhôm nặng khoảng một phần ba ống thép. Ống nhẹ giúp lắp trên cao nhanh hơn và cần ít giá đỡ nặng hơn."}}, {"@type": "Question", "name": "Ống hợp kim nhôm có dùng cho khí nitơ được không?", "acceptedAnswer": {"@type": "Answer", "text": "Hệ ống AIRpipe được nhà sản xuất công bố dùng cho khí nén, chân không và khí trơ như nitơ. Ống màu xanh lá thường dùng để phân biệt đường khí trơ."}}]}</script>
 +</head>
 +<body>
@@ -52,7 +52,7 @@ index 0000000..34ac2f0
 +<h2 id="dinh-nghia">Ống hợp kim nhôm là gì</h2>
 +<p>Nhôm nguyên chất mềm, độ bền thấp. Khi pha thêm một lượng nhỏ nguyên tố khác và xử lý nhiệt, ta được hợp kim nhôm có độ bền cao hơn nhiều nhưng vẫn giữ được ưu điểm nhẹ và chống ăn mòn. Ống hợp kim nhôm là ống tròn (hoặc ống định hình) làm từ các hợp kim này, thường được sản xuất bằng cách đùn ép phôi nhôm nóng qua khuôn.</p>
 +<p>Trên thị trường Việt Nam, cụm "ống hợp kim nhôm" được dùng cho nhiều loại hàng khác nhau: ống nhôm định hình cho cửa, nội thất, khung máy; ống nhôm tản nhiệt; và ống hợp kim nhôm dẫn khí nén. Bài này giải thích vật liệu chung, rồi đi vào khác biệt khi ống dùng cho <a href="ong-nhom-khi-nen.html">ống nhôm khí nén</a>.</p>
-+<figure style="margin:24px 0"><img src="img/ong-nhom-khi-nen-airpipe-520.webp" srcset="img/ong-nhom-khi-nen-airpipe-520.webp 520w, img/ong-nhom-khi-nen-airpipe-800.webp 800w, img/ong-nhom-khi-nen-airpipe-1040.webp 1040w, img/ong-nhom-khi-nen-airpipe-1844.webp 1844w" sizes="(max-width:860px) 100vw, 760px" width="1844" height="1653" alt="Trục ống hợp kim nhôm khí nén AIRpipe màu xanh với van chặn và tê chia nhánh trong nhà máy" loading="lazy" decoding="async"><figcaption class="src">Ống hợp kim nhôm dùng làm đường ống khí nén trong nhà máy. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
++<figure style="margin:24px 0"><img src="img/ap-ong-hop-kim-nhom-cac-co-600.webp" srcset="img/ap-ong-hop-kim-nhom-cac-co-600.webp 600w, img/ap-ong-hop-kim-nhom-cac-co-763.webp 763w" sizes="(max-width:860px) 100vw, 760px" width="763" height="430" alt="Ống hợp kim nhôm AIRpipe màu xanh nhiều cỡ đường kính" loading="lazy" decoding="async"><figcaption class="src">Ống hợp kim nhôm màu xanh, nhiều cỡ đường kính. Ảnh: catalogue AIRpipe.</figcaption></figure>
 +<h2 id="mac">Các nhóm hợp kim nhôm và ký hiệu mác</h2>
 +<p>Hợp kim nhôm gia công áp lực được đặt tên bằng bốn chữ số theo hệ thống của Hiệp hội Nhôm (The Aluminum Association). Chữ số đầu cho biết nguyên tố hợp kim chính:</p>
 +<div class="table-wrap"><table class="t"><thead><tr><th>Nhóm</th><th>Nguyên tố chính</th><th>Đặc điểm thường gặp</th></tr></thead><tbody>
@@ -143,7 +143,7 @@ index 0000000..34ac2f0
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 44fd200..03ea6a2 100644
+index d0cf609..ab2db41 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -38,7 +38,7 @@
@@ -156,10 +156,10 @@ index 44fd200..03ea6a2 100644
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
  </div></section>
 diff --git a/ong-nhom-khi-nen.html b/ong-nhom-khi-nen.html
-index b34e0c5..d71cae0 100644
+index c4727b9..54702db 100644
 --- a/ong-nhom-khi-nen.html
 +++ b/ong-nhom-khi-nen.html
-@@ -158,7 +158,7 @@
+@@ -164,7 +164,7 @@
  <tr><td>Trọng lượng, giá đỡ</td><td>Nhẹ, dễ thao tác</td><td>Nặng, cần nhiều giá đỡ hơn</td></tr>
  <tr><td>Chi phí</td><td>Vật tư ban đầu cao hơn, bù lại bằng tiết kiệm nhân công lắp đặt</td><td>Vật tư ban đầu thấp hơn</td></tr>
  </tbody></table></div>
@@ -169,10 +169,10 @@ index b34e0c5..d71cae0 100644
  <p>Ống nhôm phù hợp phần lớn mạng khí nén nhà xưởng. Chọn <a href="giai-phap-khi-nen-inox.html">ống dẫn khí nén inox AQUApipe 304/316L</a> khi khí đi qua khu thực phẩm, dược, phòng sạch, môi trường hóa chất hoặc ẩm ướt kéo dài, hoặc khi cần cỡ trên DN200 (inox đến DN250). Hai hệ có thể dùng chung trong một nhà máy: ống nhôm cho trục chính, inox cho khu yêu cầu vệ sinh.</p>
  <h3 style="margin-top:32px">Khi nào chọn ống thép thay ống nhôm</h3>
 diff --git a/sitemap.xml b/sitemap.xml
-index f338af9..b0d8f66 100644
+index 220f5a5..c576656 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -41,4 +41,5 @@
+@@ -44,4 +44,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-binh-chua-khi-nen.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-loc-khi-nen.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
