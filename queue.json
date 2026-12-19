@@ -251,7 +251,7 @@
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
   "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai.",
-  "next_type": "reel"
+  "next_type": "video"
  },
  "reels": [
   {
@@ -260,7 +260,10 @@
    "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
    "file_tiktok": "reel-r02-thay-ong-thep-ma-kem-TIKTOK.mp4",
    "voice": "tools/reels/specs/r02-adam.wav",
-   "note": "Gửi anh Sơn xem 18/12 tối"
+   "note": "Gửi anh Sơn xem 18/12 tối",
+   "youtube_id": "zQaZlYOzvyM",
+   "title": "Thay ống thép mạ kẽm khí nén bằng ống nhôm AIRpipe – có nên không? #shorts",
+   "uploaded": "2026-12-19 Riêng tư, chờ anh Sơn duyệt"
   },
   {
    "spec": "tools/reels/specs/r03-chon-co-ong.json",
