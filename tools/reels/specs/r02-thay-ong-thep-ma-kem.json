@@ -12,14 +12,14 @@
  ],
  "slides": [
   {
-   "img": "img/khi-nen-nha-xuong-1258.webp",
+   "img": "img/ong-thep-gi-nha-xuong.jpg",
    "big": "Khí nén nhà xưởng|vẫn đi ống mạ kẽm?",
    "small": "Xem giải pháp ống nhôm AIRpipe",
    "tag": "",
    "dir": 1
   },
   {
-   "img": "img/ct-phong-may-nen-hcm-2000.webp",
+   "img": "img/ong-thep-gi-ben-trong.jpg",
    "big": "Ống thép lâu năm|dễ đóng gỉ bên trong",
    "small": "Cặn bẩn theo khí nén vào máy",
    "tag": "",
@@ -60,5 +60,9 @@
    "tag": "",
    "dir": 1
   }
- ]
+ ],
+ "image_credits": {
+  "img/ong-thep-gi-nha-xuong.jpg": "Unsplash photo-1767274714714-dda4c25c6376 (Unsplash License)",
+  "img/ong-thep-gi-ben-trong.jpg": "Unsplash photo-1769012334754-163a8eb781e9 (Unsplash License)"
+ }
 }
