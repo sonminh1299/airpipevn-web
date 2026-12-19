@@ -256,7 +256,7 @@
  "reels": [
   {
    "spec": "tools/reels/specs/r02-thay-ong-thep-ma-kem.json",
-   "status": "cho_duyet",
+   "status": "posted",
    "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
    "file_tiktok": "reel-r02-thay-ong-thep-ma-kem-TIKTOK.mp4",
    "voice": "tools/reels/specs/r02-adam.wav",
@@ -264,7 +264,9 @@
    "youtube_id": "GK0IrGuiL_g",
    "title": "Thay ống thép mạ kẽm khí nén bằng ống nhôm AIRpipe – có nên không? #shorts",
    "uploaded": "2026-12-19 v2 slide 1-2 anh ong thep gi, Riêng tư, chờ anh Sơn duyệt",
-   "youtube_id_cu": "zQaZlYOzvyM (ban cu anh xanh, rieng tu, cho anh Son dong y xoa)"
+   "youtube_id_cu": "zQaZlYOzvyM (ban cu anh xanh, rieng tu, cho anh Son dong y xoa)",
+   "url": "https://youtube.com/shorts/GK0IrGuiL_g",
+   "posted": "2026-12-19, anh Sơn duyệt trong chat"
   },
   {
    "spec": "tools/reels/specs/r03-chon-co-ong.json",
