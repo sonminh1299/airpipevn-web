@@ -55,13 +55,28 @@
    "note": "Gốc dọc 38 giây, chữ Trung; dựng lại khung ngang bằng tools/dy_case_ngang.py, giữ nhạc gốc"
   },
   {
+   "id": "7710178212923428130",
+   "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
+   "status": "pending"
+  },
+  {
    "id": "7259576082012147003",
    "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之开山 KAISHAN#铝合金管路  #铝合金管路系统  #压缩空气管路",
    "status": "pending"
   },
   {
+   "id": "7520050705743236371",
+   "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
+   "status": "pending"
+  },
+  {
    "id": "7176816630230453541",
    "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之寿力 SULLAIR#铝合金管道 #压缩空气管路 #空压机",
+   "status": "pending"
+  },
+  {
+   "id": "7305216807864896809",
+   "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
    "status": "pending"
   },
   {
@@ -72,11 +87,6 @@
   {
    "id": "7158714279347178765",
    "desc": "AIRpipe颇具科技感的展位设计让观众印象深刻。我们的创造力不仅仅体现在产品上，步履不停，创新不止！#展会 #压缩空气管道#铝合金管道   ",
-   "status": "pending"
-  },
-  {
-   "id": "7710178212923428130",
-   "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
    "status": "pending"
   },
   {
@@ -92,16 +102,6 @@
   {
    "id": "7313856619924688162",
    "desc": "专业”智”造|数字化分条线塑高效生产新格局！ #康帕斯   #管材管件  #不锈钢管材  #不锈钢管件  #智能制造",
-   "status": "pending"
-  },
-  {
-   "id": "7305216807864896809",
-   "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
-   "status": "pending"
-  },
-  {
-   "id": "7520050705743236371",
-   "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
    "status": "pending"
   },
   {
@@ -256,7 +256,7 @@
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
-  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai.",
+  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng.",
   "next_type": "video"
  },
  "reels": [
@@ -289,11 +289,12 @@
    "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
    "voice": "tools/reels/specs/r03-adam.wav",
    "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
-   "note": "Giọng Adam. Slide 7 đổi ảnh kho sang ảnh ống nhôm; slide 2 dùng góc phải ảnh hero",
-   "youtube_id": "tj6PWG3bMi0",
-   "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
+   "note": "Giọng Adam. 6/7 ảnh chưa từng dùng trong reels",
+   "youtube_id": "1dfVW0uHLX0",
+   "uploaded": "2026-12-21 ban 2 anh moi, Riêng tư, chờ anh Sơn duyệt",
    "ai_label": true,
-   "ngay": "2026-12-21"
+   "ngay": "2026-12-21",
+   "youtube_id_cu": "tj6PWG3bMi0 (ban anh cu, rieng tu, cho anh Son dong y xoa)"
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
