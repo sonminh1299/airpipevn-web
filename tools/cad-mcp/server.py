@@ -224,5 +224,119 @@ def cad_boc_khoi_luong(
     return {"don_vi_ban_ve": ong["don_vi_ban_ve"], "bang": rows, "csv": xuat_csv}
 
 
+# ---------------------------------------------------------------------------
+# Doc truc tiep ban ve dang mo trong AutoCAD (chi Windows, can: pip install pywin32)
+# ---------------------------------------------------------------------------
+
+_ACAD_TO_METER = {4: 0.001, 5: 0.01, 6: 1.0, 1: 0.0254, 2: 0.3048}
+
+
+def _acad():
+    try:
+        import win32com.client
+    except ImportError as exc:
+        raise RuntimeError(
+            "Doc truc tiep AutoCAD chi chay tren Windows co AutoCAD; can 'pip install pywin32'."
+        ) from exc
+    try:
+        return win32com.client.GetActiveObject("AutoCAD.Application")
+    except Exception as exc:
+        raise RuntimeError("Chua mo AutoCAD, hoac AutoCAD dang ban lenh (bam Esc roi thu lai).") from exc
+
+
+def _acad_doc(app, ten_ban_ve: str | None):
+    if not ten_ban_ve:
+        return app.ActiveDocument
+    for d in app.Documents:
+        if d.Name.lower() == ten_ban_ve.lower():
+            return d
+    raise ValueError(f"Khong thay ban ve dang mo ten '{ten_ban_ve}'.")
+
+
+def _acad_length(o) -> float:
+    n = o.ObjectName
+    try:
+        if n in ("AcDbLine", "AcDbPolyline", "AcDb2dPolyline", "AcDb3dPolyline"):
+            return float(o.Length)
+        if n == "AcDbArc":
+            return float(o.ArcLength)
+        if n == "AcDbCircle":
+            return float(o.Circumference)
+    except Exception:
+        return 0.0
+    return 0.0
+
+
+@mcp.tool()
+def autocad_ban_ve_dang_mo() -> dict:
+    """Danh sach ban ve dang mo trong AutoCAD tren may nay (Windows)."""
+    app = _acad()
+    return {
+        "dang_lam_viec": app.ActiveDocument.Name,
+        "ban_ve": [{"ten": d.Name, "duong_dan": d.FullName} for d in app.Documents],
+    }
+
+
+@mcp.tool()
+def autocad_boc_truc_tiep(
+    ten_ban_ve: str | None = None,
+    chi_vung_chon: bool = False,
+    loc_layer_ong: str | None = None,
+    loc_layer_phu_kien: str | None = None,
+    don_vi: str = "auto",
+    hao_hut_phan_tram: float = 0.0,
+    xuat_csv: str | None = None,
+) -> dict:
+    """Boc khoi luong ngay tren ban ve dang mo trong AutoCAD, khong can luu file.
+
+    ten_ban_ve: bo trong = ban ve dang lam viec. chi_vung_chon: chi tinh cac doi tuong
+    dang chon (chon truoc trong AutoCAD). Ong = LINE/POLYLINE/ARC theo layer,
+    phu kien = block (lay ten that cua dynamic block). Chi doc, khong sua ban ve.
+    """
+    app = _acad()
+    doc = _acad_doc(app, ten_ban_ve)
+    if don_vi != "auto":
+        k = {"mm": 0.001, "cm": 0.01, "m": 1.0}[don_vi]
+    else:
+        k = _ACAD_TO_METER.get(int(doc.GetVariable("INSUNITS")), 0.001)
+
+    if chi_vung_chon:
+        ss = doc.PickfirstSelectionSet
+        objs = [ss.Item(i) for i in range(ss.Count)]
+        if not objs:
+            ss = doc.ActiveSelectionSet
+            objs = [ss.Item(i) for i in range(ss.Count)]
+        if not objs:
+            raise ValueError("Chua chon doi tuong nao trong AutoCAD.")
+    else:
+        objs = list(doc.ModelSpace)
+
+    ong: dict[str, float] = defaultdict(float)
+    pk: dict[str, int] = defaultdict(int)
+    for o in objs:
+        layer = o.Layer
+        if o.ObjectName == "AcDbBlockReference":
+            if _match(layer, loc_layer_phu_kien):
+                try:
+                    name = o.EffectiveName
+                except Exception:
+                    name = o.Name
+                pk[name] += 1
+        elif _match(layer, loc_layer_ong):
+            L = _acad_length(o)
+            if L > 0:
+                ong[layer] += L * k
+
+    he_so = 1 + hao_hut_phan_tram / 100
+    rows = [["Ong", l, "m", round(v, 2), round(v * he_so, 2)] for l, v in sorted(ong.items())]
+    rows += [["Phu kien", n, "cai", c, c] for n, c in sorted(pk.items())]
+    if xuat_csv:
+        with open(Path(xuat_csv).expanduser(), "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.writer(f)
+            w.writerow(["Loai", "Hang muc", "Don vi", "Khoi luong", f"KL co hao hut {hao_hut_phan_tram}%"])
+            w.writerows(rows)
+    return {"ban_ve": doc.Name, "so_doi_tuong_da_doc": len(objs), "bang": rows, "csv": xuat_csv}
+
+
 if __name__ == "__main__":
     mcp.run()

@@ -24,6 +24,17 @@ pip install -r tools/cad-mcp/requirements.txt
 | `cad_dem_block` | Đếm block (co, tê, van...) theo tên và layer |
 | `cad_doc_text` | Đọc TEXT/MTEXT/thuộc tính block (ghi chú DN, cao độ...) |
 | `cad_boc_khoi_luong` | Bảng tổng hợp ống + phụ kiện, có % hao hụt, xuất CSV (mở được bằng Excel) |
+| `autocad_ban_ve_dang_mo` | (Windows) Liệt kê bản vẽ đang mở trong AutoCAD |
+| `autocad_boc_truc_tiep` | (Windows) Bóc ngay trên bản vẽ đang mở, không cần lưu file; `chi_vung_chon=true` để chỉ tính vùng đang chọn |
+
+## Bóc trực tiếp trong AutoCAD (Windows)
+
+1. Claude Code phải chạy **trên chính máy có AutoCAD** (Claude Desktop, hoặc `claude remote-control` mở trong thư mục kho này).
+2. Mở AutoCAD và bản vẽ, không để dở lệnh (bấm Esc).
+3. Yêu cầu: *"Bóc trực tiếp bản vẽ đang mở trong AutoCAD, layer ống lọc ONG, hao hụt 5%"*.
+4. Nếu Windows báo không có `python3`, sửa `"command"` trong `.mcp.json` thành `"python"`.
+
+Công cụ chỉ đọc, không sửa bản vẽ. Đường vẽ nằm bên trong block chưa được cộng vào chiều dài ống ở chế độ này.
 
 ## Quy ước bản vẽ để bóc chính xác
 
