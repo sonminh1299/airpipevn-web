@@ -257,7 +257,7 @@
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
   "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai.",
-  "next_type": "reel"
+  "next_type": "video"
  },
  "reels": [
   {
@@ -281,7 +281,10 @@
    "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
    "voice": "tools/reels/specs/r03-adam.wav",
    "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
-   "note": "Đã dựng, chưa tải lên YouTube"
+   "note": "Giọng Adam. Slide 7 đổi ảnh kho sang ảnh ống nhôm; slide 2 dùng góc phải ảnh hero",
+   "youtube_id": "tj6PWG3bMi0",
+   "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
+   "ai_label": true
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
