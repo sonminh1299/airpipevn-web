@@ -1,0 +1,238 @@
+{
+ "ap-cum-binh-chua-say-loc.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Cụm bình chứa, máy sấy, lọc khí với ống nhôm xanh",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-day-chuyen-nhanh-tha-xuong.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Dây chuyền sản xuất, nhánh ống thả xuống từng máy",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-kho-ong-va-phu-kien.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Kho ống nhôm và hộp phụ kiện AIRpipe",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": ""
+ },
+ "ap-lap-ong-tren-cao-xe-nang.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Thợ lắp ống trên cao bằng xe nâng người",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-nha-may-det-soi-ong-tren-tran.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Nhà máy dệt sợi, ống chạy trên trần",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-nhanh-tha-xuong-xuong-lap-rap.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng lắp ráp, nhánh ống xanh thả xuống",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-ong-chinh-treo-tran-xuong.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Ống chính treo trần xưởng dài",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-xuong-co-khi-may-nen.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng cơ khí, máy nén và ống xanh",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-xuong-det-nhanh-xanh.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng dệt, nhánh ống xanh",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-xuong-lap-rap-xe-tai.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng lắp ráp xe tải, ống trên mái",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-xuong-sach-nhanh-tha-xuong.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng sạch sơn xanh, nhánh ống thả xuống",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "ap-xuong-than-vo-o-to.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng thân vỏ ô tô, ống thả xuống",
+  "nguon": "ảnh website airpipevn.com (img/ap-*), từ tài liệu công trình của hãng",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-cuon-ong-hoi-nhanh-tha-xuong.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Điểm lấy khí, cuộn ống hơi, van",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": ""
+ },
+ "cat-day-chuyen-ong-cam-tren-tran.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Dây chuyền, ống màu cam/xanh trên trần",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": ""
+ },
+ "cat-khung-ong-nhom-mai-xuong.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Khung ống nhôm xanh dưới mái xưởng lớn",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-may-say-ong-xanh.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Dãy máy sấy khí xanh, ống nhôm",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-nha-xuong-lon-ong-nhom.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Nhà xưởng lớn, ống nhôm trên cao",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": ""
+ },
+ "cat-phong-may-bon-xanh.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Phòng máy nén, bồn xanh, ống nhôm",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-phong-may-nen-vang.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Phòng máy nén vàng, ống trên cao",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-phong-may-nen-xanh-la.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Phòng máy nén xanh lá",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-phong-may-ong-nhom-xanh.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Phòng máy, ống nhôm xanh lớn",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-phong-may-ong-tren-cao.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Phòng máy, ống trên cao",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "cat-xuong-may-ong-tren-tran.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng máy, ống trên trần",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": ""
+ },
+ "cat-xuong-o-to-ong-tren-tran.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Xưởng ô tô, ống trên trần",
+  "nguon": "catalogue ống nhôm AIRpipe 2025 (PDF)",
+  "lam_net": "Real-ESRGAN"
+ },
+ "dy-trung-bay-ong-nhom.jpg": {
+  "loai": "nhom",
+  "mo_ta": "Kệ trưng bày ống nhôm AIRpipe (video hãng)",
+  "nguon": "video Douyin/Drive của hãng",
+  "lam_net": ""
+ },
+ "drive-bom-19.jpg": {
+  "loai": "thep-inox",
+  "mo_ta": "Ảnh Drive Hình Ảnh Dự Án: HVAC/phòng bơm, ống thép/inox, KHÔNG dùng cho reels ống nhôm",
+  "nguon": "Google Drive Hình Ảnh Dự Án 案例图"
+ },
+ "drive-hvac-1.jpg": {
+  "loai": "thep-inox",
+  "mo_ta": "Ảnh Drive Hình Ảnh Dự Án: HVAC/phòng bơm, ống thép/inox, KHÔNG dùng cho reels ống nhôm",
+  "nguon": "Google Drive Hình Ảnh Dự Án 案例图"
+ },
+ "drive-bom-13.jpg": {
+  "loai": "thep-inox",
+  "mo_ta": "Ảnh Drive Hình Ảnh Dự Án: HVAC/phòng bơm, ống thép/inox, KHÔNG dùng cho reels ống nhôm",
+  "nguon": "Google Drive Hình Ảnh Dự Án 案例图"
+ },
+ "drive-hvac-6.jpg": {
+  "loai": "thep-inox",
+  "mo_ta": "Ảnh Drive Hình Ảnh Dự Án: HVAC/phòng bơm, ống thép/inox, KHÔNG dùng cho reels ống nhôm",
+  "nguon": "Google Drive Hình Ảnh Dự Án 案例图"
+ },
+ "drive-bom-14.jpg": {
+  "loai": "thep-inox",
+  "mo_ta": "Ảnh Drive Hình Ảnh Dự Án: HVAC/phòng bơm, ống thép/inox, KHÔNG dùng cho reels ống nhôm",
+  "nguon": "Google Drive Hình Ảnh Dự Án 案例图"
+ },
+ "kho-airpipe-1.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-2.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-3.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-4.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-5.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-6.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "kho-airpipe-7.jpg": {
+  "loai": "thep",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "ong-thep-gi-nha-xuong.jpg": {
+  "loai": "doi-thu",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "ong-thep-gi-ben-trong.jpg": {
+  "loai": "doi-thu",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "nha-may-airpipe-1192.webp": {
+  "loai": "nha-may",
+  "mo_ta": "",
+  "nguon": ""
+ },
+ "dy-nha-may-tren-cao.jpg": {
+  "loai": "nha-may",
+  "mo_ta": "Toàn cảnh nhà máy AIRpipe từ trên cao (video giới thiệu hãng)",
+  "nguon": "video Douyin 7108630980281240839"
+ },
+ "dy-bam-ep-ong-inox.jpg": {
+  "loai": "inox",
+  "mo_ta": "Kỹ thuật viên bấm ép ống INOX (AQUApipe), KHÔNG phải ống nhôm",
+  "nguon": "video Douyin/Drive của hãng",
+  "lam_net": ""
+ }
+}
