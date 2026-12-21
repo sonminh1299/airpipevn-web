@@ -7,7 +7,7 @@
   "Ở nhiệt độ tới tám mươi độ, áp suất làm việc vẫn mười lăm bar. Riêng đi en hai trăm là mười ba bar.",
   "Chọn cỡ ống theo lưu lượng máy nén, chiều dài tuyến và số điểm lấy khí.",
   "Bên em hỗ trợ tính cỡ ống và bóc tách vật tư theo bản vẽ của các bác.",
-  "Có ca ta lô và chứng nhận đầy đủ để trình duyệt vật tư.",
+  "Có ca ta lô và chứng nhận của hãng để trình duyệt vật tư.",
   "Các bác cần tư vấn hoặc báo giá ống nhôm khí nén, xin liên hệ em: không ba chín chín, chín hai sáu, sáu chín năm. Em cảm ơn các bác ạ."
  ],
  "slides": [
@@ -19,7 +19,7 @@
    "dir": 1
   },
   {
-   "img": "img/hero-ong-nhom-khi-nen-2480.webp",
+   "img": "img/hero-ong-nhom-goc-phai.webp",
    "big": "DN20 → DN200",
    "small": "Từ xưởng nhỏ đến nhà máy lớn",
    "tag": "",
@@ -54,8 +54,8 @@
    "dir": -1
   },
   {
-   "img": "img/kho-hang-1274.webp",
-   "big": "Catalogue &|chứng nhận đầy đủ",
+   "img": "img/ct-loc-khi-hcm-1500.webp",
+   "big": "Catalogue &|chứng nhận của hãng",
    "small": "Hồ sơ trình duyệt vật tư",
    "tag": "",
    "dir": 1

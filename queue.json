@@ -276,7 +276,12 @@
   },
   {
    "spec": "tools/reels/specs/r03-chon-co-ong.json",
-   "status": "pending"
+   "status": "cho_duyet",
+   "file": "reel-r03-chon-co-ong.mp4",
+   "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
+   "voice": "tools/reels/specs/r03-adam.wav",
+   "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
+   "note": "Đã dựng, chưa tải lên YouTube"
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
