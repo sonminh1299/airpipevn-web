@@ -8,53 +8,53 @@
   "Xuống điểm dùng có bộ nối nhanh, van cầu, đủ cho từng máy.",
   "Tất cả cùng một hệ, lắp bằng khớp nối, không hàn, không ren.",
   "Bên em bóc tách đủ danh mục phụ kiện theo bản vẽ, giao trọn bộ.",
-  "Các bác cần tư vấn hoặc báo giá ống nhôm khí nén, xin liên hệ em: không ba chín chín, chín hai sáu, sáu chín năm. Em cảm ơn các bác ạ."
+  "Bác nào cần danh mục phụ kiện theo bản vẽ, cứ gửi qua Gia lô cho em: không ba chín chín, chín hai sáu, sáu chín năm. Em cảm ơn ạ."
  ],
  "slides": [
   {
-   "img": "img/ong-nhom-khop-noi-1024.webp",
+   "img": "img/dy-sullair-ong-xanh-2.jpg",
    "big": "Phụ kiện ống nhôm|có đủ không?",
    "small": "Hệ ống nhôm khí nén AIRpipe",
    "tag": "",
    "dir": 1
   },
   {
-   "img": "img/ct-phong-may-nen-hcm-2000.webp",
+   "img": "img/dy-sullair-ong-xanh-1.jpg",
    "big": "Mặt bích,|van bướm",
    "small": "Kết nối từ phòng máy nén",
-   "tag": "Phòng máy nén – TP. Hồ Chí Minh",
+   "tag": "",
    "dir": -1
   },
   {
-   "img": "img/ct-ong-nhom-binh-chua-2560.webp",
+   "img": "img/ong-nhom-khop-noi-1024.webp",
    "big": "Tê, tê giảm,|cút 90°",
    "small": "Khớp nối ống trên tuyến",
    "tag": "",
    "dir": 1
   },
   {
-   "img": "img/ct-loc-khi-hcm-1500.webp",
+   "img": "img/cat-so-do-he-khi-nen-trai.jpg",
    "big": "Ống mềm",
    "small": "Giảm rung · bù giãn nở",
    "tag": "",
    "dir": -1
   },
   {
-   "img": "img/ct-truc-dung-ninh-binh-1500.webp",
+   "img": "img/cat-so-do-he-khi-nen-phai.jpg",
    "big": "Nối nhanh,|van cầu",
    "small": "Đủ cho từng điểm dùng khí",
-   "tag": "Công trình tại Ninh Bình",
+   "tag": "",
    "dir": 1
   },
   {
-   "img": "img/ong-nhom-khop-noi-1024.webp",
+   "img": "img/ap-khop-noi-nhanh-ong-nhom-1063.webp",
    "big": "Cùng một hệ,|không hàn, không ren",
    "small": "Lắp bằng khớp nối",
    "tag": "",
    "dir": -1
   },
   {
-   "img": "img/kho-airpipe-3.jpg",
+   "img": "img/ct-phong-may-nen-hcm-2000.webp",
    "big": "Giao trọn bộ|theo BOQ",
    "small": "Bóc tách phụ kiện theo bản vẽ",
    "tag": "",

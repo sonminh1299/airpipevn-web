@@ -12,53 +12,60 @@
  ],
  "slides": [
   {
-   "img": "img/ong-nhom-khi-nen-airpipe-1844.webp",
+   "img": "img/ap-ong-hop-kim-nhom-cac-co-763.webp",
    "big": "Ống nhôm khí nén|có những cỡ nào?",
    "small": "Hệ ống nhôm AIRpipe",
    "tag": "",
-   "dir": 1
+   "dir": 1,
+   "cx": 0.3
   },
   {
-   "img": "img/hero-ong-nhom-goc-phai.webp",
+   "img": "img/ap-mang-ong-nha-may-van-chan-1240.webp",
    "big": "DN20 → DN200",
    "small": "Từ xưởng nhỏ đến nhà máy lớn",
    "tag": "",
-   "dir": -1
+   "dir": -1,
+   "cx": 0.3
   },
   {
-   "img": "img/ct-ong-nhom-binh-chua-2560.webp",
+   "img": "img/ap-khop-noi-nhanh-ong-nhom-1063.webp",
    "big": "16 bar|từ −20 đến 45 °C",
    "small": "Áp suất làm việc · theo catalogue",
    "tag": "",
-   "dir": 1
+   "dir": 1,
+   "cx": 0.5
   },
   {
-   "img": "img/ct-phong-may-nen-hcm-2000.webp",
+   "img": "img/ap-phong-may-nen-ong-nhom-xanh-1037.webp",
    "big": "15 bar tới 80 °C",
    "small": "DN200: 13 bar · theo catalogue AIRpipe",
    "tag": "",
-   "dir": -1
+   "dir": -1,
+   "cx": 0.75
   },
   {
    "img": "img/khi-nen-nha-xuong-1258.webp",
    "big": "Chọn cỡ ống theo|lưu lượng máy nén",
    "small": "Chiều dài tuyến · số điểm lấy khí",
    "tag": "",
-   "dir": 1
+   "dir": 1,
+   "cx": 0.4
   },
   {
-   "img": "img/ct-truc-dung-ninh-binh-1500.webp",
+   "img": "img/ap-doi-thi-cong-phong-may-1069.webp",
    "big": "Tính cỡ ống,|bóc tách BOQ",
    "small": "Theo bản vẽ của công trình",
-   "tag": "Công trình tại Ninh Bình",
-   "dir": -1
+   "tag": "",
+   "dir": -1,
+   "cx": 0.4
   },
   {
-   "img": "img/ct-loc-khi-hcm-1500.webp",
+   "img": "img/ct-ong-nhom-binh-chua-2560.webp",
    "big": "Catalogue &|chứng nhận của hãng",
    "small": "Hồ sơ trình duyệt vật tư",
    "tag": "",
-   "dir": 1
+   "dir": 1,
+   "cx": 0.5
   }
  ]
 }

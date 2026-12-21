@@ -261,6 +261,13 @@
  },
  "reels": [
   {
+   "spec": "tools/reels/specs/r01-xu-huong.json",
+   "status": "posted",
+   "ngay": "2026-12-18",
+   "file": "04-ong-nhom-khi-nen.mp4",
+   "url": "https://youtube.com/shorts/wYWak3RRPBw"
+  },
+  {
    "spec": "tools/reels/specs/r02-thay-ong-thep-ma-kem.json",
    "status": "posted",
    "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
@@ -272,7 +279,8 @@
    "uploaded": "2026-12-19 v2 slide 1-2 anh ong thep gi, Riêng tư, chờ anh Sơn duyệt",
    "youtube_id_cu": "zQaZlYOzvyM (ban cu anh xanh, rieng tu, cho anh Son dong y xoa)",
    "url": "https://youtube.com/shorts/GK0IrGuiL_g",
-   "posted": "2026-12-19, anh Sơn duyệt trong chat"
+   "posted": "2026-12-19, anh Sơn duyệt trong chat",
+   "ngay": "2026-12-19"
   },
   {
    "spec": "tools/reels/specs/r03-chon-co-ong.json",
@@ -284,15 +292,18 @@
    "note": "Giọng Adam. Slide 7 đổi ảnh kho sang ảnh ống nhôm; slide 2 dùng góc phải ảnh hero",
    "youtube_id": "tj6PWG3bMi0",
    "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
-   "ai_label": true
+   "ai_label": true,
+   "ngay": "2026-12-21"
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
-   "status": "pending"
+   "status": "pending",
+   "note": "Da doi 5/7 anh moi (catalogue, Douyin) 21/12, check_anh DAT"
   },
   {
    "spec": "tools/reels/specs/r06-nha-may-airpipe.json",
-   "status": "pending"
+   "status": "pending",
+   "note": "PHAI doi anh va loi theo check_anh.py (dang trung reels truoc) roi moi dung"
   },
   {
    "spec": "tools/reels/specs/r05-hang-san-kho.json",

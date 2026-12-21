@@ -7,6 +7,8 @@ spec.json:
  "slides": [ {"img": "img/xxx.webp", "big": "Dong 1|Dong 2", "small": "phu de", "tag": "dia diem (co the rong)", "dir": 1}, ... 7 slide ]
 }
 - voice.wav: 1 file giong doc ca 8 cau (Adam VClip, moi cau 1 dong). Thoi gian tung cau duoc can bang whisper.
+- Slide co the them "cx" (0-1: tam ngang can lay), "panel" (true/false), "panel_h". Anh nho tu dong dat trong khung de giu net.
+- TRUOC KHI DUNG: chay check_anh.py <spec.json> (anh khong trung 2 reels truoc, khong vo net).
 - Khong chay chu (khong caption), khong dai mau xanh tren/duoi, chu co bong mo.
 """
 import sys, os, json, subprocess
@@ -61,12 +63,12 @@ def overlay(big_t, small_t, tag, cta):
     a = np.array(im)
     return a[:, :, :3][:, :, ::-1].astype(np.float32), a[:, :, 3:4].astype(np.float32) / 255
 
-def prep_parallax(path):
+def prep_parallax(path, PH=H, m=1.14):
     name = os.path.basename(path).rsplit(".", 1)[0]
     dpath = f"{D}/depth/{name}.png"
     if not os.path.exists(dpath): subprocess.run(["python3", f"{D}/depth.py", path], check=True)
     im = Image.open(path).convert("RGB"); dp = Image.open(dpath).convert("L").resize(im.size)
-    m = 1.14; r = max(W * m / im.width, H * m / im.height)
+    r = max(W * m / im.width, PH * m / im.height)
     sz = (int(im.width * r) + 2, int(im.height * r) + 2)
     big = im.resize(sz, Image.LANCZOS)
     if r > 1.2: big = big.filter(ImageFilter.UnsharpMask(radius=2, percent=70, threshold=2))
@@ -74,11 +76,32 @@ def prep_parallax(path):
     dbig = dp.resize(sz, Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
     return np.array(big)[:, :, ::-1].copy(), np.array(dbig).astype(np.float32) / 255
 
+MAX_UP = 1.6   # phong to qua muc nay thi vo net -> tu chuyen sang kieu "khung"
+
+def need_panel(s, size):
+    """Anh qua nho de tran man hinh doc -> dat trong khung ngang net, nen mo cung anh."""
+    if "panel" in s: return bool(s["panel"])
+    return max(W * 1.14 / size[0], H * 1.14 / size[1]) > MAX_UP
+
+def panel_h(s, size):
+    """Chieu cao khung: lon nhat co the ma khong phong to qua MAX_UP (toi da 915)."""
+    return int(min(915, s.get("panel_h", 915), size[1] * MAX_UP / 1.08))
+
 def slide_frames(s, dur, cta):
-    B, Dm = prep_parallax(s["img"] if s["img"].startswith("/") else f"{D}/{s['img']}")
+    path = s["img"] if s["img"].startswith("/") else f"{D}/{s['img']}"
+    size = Image.open(path).size; pan = need_panel(s, size)
     ov, al = overlay(s["big"], s.get("small", ""), s.get("tag", ""), cta)
-    bh, bw = B.shape[:2]; cx, cy = bw / 2, bh / 2
-    u, v = np.meshgrid(np.arange(W, dtype=np.float32) - W / 2, np.arange(H, dtype=np.float32) - H / 2)
+    PH = panel_h(s, size) if pan else H
+    B, Dm = prep_parallax(path, PH, 1.08 if pan else 1.14)
+    bh, bw = B.shape[:2]; cy = bh / 2
+    m = W / 2 + (30 if pan else 40); cx = min(max(bw * s.get("cx", 0.5), m), bw - m) if bw > 2 * m else bw / 2
+    if pan:
+        im = Image.open(path).convert("RGB"); r = max(W / size[0], H / size[1]) * 1.05
+        g = im.resize((int(size[0] * r) + 1, int(size[1] * r) + 1)); x0 = (g.width - W) // 2; y0 = (g.height - H) // 2
+        g = g.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(45))
+        bg = np.array(g)[:, :, ::-1].astype(np.float32) * 0.42 + np.array([70, 38, 12], np.float32) * 0.35
+        top = 610 + (915 - PH) // 2
+    u, v = np.meshgrid(np.arange(W, dtype=np.float32) - W / 2, np.arange(PH, dtype=np.float32) - PH / 2)
     Dg = cv2.remap(Dm, cx + u, cy + v, cv2.INTER_LINEAR)
     nf = int(dur * FPS); dirn = s.get("dir", 1)
     for f in range(nf):
@@ -87,6 +110,8 @@ def slide_frames(s, dur, cta):
         shift = dirn * (e - 0.5) * (18 + 46 * Dg)
         mx = cx + u / zoom - shift; my = cy + v / zoom - (e - 0.5) * 10 * Dg
         fr = cv2.remap(B, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        if pan:
+            full = bg.copy(); full[top - 6:top] = 255; full[top + PH:top + PH + 6] = 255; full[top:top + PH] = fr; fr = full
         k = min(1, (f + 1) / 10)
         yield fr * (1 - al * k) + ov * al * k
 
