@@ -46,7 +46,13 @@
   {
    "id": "7271441101284822307",
    "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之Gardner Denver #铝合金管路   #铝合金管路系统   #压缩空气管路",
-   "status": "pending"
+   "status": "cho_duyet",
+   "file": "08-case-gardner-denver-ong-nhom.mp4",
+   "youtube_id": "6o9zbR2jkWI",
+   "title": "Ống nhôm khí nén AIRpipe kết nối máy nén khí Gardner Denver | Case thực tế",
+   "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
+   "ai_label": false,
+   "note": "Gốc dọc 38 giây, chữ Trung; dựng lại khung ngang bằng tools/dy_case_ngang.py, giữ nhạc gốc"
   },
   {
    "id": "7259576082012147003",
@@ -251,7 +257,7 @@
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
   "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai.",
-  "next_type": "video"
+  "next_type": "reel"
  },
  "reels": [
   {
