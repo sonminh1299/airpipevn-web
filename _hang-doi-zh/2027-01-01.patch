@@ -1,0 +1,127 @@
+diff --git a/zh/aluminum-pipe-nitrogen-vacuum.html b/zh/aluminum-pipe-nitrogen-vacuum.html
+new file mode 100644
+index 0000000..78c3f88
+--- /dev/null
++++ b/zh/aluminum-pipe-nitrogen-vacuum.html
+@@ -0,0 +1,89 @@
++<!DOCTYPE html>
++<html lang="zh-Hans">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>铝合金管道用于氮气和真空：适用范围与注意事项 | AIRpipe</title>
++<meta name="description" content="铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。">
++<link rel="canonical" href="https://airpipecongnghiep.com/aluminum-pipe-nitrogen-vacuum.html">
++<meta property="og:type" content="article">
++<meta property="og:locale" content="zh_CN">
++<meta property="og:site_name" content="AIRpipe 越南工业管道">
++<meta property="og:title" content="铝合金管道用于氮气和真空：适用范围与注意事项 | AIRpipe">
++<meta property="og:description" content="铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。">
++<meta property="og:url" content="https://airpipecongnghiep.com/aluminum-pipe-nitrogen-vacuum.html">
++<meta property="og:image" content="https://airpipecongnghiep.com/img/hero-ong-nhom-khi-nen-1600.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<link rel="stylesheet" href="css/style.css">
++<link rel="stylesheet" href="css/zh.css">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://airpipecongnghiep.com/knowledge.html"}, {"@type": "ListItem", "position": 3, "name": "铝合金管道用于氮气和真空：适用范围与注意事项", "item": "https://airpipecongnghiep.com/aluminum-pipe-nitrogen-vacuum.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "铝合金管道用于氮气和真空：适用范围与注意事项", "description": "铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。", "inLanguage": "zh-Hans", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Minh Sơn", "jobTitle": "项目部经理"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam"}, "mainEntityOfPage": "https://airpipecongnghiep.com/aluminum-pipe-nitrogen-vacuum.html", "image": "https://airpipecongnghiep.com/img/hero-ong-nhom-khi-nen-1600.webp"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "铝合金管道可以输送氮气吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。目录注明适用于惰性气体，工作压力为 16 bar，DN200 为 13 bar。"}}, {"@type": "Question", "name": "激光切割用的氮气可以用铝合金管道吗？", "acceptedAnswer": {"@type": "Answer", "text": "要看压力。在目录工作压力以内可以；增压后超过这个压力的管段，必须选用有相应压力等级的管材。"}}, {"@type": "Question", "name": "可以输送氧气、天然气或其他气体吗？", "acceptedAnswer": {"@type": "Answer", "text": "目录列出的介质是压缩空气、真空和惰性气体。其他气体不要自行使用，请先咨询。"}}, {"@type": "Question", "name": "同一套管件能同时用于氮气和真空吗？", "acceptedAnswer": {"@type": "Answer", "text": "管材和管件相同，但两种介质要分成独立系统，用颜色和标识区分。"}}, {"@type": "Question", "name": "氮气管道需要做什么检查？", "acceptedAnswer": {"@type": "Answer", "text": "按设计文件试压、检漏和吹扫，再检测用气点纯度，并确认房间通风和氧含量报警器正常。"}}]}</script>
++</head>
++<body>
++<a class="skip" href="#main">跳到正文</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货 · <a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi">Tiếng Việt</a></span>
++<span class="contact"><a href="tel:+84399926695">+84 399 926 695</a><em class="kisu">越南籍工程师接听</em><a href="https://zalo.me/0399926695">Zalo</a><span class="wx">微信 +84 399 926 695</span><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++</div></header>
++<main id="main">
++<section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="knowledge.html">技术文章</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">铝合金管道用于氮气和真空：适用范围与注意事项</span></nav><span class="kicker">应用 · 氮气与真空</span><h1>铝合金管道用于氮气和真空：适用范围与注意事项</h1><p class="lead">可以。AIRpipe 目录注明铝合金管道适用于惰性气体（如氮气）和真空。氮气管路的工作压力上限与压缩空气相同：16 bar，DN200 为 13 bar。真空管路要先确认所需真空度和抽气量。氮气泄漏会造成窒息，密闭空间必须通风并监测氧含量。</p><p class="small muted">作者：Mr. Minh Sơn，Công ty TNHH Airpipe Việt Nam 项目部经理 · 发布：2027-01-01</p><div class="cta"><a class="btn btn-primary" href="quote.html">发送图纸询价</a><a class="btn btn-ghost" href="aluminum-pipe.html">铝合金管道规格</a></div></div></div></section>
++<section class="section"><div class="wrap two">
++<div><span class="kicker">氮气</span><h2>氮气管路的适用范围</h2></div>
++<div class="prose"><div class="table-wrap"><table class="t"><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>介质</td><td>惰性气体，如氮气</td></tr><tr><td>工作压力</td><td>16 bar（−20 至 +45 °C）；15 bar（至 +80 °C）；DN200 为 13 bar</td></tr><tr><td>颜色</td><td>绿色供应到 DN100，可与蓝色压缩空气管区分</td></tr><tr><td>常见用途</td><td>电子焊接保护、食品包装、设备吹扫</td></tr><tr><td>不适用</td><td>超过上述压力的管段，例如激光切割增压后的高压氮气</td></tr></tbody></table></div>
++<p class="small muted">介质、压力和颜色依据 AIRpipe 铝合金管道目录 2025；用途为行业常见例子。</p><p>液氮和刚汽化的低温氮气不能直接进入铝合金管道，气体温度必须在 −20 °C 以上。</p></div>
++</div></section>
++<section class="section alt"><div class="wrap two">
++<div><span class="kicker">纯度</span><h2>怎样保持氮气纯度</h2></div>
++<div class="prose"><ul>
++<li>切管后清除铝屑，安装完成后吹扫再投用。</li>
++<li>氮气泄漏就是直接损失，投用前逐个检查接头。</li>
++<li>不要与压缩空气管道混接；取气点使用不同型式的快速接头。</li>
++<li>在关键用气点预留取样口，检测实际纯度。</li></ul><p>用气点纯度取决于气源、管路清洁和密封，应在验收时实测，不能只看管材资料。</p></div>
++</div></section>
++<section class="section"><div class="wrap two">
++<div><span class="kicker">安全</span><h2>氮气的窒息风险</h2></div>
++<div class="prose"><ul>
++<li>氮气无色无味，会置换空气中的氧气，人没有感觉就可能昏倒。</li>
++<li>制氮机房、气瓶间和有氮气管路的密闭房间要通风，并装氧含量报警器。</li>
++<li>吹扫气体排到室外，不要排在房间内。</li>
++<li>管上贴“氮气 N₂”和流向箭头，中越文对照。</li>
++<li>氮气绝不能接入呼吸用气系统。</li></ul></div>
++</div></section>
++<section class="section alt"><div class="wrap two">
++<div><span class="kicker">真空</span><h2>真空管路要确认的参数</h2></div>
++<div class="prose"><p>SGS 见证的 24 小时真空试验（2017-08-05，35 °C，连续抽真空）中，样品达到 0.79 mbar 绝对压力并保持稳定。这是样品在试验条件下的结果，不能当作设计真空度。</p><ul>
++<li>所需真空度，注明是绝对压力还是表压。</li>
++<li>抽气量，以及真空泵到最远点的距离。</li>
++<li>是否有水汽、粉尘或化学品被抽入管路。</li>
++<li>真空泵接口尺寸和是否需要软管。</li></ul><p>真空状态下气体体积变大，管径通常比同流量的压缩空气管大，不能直接套用 <a href="aluminum-air-pipe-sizing.html">8 bar 压缩空气速查表</a>。测试条件见 <a href="aluminum-pipe-test-reports.html">测试数据</a>。</p></div>
++</div></section>
++<section class="section"><div class="wrap two"><div><span class="kicker">常见问题</span><h2>常见问题</h2></div><div class="faq"><details><summary>铝合金管道可以输送氮气吗？</summary><p>可以。目录注明适用于惰性气体，工作压力为 16 bar，DN200 为 13 bar。</p></details><details><summary>激光切割用的氮气可以用铝合金管道吗？</summary><p>要看压力。在目录工作压力以内可以；增压后超过这个压力的管段，必须选用有相应压力等级的管材。</p></details><details><summary>可以输送氧气、天然气或其他气体吗？</summary><p>目录列出的介质是压缩空气、真空和惰性气体。其他气体不要自行使用，请先咨询。</p></details><details><summary>同一套管件能同时用于氮气和真空吗？</summary><p>管材和管件相同，但两种介质要分成独立系统，用颜色和标识区分。</p></details><details><summary>氮气管道需要做什么检查？</summary><p>按设计文件试压、检漏和吹扫，再检测用气点纯度，并确认房间通风和氧含量报警器正常。</p></details></div></div></section>
++<section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="kicker">相关阅读</span><h2>相关页面</h2></div></div><ul class="plist"><li><a href="aluminum-pipe-colors.html"><b>铝合金管道颜色与介质标识</b></a></li><li><a href="aluminum-pipe-test-reports.html"><b>铝合金管道测试数据</b></a></li></ul></div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
++<div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
++<div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
++</div>
++<div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
++</div></footer>
++<nav class="mbar" aria-label="快速联系"><a href="tel:+84399926695">电话</a><a href="https://zalo.me/0399926695">Zalo</a><a href="quote.html">询价</a></nav>
++<script src="js/main-zh.js" defer></script>
++</body>
++</html>
+diff --git a/zh/knowledge.html b/zh/knowledge.html
+index 461c6e9..b3d389d 100644
+--- a/zh/knowledge.html
++++ b/zh/knowledge.html
+@@ -34,7 +34,7 @@
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">技术文章</span></nav><h1>铝合金压缩空气管道技术文章</h1><p class="lead">压缩空气管道选型、安装、算量与改造：写给在越南建厂的中资企业工程和采购人员。</p></div></div></section>
+-<section class="section"><div class="wrap"><div class="apps"><article class="app"><h3><a href="compressor-room-piping.html">空压机房管道配置：储气罐、干燥机、过滤器接口</a></h3><p>空压机房管道怎么配：空压机出口软管、止回阀、储气罐、干燥机、过滤器、旁通和排水的顺序与接口，附铝合金管道可用的阀门、法兰、软管规格表。</p><p class="small muted">2026-12-31</p></article><article class="app"><h3><a href="compressed-air-pipe-support-spacing.html">压缩空气管道吊架间距与热胀冷缩处理</a></h3><p>铝合金压缩空气管道吊架怎样布置：间距依据、必须加吊架的位置、固定点与滑动点、热胀冷缩补偿、不同厂房结构的吊挂配件和安装检查清单。</p><p class="small muted">2026-12-30</p></article><article class="app"><h3><a href="aluminum-pipe-colors.html">铝合金管道颜色怎么选：蓝、灰、绿与介质标识</a></h3><p>AIRpipe 铝合金管道有蓝色、灰色和绿色（至 DN100）。说明工厂怎样用颜色区分压缩空气、氮气和真空，怎样贴介质名称与流向标识，以及报价清单怎样写颜色。</p><p class="small muted">2026-12-29</p></article><article class="app"><h3><a href="compressed-air-leak-pressure-drop.html">压缩空气泄漏和压降怎么减少：检查方法与管网改造</a></h3><p>工厂压缩空气泄漏和压降的常见原因、检查方法和改造方案：老旧镀锌管锈蚀、螺纹接头泄漏、管径偏小、枝状管网，用铝合金管道分段改造。</p><p class="small muted">2026-12-28</p></article><article class="app"><h3><a href="aluminum-pipe-supplier-vietnam.html">在越南采购铝合金压缩空气管道：仓库、交期、发票与质保</a></h3><p>在越南采购铝合金压缩空气管道：Airpipe Việt Nam 北部兴安、南部隆安两地仓库，1–3 天交货，越南开票，工程 5 年质保，越南工程师对接。</p><p class="small muted">2026-12-27</p></article><article class="app"><h3><a href="aluminum-pipe-boq.html">铝合金压缩空气管道材料清单（BOQ）怎么算</a></h3><p>铝合金压缩空气管道 BOQ 算量方法：管材按 5.8 m 每根计算、管件按图纸统计、DN63 以上卡箍单独计数、吊架和阀门补全，附示例清单格式。</p><p class="small muted">2026-12-26</p></article><article class="app"><h3><a href="compressed-air-ring-main.html">压缩空气环形管网设计：主管、支管与取气点</a></h3><p>工厂压缩空气环形管网怎么设计：环形与枝状对比、主管布置、顶部取气、坡度与排水、分区阀门、预留扩建，适用于铝合金压缩空气管道。</p><p class="small muted">2026-12-25</p></article><article class="app"><h3><a href="aluminum-pipe-test-reports.html">铝合金压缩空气管道耐压测试数据：爆破、真空、循环、阻燃</a></h3><p>AIRpipe 铝合金压缩空气管道测试数据：SGS 见证爆破试验、24 小时真空试验、DN200 三万次循环压力试验、Intertek UL 94 阻燃测试，附测试条件。</p><p class="small muted">2026-12-24</p></article><article class="app"><h3><a href="compressed-air-pipe-material.html">压缩空气管道选什么材质：铝合金、不锈钢还是 PPR</a></h3><p>压缩空气管道材质怎么选：铝合金管、不锈钢管、PPR 管、镀锌钢管的适用场景、压力温度限制和优缺点对比，以及越南工厂的常见选择。</p><p class="small muted">2026-12-23</p></article><article class="app"><h3><a href="aluminum-vs-galvanized-steel-pipe.html">铝合金压缩空气管道与镀锌钢管：8 项对比</a></h3><p>压缩空气管道选铝合金管还是镀锌钢管？从压降、生锈、空气质量、安装、重量、扩建、重复使用、成本 8 个方面对比，帮助越南工厂选材。</p><p class="small muted">2026-12-22</p></article><article class="app"><h3><a href="aluminum-pipe-fittings.html">铝合金压缩空气管道管件清单：三通、弯头、取气点、阀门</a></h3><p>AIRpipe 铝合金压缩空气管道管件一览：直接、弯头、三通、异径、螺纹转换、取气接头、墙挂式取气点、球阀、蝶阀、法兰、软管，附规格范围和卡箍计数规则。</p><p class="small muted">2026-12-21</p></article><article class="app"><h3><a href="aluminum-pipe-installation.html">铝合金压缩空气管道安装步骤：快插接头与卡箍</a></h3><p>铝合金压缩空气管道安装全过程：切管、倒角、插入深度、卡箍压凸、吊架、试压，附 DN20–DN200 插入深度和压凸参数及所需工具清单。</p><p class="small muted">2026-12-20</p></article><article class="app"><h3><a href="aluminum-air-pipe-sizing.html">压缩空气铝合金管道管径怎么选：流量×长度速查表</a></h3><p>压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。</p><p class="small muted">2026-12-19</p></article></div></div></section>
++<section class="section"><div class="wrap"><div class="apps"><article class="app"><h3><a href="aluminum-pipe-nitrogen-vacuum.html">铝合金管道用于氮气和真空：适用范围与注意事项</a></h3><p>铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。</p><p class="small muted">2027-01-01</p></article><article class="app"><h3><a href="compressor-room-piping.html">空压机房管道配置：储气罐、干燥机、过滤器接口</a></h3><p>空压机房管道怎么配：空压机出口软管、止回阀、储气罐、干燥机、过滤器、旁通和排水的顺序与接口，附铝合金管道可用的阀门、法兰、软管规格表。</p><p class="small muted">2026-12-31</p></article><article class="app"><h3><a href="compressed-air-pipe-support-spacing.html">压缩空气管道吊架间距与热胀冷缩处理</a></h3><p>铝合金压缩空气管道吊架怎样布置：间距依据、必须加吊架的位置、固定点与滑动点、热胀冷缩补偿、不同厂房结构的吊挂配件和安装检查清单。</p><p class="small muted">2026-12-30</p></article><article class="app"><h3><a href="aluminum-pipe-colors.html">铝合金管道颜色怎么选：蓝、灰、绿与介质标识</a></h3><p>AIRpipe 铝合金管道有蓝色、灰色和绿色（至 DN100）。说明工厂怎样用颜色区分压缩空气、氮气和真空，怎样贴介质名称与流向标识，以及报价清单怎样写颜色。</p><p class="small muted">2026-12-29</p></article><article class="app"><h3><a href="compressed-air-leak-pressure-drop.html">压缩空气泄漏和压降怎么减少：检查方法与管网改造</a></h3><p>工厂压缩空气泄漏和压降的常见原因、检查方法和改造方案：老旧镀锌管锈蚀、螺纹接头泄漏、管径偏小、枝状管网，用铝合金管道分段改造。</p><p class="small muted">2026-12-28</p></article><article class="app"><h3><a href="aluminum-pipe-supplier-vietnam.html">在越南采购铝合金压缩空气管道：仓库、交期、发票与质保</a></h3><p>在越南采购铝合金压缩空气管道：Airpipe Việt Nam 北部兴安、南部隆安两地仓库，1–3 天交货，越南开票，工程 5 年质保，越南工程师对接。</p><p class="small muted">2026-12-27</p></article><article class="app"><h3><a href="aluminum-pipe-boq.html">铝合金压缩空气管道材料清单（BOQ）怎么算</a></h3><p>铝合金压缩空气管道 BOQ 算量方法：管材按 5.8 m 每根计算、管件按图纸统计、DN63 以上卡箍单独计数、吊架和阀门补全，附示例清单格式。</p><p class="small muted">2026-12-26</p></article><article class="app"><h3><a href="compressed-air-ring-main.html">压缩空气环形管网设计：主管、支管与取气点</a></h3><p>工厂压缩空气环形管网怎么设计：环形与枝状对比、主管布置、顶部取气、坡度与排水、分区阀门、预留扩建，适用于铝合金压缩空气管道。</p><p class="small muted">2026-12-25</p></article><article class="app"><h3><a href="aluminum-pipe-test-reports.html">铝合金压缩空气管道耐压测试数据：爆破、真空、循环、阻燃</a></h3><p>AIRpipe 铝合金压缩空气管道测试数据：SGS 见证爆破试验、24 小时真空试验、DN200 三万次循环压力试验、Intertek UL 94 阻燃测试，附测试条件。</p><p class="small muted">2026-12-24</p></article><article class="app"><h3><a href="compressed-air-pipe-material.html">压缩空气管道选什么材质：铝合金、不锈钢还是 PPR</a></h3><p>压缩空气管道材质怎么选：铝合金管、不锈钢管、PPR 管、镀锌钢管的适用场景、压力温度限制和优缺点对比，以及越南工厂的常见选择。</p><p class="small muted">2026-12-23</p></article><article class="app"><h3><a href="aluminum-vs-galvanized-steel-pipe.html">铝合金压缩空气管道与镀锌钢管：8 项对比</a></h3><p>压缩空气管道选铝合金管还是镀锌钢管？从压降、生锈、空气质量、安装、重量、扩建、重复使用、成本 8 个方面对比，帮助越南工厂选材。</p><p class="small muted">2026-12-22</p></article><article class="app"><h3><a href="aluminum-pipe-fittings.html">铝合金压缩空气管道管件清单：三通、弯头、取气点、阀门</a></h3><p>AIRpipe 铝合金压缩空气管道管件一览：直接、弯头、三通、异径、螺纹转换、取气接头、墙挂式取气点、球阀、蝶阀、法兰、软管，附规格范围和卡箍计数规则。</p><p class="small muted">2026-12-21</p></article><article class="app"><h3><a href="aluminum-pipe-installation.html">铝合金压缩空气管道安装步骤：快插接头与卡箍</a></h3><p>铝合金压缩空气管道安装全过程：切管、倒角、插入深度、卡箍压凸、吊架、试压，附 DN20–DN200 插入深度和压凸参数及所需工具清单。</p><p class="small muted">2026-12-20</p></article><article class="app"><h3><a href="aluminum-air-pipe-sizing.html">压缩空气铝合金管道管径怎么选：流量×长度速查表</a></h3><p>压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。</p><p class="small muted">2026-12-19</p></article></div></div></section>
+ <section class="cta-band on-dark"><div class="wrap">
+ <div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
+ <div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
+diff --git a/zh/sitemap.xml b/zh/sitemap.xml
+index 82bfe3c..2062c3b 100644
+--- a/zh/sitemap.xml
++++ b/zh/sitemap.xml
+@@ -11,7 +11,7 @@
+   <url><loc>https://airpipecongnghiep.com/downloads.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+   <url><loc>https://airpipecongnghiep.com/about.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+   <url><loc>https://airpipecongnghiep.com/privacy.html</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
+-  <url><loc>https://airpipecongnghiep.com/knowledge.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
++  <url><loc>https://airpipecongnghiep.com/knowledge.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+   <url><loc>https://airpipecongnghiep.com/aluminum-air-pipe-sizing.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/aluminum-pipe-installation.html</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/aluminum-pipe-fittings.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+@@ -25,4 +25,5 @@
+   <url><loc>https://airpipecongnghiep.com/aluminum-pipe-colors.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/compressed-air-pipe-support-spacing.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/compressor-room-piping.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipecongnghiep.com/aluminum-pipe-nitrogen-vacuum.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
+ </urlset>
