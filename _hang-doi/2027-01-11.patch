@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index c798587..9a8d27e 100644
+index ed25006..cd02e6c 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -95,6 +95,23 @@
@@ -27,7 +27,7 @@ index c798587..9a8d27e 100644
  <div class="sec-head"><div><h2>Giới hạn vận hành theo catalogue</h2></div><p>Nguồn: AIRpipe Aluminium Catalogue, bản tiếng Việt 2025.</p></div>
  <div class="table-wrap wide"><table class="t"><thead><tr><th>Hạng mục</th><th>Giá trị</th></tr></thead><tbody>
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 5ffd6ce..323391c 100644
+index 4e1e795..9d470e5 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -101,7 +101,7 @@
@@ -7293,7 +7293,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-khi-nen-xuong-co-khi-gara.html b/kien-thuc-khi-nen-xuong-co-khi-gara.html
 new file mode 100644
-index 0000000..9552c2f
+index 0000000..dcd3077
 --- /dev/null
 +++ b/kien-thuc-khi-nen-xuong-co-khi-gara.html
 @@ -0,0 +1,140 @@
@@ -7321,7 +7321,7 @@ index 0000000..9552c2f
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223">
++<link rel="stylesheet" href="css/style.css?v=20261223b">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: bố trí và chọn ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: bố trí và chọn ống", "description": "Đường ống khí nén cho xưởng cơ khí, gara ô tô: dụng cụ dùng khí, mạch vòng quanh xưởng, nhánh từng khoang, cụm lọc điều áp, khí riêng cho phòng sơn.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-xuong-lap-rap-xe-tai.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-11", "dateModified": "2027-01-11", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gara ô tô nên bố trí đường ống khí nén thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống chính mạch vòng quanh tường trên tầm đầu người, mỗi khoang một nhánh thả xuống lấy khí từ đỉnh ống chính, có van, lọc, điều áp và cuộn dây khí; phòng sơn có nhánh và lọc riêng."}}, {"@type": "Question", "name": "Dụng cụ khí nén yếu thì có nên tăng áp máy nén không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên kiểm tra trước cỡ ống chính, độ dài và cỡ dây hơi, số khớp nối và rò rỉ. Tăng áp máy nén chỉ che lỗi và làm tốn điện thêm."}}, {"@type": "Question", "name": "Phòng sơn cần khí nén thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khí khô, sạch dầu và hạt rắn: có máy sấy, lọc tinh, lọc than hoạt tính khi máy nén có dầu, không dùng bộ tra dầu trên nhánh súng sơn."}}, {"@type": "Question", "name": "Súng thổi vệ sinh dùng áp bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "OSHA yêu cầu khí nén dùng để vệ sinh phải giảm xuống dưới 30 psi (khoảng 2 bar), có bảo vệ chống phoi và kính bảo hộ. Không thổi khí vào người."}}, {"@type": "Question", "name": "Ống khí nén cho gara nên dùng loại nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống hợp kim nhôm không gỉ, lắp nguội và dễ thêm điểm lấy khí. Tránh ống nhựa PPR, PVC cho ống chính và hạn chế ống thép mạ kẽm cho nhánh phòng sơn."}}]}</script>
@@ -7433,13 +7433,13 @@ index 0000000..9552c2f
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261223" defer></script>
-+<script src="js/ui.js?v=20261223" defer></script>
++<script src="js/main.js?v=20261223b" defer></script>
++<script src="js/ui.js?v=20261223b" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 3d218de..24af9f3 100644
+index c67d3b8..5627841 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -77,6 +77,7 @@

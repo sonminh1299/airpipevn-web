@@ -4255,7 +4255,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-boc-tach-ong-nhom-khi-nen.html b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 new file mode 100644
-index 0000000..7400ec0
+index 0000000..1655fd0
 --- /dev/null
 +++ b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 @@ -0,0 +1,159 @@
@@ -4283,7 +4283,7 @@ index 0000000..7400ec0
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223">
++<link rel="stylesheet" href="css/style.css?v=20261223b">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Bóc tách khối lượng ống nhôm khí nén từ bản vẽ: cách đếm và mẫu BOQ", "item": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bóc tách khối lượng ống nhôm khí nén từ bản vẽ: cách đếm và mẫu BOQ", "description": "Cách bóc tách khối lượng ống nhôm khí nén: tách tuyến theo DN, đổi mét ra cây 5,8 m, đếm khớp nối, co, tê, van, nối nhanh lấy khí, kẹp treo; kèm mẫu BOQ.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-kho-ong-va-phu-kien-1284.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Một cây ống nhôm khí nén AIRpipe dài bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Theo catalogue 2025, cây tiêu chuẩn dài 5,8 m; có loại 2,9 m theo yêu cầu."}}, {"@type": "Question", "name": "Đếm khớp nối thẳng thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Với mỗi đoạn thẳng nằm giữa hai phụ kiện, số khớp nối thẳng bằng số cây ống trong đoạn trừ 1. Cộng tất cả các đoạn lại."}}, {"@type": "Question", "name": "Nhánh nhỏ nên dùng tê giảm hay nối nhanh lấy khí?", "acceptedAnswer": {"@type": "Answer", "text": "Nối nhanh lấy khí lắp thẳng lên ống chính bằng cách khoan lỗ, không phải cắt ống, nên tiện khi thêm điểm dùng về sau. Tê giảm dùng khi thiết kế cần tiết diện lớn hơn hoặc theo chỉ định của tư vấn."}}, {"@type": "Question", "name": "Có cần cộng hao hụt khi bóc tách ống nhôm không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên cộng một ít dự phòng cho ống do cắt đoạn ngắn và cho phụ kiện nhỏ dễ thất lạc. Mức dự phòng do chủ đầu tư và nhà thầu thống nhất, ghi rõ trong BOQ."}}, {"@type": "Question", "name": "Airpipe Việt Nam có bóc tách giúp không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Gửi bản vẽ mặt bằng và sơ đồ nguyên lý, kỹ thuật bóc tách theo mã hàng và gửi lại BOQ cùng báo giá."}}]}</script>
@@ -4414,18 +4414,18 @@ index 0000000..7400ec0
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261223" defer></script>
-+<script src="js/ui.js?v=20261223" defer></script>
++<script src="js/main.js?v=20261223b" defer></script>
++<script src="js/ui.js?v=20261223b" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-ong-nhom-hay-ong-ma-kem.html b/kien-thuc-ong-nhom-hay-ong-ma-kem.html
-index bd444ca..fb94e9d 100644
+index 5bd37bb..55a131c 100644
 --- a/kien-thuc-ong-nhom-hay-ong-ma-kem.html
 +++ b/kien-thuc-ong-nhom-hay-ong-ma-kem.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223">
+ <link rel="stylesheet" href="css/style.css?v=20261223b">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén", "item": "https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén", "description": "So sánh ống hợp kim nhôm và ống thép mạ kẽm cho khí nén: thi công, gỉ trong ống, rò rỉ, tổn thất áp, mở rộng, tái sử dụng và chi phí vòng đời.", "inLanguage": "vi", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-11-01", "dateModified": "2026-12-04", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén", "description": "So sánh ống hợp kim nhôm và ống thép mạ kẽm cho khí nén: thi công, gỉ trong ống, rò rỉ, tổn thất áp, mở rộng, tái sử dụng và chi phí vòng đời.", "inLanguage": "vi", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-11-01", "dateModified": "2026-12-25", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html"}</script>
@@ -4466,7 +4466,7 @@ index bd444ca..fb94e9d 100644
  <div class="faq"><details><summary>Ống khí nén nên dùng nhôm hay mạ kẽm?</summary><p>Với mạng khí nén nhà xưởng dùng lâu dài, nhiều điểm lấy khí hoặc yêu cầu khí sạch, ống hợp kim nhôm thường có lợi hơn: không gỉ, nối nhanh, tháo lắp lại được. Ống mạ kẽm vẫn dùng được cho tuyến ngắn, hệ tạm hoặc khi đã có đường ống cũ còn tốt.</p></details><details><summary>Vì sao ống mạ kẽm làm bẩn khí nén?</summary><p>Khi tiện ren, lớp kẽm tại mối nối bị cắt mất nên thép bắt đầu gỉ từ đó. Hơi nước trong khí nén ngưng lại trong ống làm gỉ lan dần; vảy gỉ bong ra theo dòng khí tới bộ lọc, van và thiết bị.</p></details><details><summary>Tổn thất áp suất trên đường ống làm tốn điện bao nhiêu?</summary><p>Theo sổ tay Improving Compressed Air System Performance của chương trình Compressed Air Challenge (Bộ Năng lượng Hoa Kỳ), mỗi 2 psi (khoảng 0,14 bar) tăng áp suất làm việc cần thêm khoảng 1% chi phí điện, tức khoảng 7% cho mỗi 1 bar.</p></details><details><summary>Ống nhôm đắt hơn ống mạ kẽm thì có đáng không?</summary><p>Giá vật tư ống nhôm cao hơn, nhưng cần so cả nhân công lắp, thời gian dừng máy khi thi công, điện năng cho phần sụt áp, rò rỉ và chi phí sửa chữa trong nhiều năm. Gửi mặt bằng để nhận báo giá phương án ống nhôm và so với phương án hiện có.</p></details><details><summary>Có nối ống nhôm vào đường ống mạ kẽm cũ được không?</summary><p>Được, bằng khớp nối ren BSP hoặc mặt bích trong hệ phụ kiện AIRpipe. Nên đặt bộ lọc tại điểm chuyển tiếp nếu đường ống cũ đã có cặn gỉ.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 83121c6..81dd3f1 100644
+index c288e71..67acd45 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -53,6 +53,7 @@
@@ -4478,7 +4478,7 @@ index 83121c6..81dd3f1 100644
  </div></div>
  <div class="hub-group" id="thi-cong"><h2>Thi công, cải tạo và bảo trì</h2><div class="cards-2">
 diff --git a/phu-kien-ong-nhom-khi-nen.html b/phu-kien-ong-nhom-khi-nen.html
-index 71d8e2d..817acda 100644
+index 3e45a96..438cfaa 100644
 --- a/phu-kien-ong-nhom-khi-nen.html
 +++ b/phu-kien-ong-nhom-khi-nen.html
 @@ -74,7 +74,7 @@

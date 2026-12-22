@@ -1,5 +1,5 @@
 diff --git a/giai-phap-nuoc-sach-inox.html b/giai-phap-nuoc-sach-inox.html
-index 5701832..b95e693 100644
+index 10dce79..ef4d7d3 100644
 --- a/giai-phap-nuoc-sach-inox.html
 +++ b/giai-phap-nuoc-sach-inox.html
 @@ -60,7 +60,7 @@
@@ -5979,7 +5979,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-ong-inox-304-hay-316.html b/kien-thuc-ong-inox-304-hay-316.html
 new file mode 100644
-index 0000000..6d740cc
+index 0000000..e98bf75
 --- /dev/null
 +++ b/kien-thuc-ong-inox-304-hay-316.html
 @@ -0,0 +1,142 @@
@@ -6007,7 +6007,7 @@ index 0000000..6d740cc
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223">
++<link rel="stylesheet" href="css/style.css?v=20261223b">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "item": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "description": "Chọn ống inox 304 hay 316L: khác nhau ở molypden, ngưỡng clorua trong nước, nhiệt độ, môi trường ven biển, hóa chất; bảng chọn cho nước sạch và khí nén.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-ong-inox-noi-ep-cong-trinh-944.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-08", "dateModified": "2027-01-08", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống inox 304 và 316L khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "316L có thêm khoảng 2–3% molypden và carbon thấp, nên chống ăn mòn rỗ do clorua tốt hơn 304. Giá vật tư 316L cao hơn."}}, {"@type": "Question", "name": "Nước sinh hoạt dùng ống inox 304 được không?", "acceptedAnswer": {"@type": "Answer", "text": "Phần lớn nước máy đô thị dùng 304 được. Nếu clorua trong nước vượt khoảng 200 mg/L, như nước giếng khoan hoặc vùng nhiễm mặn, nên chọn 316L. Hãy xem chỉ tiêu clorua trong phiếu phân tích nước."}}, {"@type": "Question", "name": "Clorua và clo dư khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Clo dư là chất khử trùng trong nước máy, quy chuẩn yêu cầu khoảng 0,2–1,0 mg/L. Clorua là muối hòa tan, quy chuẩn cho phép đến 250 hoặc 300 mg/L. Clorua là yếu tố chính quyết định chọn 304 hay 316L."}}, {"@type": "Question", "name": "Ống inox cho khí nén nên dùng 304 hay 316L?", "acceptedAnswer": {"@type": "Answer", "text": "Trong xưởng khô, khí đã qua máy sấy, 304 thường đủ. Chọn 316L cho khu hóa chất, khu rửa bằng chất tẩy có clo, chế biến thủy sản hoặc ống ngoài trời gần biển."}}, {"@type": "Question", "name": "Nước nóng dùng ống inox mác nào?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiệt độ cao làm giảm ngưỡng clorua cho phép. Với nước nóng, cung cấp nhiệt độ làm việc và phiếu phân tích nước cho nhà sản xuất để chọn mác và gioăng phù hợp."}}]}</script>
@@ -6121,18 +6121,18 @@ index 0000000..6d740cc
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261223" defer></script>
-+<script src="js/ui.js?v=20261223" defer></script>
++<script src="js/main.js?v=20261223b" defer></script>
++<script src="js/ui.js?v=20261223b" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-tinh-luu-luong-khi-nen.html b/kien-thuc-tinh-luu-luong-khi-nen.html
-index 18000f4..e99d0ba 100644
+index 7394a01..9cff70b 100644
 --- a/kien-thuc-tinh-luu-luong-khi-nen.html
 +++ b/kien-thuc-tinh-luu-luong-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223">
+ <link rel="stylesheet" href="css/style.css?v=20261223b">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "item": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2027-01-08", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
@@ -6172,7 +6172,7 @@ index 18000f4..e99d0ba 100644
  <div class="faq"><details><summary>Tính lưu lượng khí nén cho xưởng như thế nào?</summary><p>Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm.</p></details><details><summary>Công thức tính lượng khí xi lanh tiêu thụ?</summary><p>Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút.</p></details><details><summary>1 CFM bằng bao nhiêu m³/h?</summary><p>1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút.</p></details><details><summary>Có nên cộng dự phòng khi tính lưu lượng không?</summary><p>Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu.</p></details><details><summary>Lưu lượng FAD là gì?</summary><p>FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị.</p></details><details><summary>Tính xong lưu lượng thì chọn ống thế nào?</summary><p>Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 62cc1a4..3d218de 100644
+index 2259ce0..c67d3b8 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -81,6 +81,7 @@
@@ -6184,7 +6184,7 @@ index 62cc1a4..3d218de 100644
  </div></div></div></section><section class="cta-band on-dark"><div class="wrap">
  <div><h2>Gửi bản vẽ P&amp;ID hoặc CAD mặt bằng hệ thống</h2><p>Kỹ thuật bên Airpipe sẽ bóc tách khối lượng chi tiết và đề xuất phương án đường ống, chứng nhận cho hồ sơ dự án của bạn.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
 diff --git a/ong-inox-aquapipe.html b/ong-inox-aquapipe.html
-index 177ec4b..22829c8 100644
+index c8080b1..e192538 100644
 --- a/ong-inox-aquapipe.html
 +++ b/ong-inox-aquapipe.html
 @@ -136,7 +136,7 @@
