@@ -1,0 +1,40 @@
+1
+00:00:01,000 --> 00:00:04,050
+QUY TRÌNH SẢN XUẤT ỐNG INOX
+Dây chuyền tự động hóa
+
+2
+00:00:04,000 --> 00:00:09,600
+AIRpipe – dây chuyền sản xuất ống inox tự động
+
+3
+00:00:10,000 --> 00:00:13,100
+Cán định hình ống hoàn toàn tự động
+
+4
+00:00:14,000 --> 00:00:17,100
+Điều khiển số hóa toàn tuyến
+
+5
+00:00:18,200 --> 00:00:22,800
+Hàn laser độ chính xác cao
+
+6
+00:00:23,500 --> 00:00:27,600
+Làm phẳng mối hàn bên trong ngay trên dây chuyền
+
+7
+00:00:28,500 --> 00:00:31,800
+Ủ sáng (xử lý nhiệt) theo tiêu chuẩn GB
+
+8
+00:00:33,000 --> 00:00:36,900
+Nắn chỉnh định hướng linh hoạt
+
+9
+00:00:38,000 --> 00:00:41,600
+Cắt ống CNC độ chính xác cao
+
+10
+00:00:41,800 --> 00:00:48,400
+AIRpipe – bảo vệ nguồn nước sạch cho bạn
