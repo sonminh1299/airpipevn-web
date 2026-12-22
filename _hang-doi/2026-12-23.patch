@@ -7559,12 +7559,12 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-chon-duong-kinh-ong-khi-nen.html b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
-index f6b7ab4..7696647 100644
+index 382e637..6b6a022 100644
 --- a/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 +++ b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223b">
+ <link rel="stylesheet" href="css/style.css?v=20261223c">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài", "item": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài", "description": "Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.", "inLanguage": "vi", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-11-10", "dateModified": "2026-11-10", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài", "description": "Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.", "inLanguage": "vi", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-11-10", "dateModified": "2026-12-23", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html"}</script>
@@ -7622,7 +7622,7 @@ index f6b7ab4..7696647 100644
  <h2>Bài liên quan</h2><ul class="rel"><li><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html"><img src="img/t-kien-thuc-ap-luc-lam-viec-thu-pha-huy.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</b></span></a></li><li><a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html"><img src="img/t-kien-thuc-ong-nhom-hay-ong-ma-kem.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</b></span></a></li><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén AIRpipe DN20–DN200</b></span></a></li></ul>
  <aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 diff --git a/kien-thuc-ong-nhom-hay-ong-ma-kem.html b/kien-thuc-ong-nhom-hay-ong-ma-kem.html
-index 3ba472c..5bd37bb 100644
+index 9507873..1baf453 100644
 --- a/kien-thuc-ong-nhom-hay-ong-ma-kem.html
 +++ b/kien-thuc-ong-nhom-hay-ong-ma-kem.html
 @@ -91,6 +91,7 @@
@@ -7635,7 +7635,7 @@ index 3ba472c..5bd37bb 100644
  
 diff --git a/kien-thuc-ong-ppr-khi-nen.html b/kien-thuc-ong-ppr-khi-nen.html
 new file mode 100644
-index 0000000..f1eb0d2
+index 0000000..a14acef
 --- /dev/null
 +++ b/kien-thuc-ong-ppr-khi-nen.html
 @@ -0,0 +1,138 @@
@@ -7663,7 +7663,7 @@ index 0000000..f1eb0d2
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223b">
++<link rel="stylesheet" href="css/style.css?v=20261223c">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Có nên dùng ống PPR, ống nhựa cho đường ống khí nén?", "item": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Có nên dùng ống PPR, ống nhựa cho đường ống khí nén?", "description": "Ống PPR, PVC cho khí nén: vì sao áp danh định PN không áp dụng thẳng, rủi ro vỡ văng mảnh, nhiệt độ, dầu máy nén; khi nào dùng được và nên thay bằng gì.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-phong-may-nen-ong-nhom-xanh-1037.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống PPR PN20 có dùng cho khí nén 8 bar được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nên. PN20 là áp làm việc cho nước ở 20 °C. Với khí nén, nhà sản xuất ống cấp nước thường không công bố số liệu, áp cho phép còn giảm khi nóng, và khi vỡ khí giải phóng năng lượng đột ngột."}}, {"@type": "Question", "name": "Vì sao ống PVC dẫn khí nén nguy hiểm?", "acceptedAnswer": {"@type": "Answer", "text": "PVC cứng và giòn. Khi quá áp hoặc va đập, ống có thể vỡ thành mảnh và bị khí đẩy văng ra. OSHA đã cảnh báo về rủi ro này từ năm 1988."}}, {"@type": "Question", "name": "Ống PPR chạy khí nén mấy năm không sao, có cần thay không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên lên kế hoạch thay, ưu tiên đoạn gần máy nén và đoạn qua khu có người. Nhựa lão hóa theo nhiệt và thời gian, nên việc chưa có sự cố không có nghĩa rủi ro giảm."}}, {"@type": "Question", "name": "Có loại ống nhựa nào dùng cho khí nén không?", "acceptedAnswer": {"@type": "Answer", "text": "Có những hệ ống nhựa được thiết kế riêng cho khí nén, có công bố áp lực cho khí. OSHA cho phép một số loại ống ABS như vậy. Điều kiện là dùng đúng hệ và đúng thông số nhà sản xuất."}}, {"@type": "Question", "name": "Thay ống PPR bằng ống gì cho khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Ống kim loại có chứng nhận áp lực cho khí nén: ống hợp kim nhôm cho phần lớn nhà xưởng, ống inox cho khu ẩm ướt, thực phẩm, hóa chất, hoặc ống thép khi cần cùng hệ với PCCC."}}]}</script>
@@ -7773,13 +7773,13 @@ index 0000000..f1eb0d2
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261223b" defer></script>
-+<script src="js/ui.js?v=20261223b" defer></script>
++<script src="js/main.js?v=20261223c" defer></script>
++<script src="js/ui.js?v=20261223c" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 41affc6..c288e71 100644
+index b821611..3f95850 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -46,6 +46,7 @@

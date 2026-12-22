@@ -1,31 +1,47 @@
 /* AIRpipe Công Nghiệp: script chung
-   Cấu hình đo lường: điền mã GA4 (dạng G-XXXXXXXXXX) vào GA_ID để bật Google Analytics.
-   Khi GA_ID để trống, website không tải bất kỳ mã theo dõi nào. */
+   Đo lường: Google Analytics 4, chỉ chạy trên tên miền chính. Mở trang có ?noibo=1 một lần để máy đó không bị tính (?noibo=0 để tính lại). */
 (function () {
   'use strict';
-  var GA_ID = '';                        // ví dụ: 'G-AB12CD34EF'
+  var GA_ID = 'G-TJLH9FB6W5';
   var LIVE_HOST = /(^|\.)airpipevn\.com$/;
   var MAX_UPLOAD = 10 * 1024 * 1024;     // FormSubmit: tối đa 10 MB tổng tệp đính kèm
 
-  /* ---------- Google Analytics 4 (chỉ tải khi có GA_ID) ---------- */
+  /* ---------- Google Analytics 4 ---------- */
+  var OWN = false;
+  try {
+    var nb = new URLSearchParams(location.search).get('noibo');
+    if (nb === '1') localStorage.setItem('ap_noibo', '1'); else if (nb === '0') localStorage.removeItem('ap_noibo');
+    OWN = localStorage.getItem('ap_noibo') === '1';
+  } catch (e) {}
+  if (!LIVE_HOST.test(location.hostname) || OWN) GA_ID = '';
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   if (GA_ID) {
-    var s = document.createElement('script');
-    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(s);
-    gtag('js', new Date()); gtag('config', GA_ID);
+    gtag('js', new Date());
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    var loadGa = function () {
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    };
+    if (document.readyState === 'complete') loadGa(); else window.addEventListener('load', loadGa);
   }
   function track(name, params) { if (GA_ID) { try { gtag('event', name, params || {}); } catch (e) {} } }
+  window.apTrack = track;
+  /* khách gửi biểu mẫu thành công: chỉ tính khi FormSubmit đã nhận và trả về trang cảm ơn */
+  try {
+    if (/\/cam-on\.html$/.test(location.pathname) && sessionStorage.getItem('ap_gui')) {
+      track('generate_lead', { form_name: sessionStorage.getItem('ap_gui') }); sessionStorage.removeItem('ap_gui');
+    }
+  } catch (e) {}
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a');
     if (!a) return;
     var href = a.getAttribute('href') || '';
-    if (href.indexOf('tel:') === 0) track('click_call', { link_url: href });
-    else if (href.indexOf('zalo.me') > -1) track('click_zalo', { link_url: href });
-    else if (href.indexOf('mailto:') === 0) track('click_email', { link_url: href });
-    else if (/\.pdf($|\?)/i.test(href)) track('file_download', { file_name: href.split('/').pop(), link_url: href });
+    if (href.indexOf('tel:') === 0) track('click_call', { page_path: location.pathname });
+    else if (href.indexOf('zalo.me') > -1) track('click_zalo', { page_path: location.pathname });
+    else if (href.indexOf('mailto:') === 0) track('click_email', { page_path: location.pathname });
   });
 
   /* ---------- menu chính ---------- */
@@ -391,7 +407,8 @@
       return;
     }
     if (live) {
-      track('generate_lead', { form_name: form.getAttribute('data-form') || 'boq', page_path: location.pathname });
+      try { sessionStorage.setItem('ap_gui', form.getAttribute('data-form') || 'boq'); } catch (err) {}
+      track('form_gui', { page_path: location.pathname });
       var btn = form.querySelector('button[type=submit]');
       btn.disabled = true; btn.textContent = 'Đang gửi...';
       return; // gửi thật tới FormSubmit; trang cam-on.html chỉ hiện sau khi FormSubmit nhận dữ liệu

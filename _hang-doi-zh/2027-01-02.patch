@@ -1098,7 +1098,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/zh/knowledge.html b/zh/knowledge.html
-index 7051404..2a235cc 100644
+index 3fc3315..2848e3c 100644
 --- a/zh/knowledge.html
 +++ b/zh/knowledge.html
 @@ -36,7 +36,7 @@
@@ -1112,7 +1112,7 @@ index 7051404..2a235cc 100644
  <div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
 diff --git a/zh/rented-factory-air-piping.html b/zh/rented-factory-air-piping.html
 new file mode 100644
-index 0000000..72c27af
+index 0000000..ee13f41
 --- /dev/null
 +++ b/zh/rented-factory-air-piping.html
 @@ -0,0 +1,94 @@
@@ -1137,8 +1137,8 @@ index 0000000..72c27af
 +<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
 +<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223b">
-+<link rel="stylesheet" href="css/zh.css?v=20261223b">
++<link rel="stylesheet" href="css/style.css?v=20261223c">
++<link rel="stylesheet" href="css/zh.css?v=20261223c">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://airpipecongnghiep.com/knowledge.html"}, {"@type": "ListItem", "position": 3, "name": "租赁厂房压缩空气管道：怎样做到搬迁时拆装再用", "item": "https://airpipecongnghiep.com/rented-factory-air-piping.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "租赁厂房压缩空气管道：怎样做到搬迁时拆装再用", "description": "在越南租标准厂房，压缩空气管道怎样做才能搬迁时带走：明装布置、与房东确认事项、铝合金管道拆卸步骤、重装前检查，以及哪些部件要更换。", "inLanguage": "zh-Hans", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "Minh Sơn", "jobTitle": "项目部经理"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam"}, "mainEntityOfPage": "https://airpipecongnghiep.com/rented-factory-air-piping.html", "image": "https://airpipecongnghiep.com/img/khi-nen-nha-xuong-1258.webp"}</script>
@@ -1206,8 +1206,8 @@ index 0000000..72c27af
 +<div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
 +</div></footer>
 +<nav class="mbar" aria-label="快速联系"><a href="tel:+84399926695">电话</a><a href="https://zalo.me/0399926695">Zalo</a><a href="quote.html">询价</a></nav>
-+<script src="js/main-zh.js?v=20261223b" defer></script>
-+<script src="js/ui.js?v=20261223b" defer></script>
++<script src="js/main-zh.js?v=20261223c" defer></script>
++<script src="js/ui.js?v=20261223c" defer></script>
 +</body>
 +</html>
 diff --git a/zh/sitemap.xml b/zh/sitemap.xml
