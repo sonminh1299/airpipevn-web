@@ -311,17 +311,18 @@
   },
   {
    "spec": "tools/reels/specs/r03-chon-co-ong.json",
-   "status": "cho_duyet",
-   "file": "reel-r03-chon-co-ong.mp4",
+   "status": "posted",
+   "file": "reel-r03-chon-co-ong-b.mp4",
    "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
    "voice": "tools/reels/specs/r03-adam.wav",
    "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
-   "note": "Giọng Adam. 6/7 ảnh chưa từng dùng trong reels",
-   "youtube_id": "1dfVW0uHLX0",
+   "note": "Giọng Adam. 22/12 thay ảnh slide 7 vì trùng r01. Bản cũ 1dfVW0uHLX0 (riêng tư) chưa xóa.",
+   "youtube_id": "0rgRUU66D5o",
    "uploaded": "2026-12-21 ban 2 anh moi, Riêng tư, chờ anh Sơn duyệt",
    "ai_label": true,
-   "ngay": "2026-12-21",
-   "youtube_id_cu": "tj6PWG3bMi0 (ban anh cu, rieng tu, cho anh Son dong y xoa)"
+   "ngay": "2026-12-22",
+   "youtube_id_cu": "tj6PWG3bMi0 (ban anh cu, rieng tu, cho anh Son dong y xoa)",
+   "url": "https://youtube.com/shorts/0rgRUU66D5o"
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
