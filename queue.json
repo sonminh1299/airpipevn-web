@@ -266,7 +266,7 @@
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
-  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng.",
+  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng. Từ 22/12/2026 reels làm theo mẫu v2: đọc tools/reels_v2/README.md và project doc claude/mau-reels-v2.md.",
   "next_type": "video"
  },
  "reels": [
