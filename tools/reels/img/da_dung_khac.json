@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "img": "img/pk/cut90.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/khopnoi.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/matbich.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/noinhanh.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/ongmem.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/te.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/tegiam.png",
+  "bai": "r04"
+ },
+ {
+  "img": "img/pk/vanbuom.png",
+  "bai": "r04"
+ }
+]

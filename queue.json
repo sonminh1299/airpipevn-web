@@ -267,7 +267,7 @@
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
   "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng.",
-  "next_type": "reel"
+  "next_type": "video"
  },
  "reels": [
   {
@@ -308,8 +308,13 @@
   },
   {
    "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
-   "status": "pending",
-   "note": "Da doi 5/7 anh moi (catalogue, Douyin) 21/12, check_anh DAT"
+   "status": "posted",
+   "note": "Mẫu v2 (tools/reels_v2). Giọng NamMinh. Anh Sơn yêu cầu đăng luôn 22/12.",
+   "ngay": "2026-12-22",
+   "youtube_id": "wT52Y1NLbn8",
+   "url": "https://youtube.com/shorts/wT52Y1NLbn8",
+   "file": "reel-r04-phu-kien-ong-nhom.mp4",
+   "file_tiktok": "reel-r04-phu-kien-ong-nhom-TIKTOK.mp4"
   },
   {
    "spec": "tools/reels/specs/r06-nha-may-airpipe.json",
