@@ -1,0 +1,66 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:I;font-weight:600;src:url(a/Inter-SemiBold.otf)}@font-face{font-family:I;font-weight:700;src:url(a/Inter-Bold.otf)}@font-face{font-family:I;font-weight:800;src:url(a/Inter-ExtraBold.otf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;font-family:I;background:#eaf2f9}
+.s{position:absolute;inset:0;overflow:hidden;background:radial-gradient(900px 700px at 80% 12%,#fff 0,#f3f8fc 55%,#dfebf5 100%)}
+.s>*{position:absolute}
+h1{left:64px;top:282px;width:952px;font-weight:800;font-size:92px;line-height:1.08;letter-spacing:-2.5px;color:#0b2a55}
+h1 span{display:block}h1 b{color:#1a86dc;font-weight:800}
+.sub{left:66px;font-weight:600;font-size:42px;color:#46617f;width:950px}
+.ph{left:0;width:1080px;overflow:hidden;box-shadow:0 20px 50px #0b2a5526}.ph img{position:absolute;left:50%;top:50%}
+.c{background:#fff;border-radius:36px;box-shadow:0 24px 50px #0b2a552e,0 3px 8px #0b2a5514;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 14px 22px}
+.c img{margin:auto;max-width:88%;object-fit:contain;filter:drop-shadow(0 14px 12px #0b2a5540)}
+.c p{font-weight:700;color:#0b2a55;text-align:center;line-height:1.12}
+#logo{position:absolute;left:58px;top:140px;height:92px;padding:14px 20px;background:#fff;border-radius:24px;box-shadow:0 8px 24px #0b2a5524;z-index:20}#logo img{height:64px;display:block}
+#bar{position:absolute;right:64px;top:176px;display:flex;gap:10px;z-index:20}#bar i{width:58px;height:12px;border-radius:6px;background:#bcd0e2;overflow:hidden;box-shadow:0 1px 3px #0003}#bar u{display:block;height:100%;background:#1a86dc}
+#cta{position:absolute;left:50%;top:1566px;transform:translateX(-50%);background:#1a86dc;color:#fff;font-weight:700;font-size:44px;padding:20px 44px;border-radius:50px;white-space:nowrap;box-shadow:0 14px 30px #1a86dc59;z-index:20}
+.pipeV{position:absolute;top:-20px;height:1960px;width:190px;z-index:15;background:linear-gradient(90deg,#0c5aa8,#2b9af0 22%,#8fd0ff 36%,#2b95ea 52%,#0f63b4 85%,#0a4685);box-shadow:0 0 60px #0b2a5566}
+.pipeV i{position:absolute;left:-26px;width:242px;height:250px;top:820px;border-radius:22px;background:linear-gradient(90deg,#23323a,#596d76 22%,#a9bbc3 36%,#54676f 52%,#2b3a41 88%,#1c282e)}.pipeV i:after,.pipeV i:before{content:"";position:absolute;left:-10px;right:-10px;height:34px;border-radius:12px;background:inherit;top:16px}.pipeV i:after{top:auto;bottom:16px}
+.ring{border:9px solid #ff8a00;border-radius:60px;box-shadow:0 0 0 8px #ff8a0033}
+.k{display:flex;align-items:center;gap:26px;background:#fff;border-radius:30px;font-weight:800;font-size:54px;color:#0b2a55;padding:0 38px;box-shadow:0 20px 44px #0b2a5529}
+.k svg{width:66px;height:66px;flex:none}
+.fl{left:-20px;top:1748px;width:1120px;height:74px;background:linear-gradient(180deg,#0f63b4,#2b9af0 24%,#8fd0ff 38%,#2389df 58%,#0a4685);box-shadow:0 18px 30px #0b2a5533}.fl i{position:absolute;top:-10px;height:94px;width:120px;border-radius:12px;background:linear-gradient(180deg,#2b3a41,#596d76 24%,#a9bbc3 38%,#54676f 56%,#1c282e)}</style><body><div id=root></div>
+<div id=logo><img src=a/logo.png></div><div id=bar></div><div id=cta>Zalo 0399 926 695 · airpipevn.com</div>
+<script>/*TL*/
+const tt=new URLSearchParams(location.search).get('tt'); if(tt)cta.style.display='none';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x*x*(3-2*x)},sp=x=>{x=cl(x);return x==0?0:1-Math.exp(-6.5*x)*Math.cos(9*x)*(1-x)};
+const card=(id,x,y,w,h,img,ih,lab,fs=38)=>`<div class=c id=${id} style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src=a/${img}.png style="height:${ih}px"><p style="font-size:${fs}px">${lab}</p></div>`;
+const ck='<svg viewBox="0 0 66 66"><circle cx=33 cy=33 r=33 fill="#1a86dc"/><path class=ck d="M18 34l11 11 20-23" fill=none stroke="#fff" stroke-width=8 stroke-linecap=round stroke-linejoin=round pathLength=1 stroke-dasharray=1 /></svg>';
+const G=[['matbich','Mặt bích'],['vanbuom','Van bướm'],['te','Tê'],['tegiam','Tê giảm'],['cut90','Cút 90°'],['khopnoi','Khớp nối'],['noinhanh','Nối nhanh'],['vancaudong','Van cầu'],['ongmem','Ống mềm']];
+const S=[
+`<h1><span>Phụ kiện ống nhôm</span><span>khí nén: <b>đủ bộ?</b></span></h1>`+G.map((g,i)=>card('g'+i,58+(i%3)*328,526+(i/3|0)*338,308,318,g[0],g[0]=='ongmem'?48:178,g[1],40)).join(''),
+`<h1><span>Ra khỏi phòng</span><span><b>máy nén khí</b></span></h1><div class=sub style="top:498px">Nối máy, bình chứa với đường ống chính</div><div class=ph style="top:586px;height:560px"><img id=p1 src=a/dy-sullair-ong-xanh-1.jpg style="width:1080px"></div>`+card('b0',70,1050,450,470,'matbich',318,'Mặt bích',50)+card('b1',560,1050,450,470,'vanbuomtay',318,'Van bướm',50),
+`<h1><span>Rẽ nhánh, đổi hướng</span><span><b>trên tuyến ống</b></span></h1><div class=ph style="top:508px;height:600px"><img id=p2 src=a/cat-phong-may-ong-nhom-xanh.jpg style="width:1080px"></div>`+[['te','Tê'],['tegiam','Tê giảm'],['cut90','Cút 90°'],['khopnoi','Khớp nối']].map((g,i)=>card('t'+i,60+i*243,1070,231,400,g[0],[172,190,206,190][i],g[1],38)).join(''),
+`<h1><span>Giảm rung,</span><span>bù giãn nở: <b>ống mềm</b></span></h1><div class=ph style="top:540px;height:700px"><div class=dg style="position:absolute;left:0;top:0;transform-origin:0 0"><img src=a/sodo.png style="position:absolute;left:0;top:0;width:2063.0px"><div class=ring id=r0 style="position:absolute;left:478px;top:432px;width:330px;height:112px"></div></div></div>`+card('h0',120,1130,840,380,'ongmem',150,'Ống mềm kim loại',48),
+`<h1><span>Xuống từng máy,</span><span><b>từng điểm dùng khí</b></span></h1><div class=ph style="top:508px;height:660px"><div class=dg style="position:absolute;left:0;top:0;transform-origin:0 0"><img src=a/sodo.png style="position:absolute;left:0;top:0;width:2063.0px"></div></div>`+card('n0',70,1050,450,470,'noinhanh',318,'Nối nhanh',50)+card('n1',560,1050,450,470,'vancau',210,'Van cầu',50),
+`<h1><span>Cùng một hệ,</span><span><b>dùng đồng bộ</b></span></h1><div class=ph style="top:508px;height:720px"><img id=p5 src=a/ap-xuong-co-khi-may-nen.jpg style="width:1080px"></div><div class=k id=k0 style="left:90px;top:1150px;width:900px;height:120px">${ck}Lắp bằng khớp nối</div><div class=k id=k1 style="left:90px;top:1288px;width:900px;height:120px">${ck}Không cần hàn</div><div class=k id=k2 style="left:90px;top:1426px;width:900px;height:120px">${ck}Không cần tiện ren</div>`,
+`<h1><span>Gửi bản vẽ,</span><span><b>nhận trọn bộ</b></span></h1><div class=ph style="top:508px;height:560px"><img id=p6 src=a/dy-sullair-ong-xanh-2.jpg style="width:1080px"></div><div class=c id=bq style="left:90px;top:900px;width:900px;height:630px;align-items:stretch;justify-content:flex-start;padding:42px 44px"><p style="font-size:50px;font-weight:800;text-align:left">Danh mục phụ kiện theo bản vẽ</p><div id=ls style="display:grid;grid-template-columns:1fr 1fr;gap:34px 20px;margin-top:44px">${['Ống nhôm','Mặt bích,<br>van bướm','Tê, tê giảm','Cút, khớp nối','Ống mềm','Nối nhanh,<br>van cầu'].map(x=>`<div style="display:flex;gap:16px;align-items:center;font-weight:700;font-size:39px;color:#0b2a55;height:112px;line-height:1.1">${ck.replace('<svg','<svg width=60 height=60 style="flex:none"')}${x}</div>`).join('')}</div></div>`,
+`<div id=ec style="inset:0"><div style="position:absolute;left:50%;top:300px;transform:translateX(-50%);background:#fff;border-radius:44px;padding:34px 48px;box-shadow:0 20px 50px #0b2a5526"><img src=a/logo.png style="display:block;height:200px"></div><p style="position:absolute;top:610px;width:1080px;text-align:center;font-weight:800;font-size:76px;line-height:1.14;letter-spacing:-1.5px;color:#0b2a55">Tư vấn, bóc tách<br>phụ kiện ống nhôm</p></div><div id=ph8 style="left:70px;top:850px;width:940px;height:250px;border-radius:44px;background:linear-gradient(180deg,#0f63b4,#2b9af0 26%,#6fc0ff 42%,#2389df 60%,#0d56a0);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 26px 60px #1a86dc66"><span style="font-weight:700;font-size:44px;text-shadow:0 2px 8px #0b2a5599">${tt?'Hotline':'Zalo / Hotline'}</span><span style="font-weight:800;font-size:112px;letter-spacing:-1px;line-height:1.1;text-shadow:0 3px 12px #0b2a55aa">0399 926 695</span></div>${tt?'':'<p id=w8 style="top:1150px;width:1080px;text-align:center;font-weight:800;font-size:64px;color:#1a86dc">airpipevn.com</p>'}<div id=rw style="left:0;top:1290px;width:1080px;height:230px;display:flex;justify-content:center;align-items:center;gap:44px">${['matbich','cut90','te','khopnoi','noinhanh'].map(x=>`<img src=a/${x}.png style="height:168px;max-width:170px;object-fit:contain;filter:drop-shadow(0 14px 12px #0b2a5540)">`).join('')}</div>`];
+root.innerHTML=S.map((x,i)=>`<div class=s id=S${i}><div class=fl><i style="left:${180+(i*170)%700}px"></i></div>${x}</div>`).join('')+'<div class=pipeV id=pv><i></i></div>';
+bar.innerHTML='<i><u></u></i>'.repeat(8);
+const $=q=>document.getElementById(q);
+const pop=(e,t,r=0)=>{const k=sp(t/.75);e.style.opacity=cl(t/.12);e.style.transform=`translateY(${(1-k)*120}px) scale(${.6+.4*k}) rotate(${(1-k)*r}deg)`};
+const tick=(e,t)=>e.querySelectorAll('.ck').forEach(c=>c.setAttribute('stroke-dashoffset',1-eo(t/.35)));
+const cam=(i,X,Y,z,vw,vh)=>{const d=$('S'+i).querySelector('.dg');d.style.transform=`translate(${vw/2-X*z}px,${vh/2-Y*z}px) scale(${z})`};
+const L=(a,b,k)=>a+(b-a)*k;
+window.seek=t=>{let n=0;for(let i=0;i<8;i++)if(t>=ST[i])n=i;
+ const TR=.55,x=n?cl((t-ST[n]+.12)/TR):1,nx=n<7&&t>ST[n+1]-.12?n+1:n;
+ let tr=1,cur=n;if(n<7&&t>=ST[n+1]-.12){cur=n+1}; tr=cur?cl((t-(ST[cur]-.12))/TR):1; const e=eio(tr),dirR=cur%2==1;
+ for(let i=0;i<8;i++){const s=$('S'+i),v=i==cur||(i==cur-1&&tr<1);s.style.display=v?'block':'none';s.style.zIndex=i==cur?2:1;s.style.clipPath='none'}
+ const px=dirR?L(-240,1290,e):L(1290,-240,e);pv.style.display=tr<1?'block':'none';pv.style.left=(px-95)+'px';
+ if(tr<1)$('S'+cur).style.clipPath=dirR?`inset(0 ${Math.max(0,1080-px)}px 0 0)`:`inset(0 0 0 ${Math.max(0,px)}px)`;
+ [...bar.children].forEach((b,i)=>b.firstChild.style.width=100*cl((t-ST[i])/((ST[i+1]||TOTAL)-ST[i]))+'%');
+ for(const i of [cur-1,cur]){if(i<0)continue;const q=t-ST[i],D=(ST[i+1]||TOTAL)-ST[i];
+  $('S'+i).querySelectorAll('h1 span').forEach((h,j)=>{const k=i?eo((q-.12-j*.12)/.5):1;h.style.opacity=k;h.style.transform=`translateX(${(1-k)*-70}px)`});
+  $('S'+i).querySelectorAll('.sub').forEach(h=>h.style.opacity=eo((q-.45)/.5));
+  const kb=(id,dx,z0,z1,y=0)=>{const k=q/D;$(id).style.transform=`translate(calc(-50% + ${L(-dx,dx,k)}px),calc(-50% + ${y}px)) scale(${L(z0,z1,k)})`};
+  if(i==0)G.forEach((g,j)=>{const e=$('g'+j);pop(e,q+.8-j*.13,j%2?8:-8);const im=e.querySelector('img');im.style.transform=`rotate(${Math.sin(q*1.7+j)*4}deg)`;const w=cl((q-4.2-j*.12)/.4);e.style.boxShadow=w>0&&w<1?'0 0 0 7px #1a86dc,0 24px 50px #0b2a552e':''});
+  if(i==1){kb('p1',14,1.08,1.2);[0,1].forEach(j=>pop($('b'+j),q-CUE.s2[j]+.15,j?6:-6))}
+  if(i==2){kb('p2',-14,1.05,1.17);[0,1,2,3].forEach(j=>pop($('t'+j),q-CUE.s3[j]+.12,j%2?6:-6))}
+  if(i==3){const k=eio((q-.3)/2.2);cam(3,L(760,650,k),L(420,480,k),L(1.02,1.75,k),1080,700);const r=$('r0'),k2=sp((q-1.6)/.6);r.style.opacity=cl((q-1.6)/.15);r.style.transform=`scale(${1.6-.6*k2+.03*Math.sin(q*8)})`;pop($('h0'),q-CUE.s4c+.35,3)}
+  if(i==4){const k=eio(q/D);cam(4,L(760,1240,k),L(440,470,k),1.55,1080,660);[0,1].forEach(j=>pop($('n'+j),q-CUE.s5[j]+.15,j?6:-6))}
+  if(i==5){kb('p5',12,1.05,1.16);[0,1,2].forEach(j=>{pop($('k'+j),q-CUE.s6[j]+.15);tick($('k'+j),q-CUE.s6[j]-.2)})}
+  if(i==6){kb('p6',-12,1.08,1.18);pop($('bq'),q-CUE.s7[0]+.1,2);[...ls.children].forEach((c,j)=>{const z=q-CUE.s7[1]+.1-j*.26;c.style.opacity=.25+.75*eo(z/.3);tick(c,z)})}
+  if(i==7){const k=eo((q-.2)/.6);ec.style.opacity=k;ec.style.transform=`translateY(${(1-k)*-50}px)`;const p=$('ph8');pop(p,q-.7);if(q>CUE.s8[1])p.style.transform=`scale(${1+.018*Math.sin((q-CUE.s8[1])*6)})`;if($('w8'))$('w8').style.opacity=eo((q-1.2)/.5);[...rw.children].forEach((c,j)=>{pop(c,q-1.3-j*.12)});cta.style.opacity=1-eo(q/.4);logo.style.opacity=1-eo(q/.4)}
+ }
+ if(cur!=7)cta.style.opacity=logo.style.opacity=1};
+</script>

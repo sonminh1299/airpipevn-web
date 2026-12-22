@@ -1,64 +1,58 @@
 {
  "title": "Phụ kiện ống nhôm khí nén AIRpipe: tê, cút, van, ống mềm, nối nhanh",
  "lines": [
-  "Làm hệ khí nén bằng ống nhôm e pai thì phụ kiện có đủ không? Mời các bác xem ạ.",
-  "Từ phòng máy nén ra đường ống chính có kết nối mặt bích và van bướm.",
-  "Trên tuyến có tê, tê giảm, cút chín mươi độ và khớp nối ống.",
-  "Đoạn cần giảm rung, bù giãn nở thì dùng ống mềm.",
-  "Xuống điểm dùng có bộ nối nhanh, van cầu, đủ cho từng máy.",
-  "Tất cả cùng một hệ, lắp bằng khớp nối, không hàn, không ren.",
-  "Bên em bóc tách đủ danh mục phụ kiện theo bản vẽ, giao trọn bộ.",
-  "Bác nào cần danh mục phụ kiện theo bản vẽ, cứ gửi qua Gia lô cho em: không ba chín chín, chín hai sáu, sáu chín năm. Em cảm ơn ạ."
+  "Đi ống nhôm khí nén mà lo thiếu phụ kiện? Mời các bác xem trọn bộ của e pai ạ.",
+  "Từ phòng máy nén ra đường ống chính, có mặt bích và van bướm.",
+  "Trên tuyến ống có tê, tê giảm, cút chín mươi độ và khớp nối.",
+  "Đoạn nào cần giảm rung, bù giãn nở, đã có ống mềm.",
+  "Xuống từng máy thì dùng bộ nối nhanh và van cầu.",
+  "Tất cả cùng một hệ, lắp bằng khớp nối. Không cần hàn, không cần tiện ren.",
+  "Các bác gửi bản vẽ, bên em bóc tách đủ danh mục, rồi giao trọn bộ.",
+  "Cần tư vấn, các bác gọi hoặc nhắn Gia lô cho em: không ba chín chín, chín hai sáu, sáu chín năm. Em cảm ơn các bác ạ."
  ],
  "slides": [
   {
-   "img": "img/dy-sullair-ong-xanh-2.jpg",
-   "big": "Phụ kiện ống nhôm|có đủ không?",
-   "small": "Hệ ống nhôm khí nén AIRpipe",
+   "img": "img/dy-sullair-ong-xanh-1.jpg",
+   "big": "",
+   "small": "",
    "tag": "",
    "dir": 1
   },
   {
-   "img": "img/dy-sullair-ong-xanh-1.jpg",
-   "big": "Mặt bích,|van bướm",
-   "small": "Kết nối từ phòng máy nén",
-   "tag": "",
-   "dir": -1
-  },
-  {
-   "img": "img/cat-khung-ong-nhom-mai-xuong.jpg",
-   "big": "Tê, tê giảm,|cút 90°",
-   "small": "Khớp nối ống trên tuyến",
+   "img": "img/cat-phong-may-ong-nhom-xanh.jpg",
+   "big": "",
+   "small": "",
    "tag": "",
    "dir": 1
   },
   {
    "img": "img/cat-so-do-he-khi-nen-trai.jpg",
-   "big": "Ống mềm",
-   "small": "Giảm rung · bù giãn nở",
+   "big": "",
+   "small": "",
    "tag": "",
-   "dir": -1
+   "dir": 1
   },
   {
    "img": "img/cat-so-do-he-khi-nen-phai.jpg",
-   "big": "Nối nhanh,|van cầu",
-   "small": "Đủ cho từng điểm dùng khí",
+   "big": "",
+   "small": "",
    "tag": "",
    "dir": 1
   },
   {
    "img": "img/ap-xuong-co-khi-may-nen.jpg",
-   "big": "Cùng một hệ,|không hàn, không ren",
-   "small": "Lắp bằng khớp nối",
+   "big": "",
+   "small": "",
    "tag": "",
-   "dir": -1
+   "dir": 1
   },
   {
-   "img": "img/ap-kho-ong-va-phu-kien.jpg",
-   "big": "Giao trọn bộ|theo BOQ",
-   "small": "Bóc tách phụ kiện theo bản vẽ",
+   "img": "img/dy-sullair-ong-xanh-2.jpg",
+   "big": "",
+   "small": "",
    "tag": "",
    "dir": 1
   }
- ]
+ ],
+ "mau": "tools/reels_v2 (HTML)"
 }
