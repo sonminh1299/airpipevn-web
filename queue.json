@@ -69,12 +69,14 @@
   {
    "id": "7259576082012147003",
    "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之开山 KAISHAN#铝合金管路  #铝合金管路系统  #压缩空气管路",
-   "status": "pending"
+   "status": "pending",
+   "note": "Hoãn: case máy nén cùng khuôn với Gardner Denver (đang chờ duyệt), không đăng liền nhau"
   },
   {
    "id": "7520050705743236371",
    "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
-   "status": "pending"
+   "status": "skip",
+   "note": "22/12: chỉ cảnh công trường xây dựng nhà xưởng (flycam), không có ống, chữ Trung lớn – không hợp kênh ống khí nén"
   },
   {
    "id": "7176816630230453541",
@@ -85,7 +87,11 @@
   {
    "id": "7305216807864896809",
    "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
-   "status": "pending"
+   "status": "dang_lam",
+   "file": "09-day-chuyen-san-xuat-ong-airpipe.mp4",
+   "ngay": "2026-12-22",
+   "ai_label": false,
+   "note": "Không có lời nói, giữ nhạc gốc; cắt thẻ logo 康帕斯 cuối (từ 48,4 s); thêm logo + Zalo/web. Dây chuyền ống INOX."
   },
   {
    "id": "7155660089611816223",
@@ -267,7 +273,7 @@
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
   "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng. Từ 22/12/2026 reels làm theo mẫu v2: đọc tools/reels_v2/README.md và project doc claude/mau-reels-v2.md.",
-  "next_type": "video"
+  "next_type": "reel"
  },
  "reels": [
   {
