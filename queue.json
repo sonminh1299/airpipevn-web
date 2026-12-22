@@ -285,7 +285,7 @@
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
-  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md."
+  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md. Bài status \"da_len_lich\": YouTube tự đăng, không làm lại; đã qua giờ đăng thì kiểm tra Công khai rồi đổi thành \"posted\". Chỉ dựng bài \"pending\" khi ngày đăng còn tối đa 4 ngày."
  },
  "reels": [
   {
@@ -353,10 +353,13 @@
    "chu_de": "Ống nhựa PPR có dùng cho khí nén được không?",
    "bai_web": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html",
    "cach_lam": "tự dựng",
-   "status": "cho_duyet",
+   "status": "da_len_lich",
    "file": "10-video-ong-ppr-khi-nen-v2.mp4",
-   "title": "Ống nhựa PPR có dùng cho khí nén được không? | Đường ống khí nén nhà xưởng",
-   "note": "Bản 2 (ảnh thật tràn khung) dựng 23/12. CHỜ anh Sơn duyệt, CHƯA tải lên YouTube. Mã: tools/anh_that"
+   "title": "Ống PPR đi hơi máy nén khí được không? Vì sao không nên dùng",
+   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+   "youtube_id": "ObdCDGk2iEo",
+   "url": "https://youtu.be/ObdCDGk2iEo",
+   "gio_dang": "2026-12-24 18:30 (giờ VN)"
   },
   {
    "ngay": "2026-12-25",
@@ -364,10 +367,13 @@
    "chu_de": "Gửi bản vẽ, nhận bảng bóc tách vật tư ống nhôm khí nén",
    "bai_web": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html",
    "cach_lam": "mẫu v2",
-   "status": "cho_duyet",
+   "status": "da_len_lich",
    "file": "11-reel-boc-tach-ong-nhom-v2.mp4",
-   "title": "Bóc tách ống nhôm khí nén: xưởng 60×30 m cần bao nhiêu cây ống? #shorts",
-   "note": "Bản 2 (ảnh thật tràn khung) dựng 23/12. CHỜ anh Sơn duyệt, CHƯA tải lên YouTube. Mã: tools/anh_that"
+   "title": "Bóc tách khối lượng ống khí nén: xưởng 60×30 m cần bao nhiêu cây? #shorts",
+   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+   "youtube_id": "QoenSGvcEuQ",
+   "url": "https://youtube.com/shorts/QoenSGvcEuQ",
+   "gio_dang": "2026-12-25 18:30 (giờ VN)"
   },
   {
    "ngay": "2026-12-28",
@@ -375,10 +381,13 @@
    "chu_de": "Ống nhôm khí nén nối máy nén KAESER: đi ống phòng máy thế nào",
    "bai_web": "https://airpipevn.com/kien-thuc-phong-may-nen-khi.html",
    "cach_lam": "Douyin 7155660089611816223 + lời Việt",
-   "status": "cho_duyet",
+   "status": "da_len_lich",
    "file": "12-video-phong-may-kaeser-v2.mp4",
-   "title": "Phòng máy nén khí KAESER: đi đường ống khí nén bằng ống nhôm thế nào?",
-   "note": "Bản 2 (ảnh thật tràn khung) dựng 23/12. CHỜ anh Sơn duyệt, CHƯA tải lên YouTube. Mã: tools/anh_that"
+   "title": "Thi công đường ống khí nén phòng máy KAESER: 4 điểm cần nhớ",
+   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+   "youtube_id": "aTTVa2N-da4",
+   "url": "https://youtu.be/aTTVa2N-da4",
+   "gio_dang": "2026-12-28 18:30 (giờ VN)"
   },
   {
    "ngay": "2026-12-29",
@@ -386,10 +395,13 @@
    "chu_de": "Khí nén rò rỉ, sụt áp: kiểm tra ở đâu trước?",
    "bai_web": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html",
    "cach_lam": "mẫu v2",
-   "status": "cho_duyet",
+   "status": "da_len_lich",
    "file": "13-reel-ro-ri-khi-nen-v2.mp4",
-   "title": "Đường ống khí nén rò rỉ: kiểm tra ở đâu trước? #shorts",
-   "note": "Bản 2 (ảnh thật tràn khung) dựng 23/12. CHỜ anh Sơn duyệt, CHƯA tải lên YouTube. Mã: tools/anh_that"
+   "title": "Máy nén khí bị yếu hơi, tụt áp? Kiểm tra 3 chỗ này trước #shorts",
+   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+   "youtube_id": "wUIhn8oQoro",
+   "url": "https://youtube.com/shorts/wUIhn8oQoro",
+   "gio_dang": "2026-12-29 18:30 (giờ VN)"
   },
   {
    "ngay": "2026-12-31",
@@ -397,10 +409,13 @@
    "chu_de": "Máy nén 37, 55, 75 kW: chọn ống nhôm DN mấy?",
    "bai_web": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html",
    "cach_lam": "tự dựng",
-   "status": "cho_duyet",
+   "status": "da_len_lich",
    "file": "14-video-chon-dn-37-55-75kw-v2.mp4",
-   "title": "Máy nén khí 37, 55, 75 kW chọn ống khí nén DN mấy? | Ống nhôm khí nén",
-   "note": "Bản 2 (ảnh thật tràn khung) dựng 23/12. CHỜ anh Sơn duyệt, CHƯA tải lên YouTube. Mã: tools/anh_that"
+   "title": "Máy nén khí trục vít 37, 55, 75 kW: đường ống khí nén DN mấy là đủ?",
+   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+   "youtube_id": "m99SIzF1gK8",
+   "url": "https://youtu.be/m99SIzF1gK8",
+   "gio_dang": "2026-12-31 18:30 (giờ VN)"
   },
   {
    "ngay": "2027-01-01",
