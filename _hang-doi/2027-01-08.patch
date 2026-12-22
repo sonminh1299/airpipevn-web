@@ -1,8 +1,8 @@
 diff --git a/giai-phap-nuoc-sach-inox.html b/giai-phap-nuoc-sach-inox.html
-index d7a4b34..6e65775 100644
+index 5701832..b95e693 100644
 --- a/giai-phap-nuoc-sach-inox.html
 +++ b/giai-phap-nuoc-sach-inox.html
-@@ -59,7 +59,7 @@
+@@ -60,7 +60,7 @@
  </div></section>
  
  <section class="section"><div class="wrap two">
@@ -10,7 +10,7 @@ index d7a4b34..6e65775 100644
 +<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-ong-inox-304-hay-316.html">chọn inox 304 hay 316L theo clorua trong nước</a>, <a href="kien-thuc-chon-gioang-ong-inox.html">Chọn gioăng ống inox</a>.</p></div>
  <div class="faq"><details><summary>Ống inox AQUApipe có dùng cho nước uống được không?</summary><p>Ống và phụ kiện inox AQUApipe, cùng gioăng EPDM, đã được TÜV Rheinland thử nghiệm tiếp xúc thực phẩm theo EC 1935/2004 và FDA. Với dự án yêu cầu chứng nhận nước uống cụ thể, gửi yêu cầu để được đối chiếu hồ sơ trước khi đặt hàng.</p></details><details><summary>Nước nóng tối đa bao nhiêu độ?</summary><p>Gioăng EPDM dùng từ −20 đến 120&nbsp;°C theo catalogue AQUApipe.</p></details><details><summary>Có cần tính giãn nở nhiệt không?</summary><p>Có, với tuyến dài và nước nóng. Hệ số giãn nở của inox 304 là 16×10⁻⁶/°C theo catalogue, thấp hơn nhiều so với PPR nhưng vẫn cần điểm cố định và đoạn bù giãn nở theo thiết kế.</p></details></div>
  </div></section>
- <section class="cta-band on-dark"><div class="wrap">
+ <section class="section nextup"><div class="wrap"><h2>Xem tiếp</h2><ul class="rel rel-3"><li><a href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống inox AQUApipe</b><em>Thông số, cỡ ống và kiểu nối.</em></span></a></li><li><a href="kien-thuc-chon-gioang-ong-inox.html"><img src="img/t-kien-thuc-chon-gioang-ong-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Chọn gioăng EPDM, NBR, FKM</b><em>Theo môi chất và nhiệt độ làm việc.</em></span></a></li><li><a href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Khí nén bằng ống inox</b><em>Khi nào cần inox thay cho ống nhôm.</em></span></a></li></ul></div></section>
 diff --git a/img/ap-dan-ong-inox-nhanh-re-xuong-1000.webp b/img/ap-dan-ong-inox-nhanh-re-xuong-1000.webp
 new file mode 100644
 index 0000000000000000000000000000000000000000..228cdd223a3c7dd53ea0f24a0416ac2619e8bce2
@@ -5599,12 +5599,390 @@ wM~TDc_sP%zj@u0{Sp#`~Lp+knE>VqQd!g~Plc`Cqha4A%@rZ*C=cE7t0CV*EW&i*H
 literal 0
 HcmV?d00001
 
+diff --git a/img/t-kien-thuc-ong-inox-304-hay-316.webp b/img/t-kien-thuc-ong-inox-304-hay-316.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..90985d67f13aa1b52ac37f610384d20bff40bbbd
+GIT binary patch
+literal 19166
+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
+
+literal 0
+HcmV?d00001
+
 diff --git a/kien-thuc-ong-inox-304-hay-316.html b/kien-thuc-ong-inox-304-hay-316.html
 new file mode 100644
-index 0000000..fe190c3
+index 0000000..6d740cc
 --- /dev/null
 +++ b/kien-thuc-ong-inox-304-hay-316.html
-@@ -0,0 +1,140 @@
+@@ -0,0 +1,142 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
@@ -5629,24 +6007,25 @@ index 0000000..fe190c3
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261222">
++<link rel="stylesheet" href="css/style.css?v=20261223">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "item": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "description": "Chọn ống inox 304 hay 316L: khác nhau ở molypden, ngưỡng clorua trong nước, nhiệt độ, môi trường ven biển, hóa chất; bảng chọn cho nước sạch và khí nén.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-ong-inox-noi-ep-cong-trinh-944.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-08", "dateModified": "2027-01-08", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống inox 304 và 316L khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "316L có thêm khoảng 2–3% molypden và carbon thấp, nên chống ăn mòn rỗ do clorua tốt hơn 304. Giá vật tư 316L cao hơn."}}, {"@type": "Question", "name": "Nước sinh hoạt dùng ống inox 304 được không?", "acceptedAnswer": {"@type": "Answer", "text": "Phần lớn nước máy đô thị dùng 304 được. Nếu clorua trong nước vượt khoảng 200 mg/L, như nước giếng khoan hoặc vùng nhiễm mặn, nên chọn 316L. Hãy xem chỉ tiêu clorua trong phiếu phân tích nước."}}, {"@type": "Question", "name": "Clorua và clo dư khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Clo dư là chất khử trùng trong nước máy, quy chuẩn yêu cầu khoảng 0,2–1,0 mg/L. Clorua là muối hòa tan, quy chuẩn cho phép đến 250 hoặc 300 mg/L. Clorua là yếu tố chính quyết định chọn 304 hay 316L."}}, {"@type": "Question", "name": "Ống inox cho khí nén nên dùng 304 hay 316L?", "acceptedAnswer": {"@type": "Answer", "text": "Trong xưởng khô, khí đã qua máy sấy, 304 thường đủ. Chọn 316L cho khu hóa chất, khu rửa bằng chất tẩy có clo, chế biến thủy sản hoặc ống ngoài trời gần biển."}}, {"@type": "Question", "name": "Nước nóng dùng ống inox mác nào?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiệt độ cao làm giảm ngưỡng clorua cho phép. Với nước nóng, cung cấp nhiệt độ làm việc và phiếu phân tích nước cho nhà sản xuất để chọn mác và gioăng phù hợp."}}]}</script>
 +</head>
-+<body>
++<body class="m-ss">
 +<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
 +<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
 +<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
 +<header class="site"><div class="wrap">
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
-+<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
 +<main id="main">
 +<section class="phero text-only"><div class="wrap">
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Inox</span></nav><h1>Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào</h1><p class="lead">Ống inox 304 đủ dùng cho phần lớn đường ống nước sạch và khí nén trong nhà. Chọn 316L khi nước có hàm lượng clorua cao, khi ống đi ở vùng ven biển hoặc môi trường hóa chất, khu được rửa bằng chất tẩy có clo, hoặc khi nước nóng có clorua. Khác biệt chính là 316L có thêm molypden nên chống ăn mòn rỗ do clorua tốt hơn. Hướng dẫn của Nickel Institute, được Hiệp hội Inox Úc (ASSDA) dẫn lại, cho phép khoảng 200 mg/L clorua với 304 và 1.000 mg/L với 316 ở nhiệt độ thường và pH trung tính. Trong khi đó quy chuẩn nước sinh hoạt Việt Nam cho phép clorua đến 250 hoặc 300 mg/L, nên cần xem phân tích nước trước khi chọn.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 08/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
-+</div></section>
++</div></section><div class="pageline"><span class="pipe water" aria-hidden="true"></span></div>
 +<section class="section"><div class="wrap layout-side">
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khac-nhau">304 và 316L khác nhau ở đâu</a></li><li><a href="#clorua">Clorua trong nước và ngưỡng cho từng mác</a></li><li><a href="#viet-nam">Nước sinh hoạt ở Việt Nam</a></li><li><a href="#nhiet">Nước nóng</a></li><li><a href="#khi-nen">Ống inox cho khí nén</a></li><li><a href="#bang-chon">Bảng chọn nhanh</a></li><li><a href="#luu-y">Lưu ý khác</a></li><li><a href="#vi-du">Đọc phiếu phân tích nước</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<article class="article prose">
@@ -5719,7 +6098,7 @@ index 0000000..fe190c3
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
 +<div class="faq"><details><summary>Ống inox 304 và 316L khác nhau thế nào?</summary><p>316L có thêm khoảng 2–3% molypden và carbon thấp, nên chống ăn mòn rỗ do clorua tốt hơn 304. Giá vật tư 316L cao hơn.</p></details><details><summary>Nước sinh hoạt dùng ống inox 304 được không?</summary><p>Phần lớn nước máy đô thị dùng 304 được. Nếu clorua trong nước vượt khoảng 200 mg/L, như nước giếng khoan hoặc vùng nhiễm mặn, nên chọn 316L. Hãy xem chỉ tiêu clorua trong phiếu phân tích nước.</p></details><details><summary>Clorua và clo dư khác nhau thế nào?</summary><p>Clo dư là chất khử trùng trong nước máy, quy chuẩn yêu cầu khoảng 0,2–1,0 mg/L. Clorua là muối hòa tan, quy chuẩn cho phép đến 250 hoặc 300 mg/L. Clorua là yếu tố chính quyết định chọn 304 hay 316L.</p></details><details><summary>Ống inox cho khí nén nên dùng 304 hay 316L?</summary><p>Trong xưởng khô, khí đã qua máy sấy, 304 thường đủ. Chọn 316L cho khu hóa chất, khu rửa bằng chất tẩy có clo, chế biến thủy sản hoặc ống ngoài trời gần biển.</p></details><details><summary>Nước nóng dùng ống inox mác nào?</summary><p>Nhiệt độ cao làm giảm ngưỡng clorua cho phép. Với nước nóng, cung cấp nhiệt độ làm việc và phiếu phân tích nước cho nhà sản xuất để chọn mác và gioăng phù hợp.</p></details></div>
 +
-+<h2>Bài liên quan</h2><ul><li><a href="ong-inox-aquapipe.html">Ống inox nối ép AQUApipe 304/316L</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Ống inox cấp nước sạch, nước nóng</a></li><li><a href="kien-thuc-chon-gioang-ong-inox.html">Chọn gioăng ống inox</a></li></ul>
++<h2>Bài liên quan</h2><ul class="rel"><li><a href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống inox nối ép AQUApipe 304/316L</b></span></a></li><li><a href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống inox cấp nước sạch, nước nóng</b></span></a></li><li><a href="kien-thuc-chon-gioang-ong-inox.html"><img src="img/t-kien-thuc-chon-gioang-ong-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Chọn gioăng ống inox</b></span></a></li></ul>
 +<aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 +</article>
 +</div></section>
@@ -5742,37 +6121,38 @@ index 0000000..fe190c3
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261129b" defer></script>
++<script src="js/main.js?v=20261223" defer></script>
++<script src="js/ui.js?v=20261223" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-tinh-luu-luong-khi-nen.html b/kien-thuc-tinh-luu-luong-khi-nen.html
-index 84fb3c0..cdaf0d1 100644
+index 18000f4..e99d0ba 100644
 --- a/kien-thuc-tinh-luu-luong-khi-nen.html
 +++ b/kien-thuc-tinh-luu-luong-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261222">
+ <link rel="stylesheet" href="css/style.css?v=20261223">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "item": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2027-01-08", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tính lưu lượng khí nén cho xưởng như thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm."}}, {"@type": "Question", "name": "Công thức tính lượng khí xi lanh tiêu thụ?", "acceptedAnswer": {"@type": "Answer", "text": "Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút."}}, {"@type": "Question", "name": "1 CFM bằng bao nhiêu m³/h?", "acceptedAnswer": {"@type": "Answer", "text": "1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút."}}, {"@type": "Question", "name": "Có nên cộng dự phòng khi tính lưu lượng không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu."}}, {"@type": "Question", "name": "Lưu lượng FAD là gì?", "acceptedAnswer": {"@type": "Answer", "text": "FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị."}}, {"@type": "Question", "name": "Tính xong lưu lượng thì chọn ống thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar."}}]}</script>
  </head>
- <body>
-@@ -38,10 +38,10 @@
+ <body class="m-air">
+@@ -39,10 +39,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
 -<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ</h1><p class="lead">Lưu lượng khí nén cần cho nhà xưởng bằng tổng lượng khí các thiết bị dùng, nhân hệ số đồng thời (không phải máy nào cũng chạy cùng lúc), cộng phần rò rỉ và phần dự phòng mở rộng. Con số này dùng để chọn máy nén và chọn cỡ ống. Bài dưới đi từng bước, có công thức cho xi lanh và bảng quy đổi đơn vị.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 13/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ</h1><p class="lead">Lưu lượng khí nén cần cho nhà xưởng bằng tổng lượng khí các thiết bị dùng, nhân hệ số đồng thời (không phải máy nào cũng chạy cùng lúc), cộng phần rò rỉ và phần dự phòng mở rộng. Con số này dùng để chọn máy nén và chọn cỡ ống. Bài dưới đi từng bước, có công thức cho xi lanh và bảng quy đổi đơn vị.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 08/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
- </div></section>
+ </div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
  <section class="section"><div class="wrap layout-side">
 -<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#buoc">4 bước tính lưu lượng</a></li><li><a href="#thiet-bi">Lấy lưu lượng từng thiết bị</a></li><li><a href="#xi-lanh">Công thức cho xi lanh</a></li><li><a href="#he-so">Hệ số đồng thời, rò rỉ, dự phòng</a></li><li><a href="#vi-du">Ví dụ tính cho một xưởng</a></li><li><a href="#don-vi">Quy đổi đơn vị lưu lượng</a></li><li><a href="#dung">Dùng kết quả để chọn ống</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#buoc">4 bước tính lưu lượng</a></li><li><a href="#thiet-bi">Lấy lưu lượng từng thiết bị</a></li><li><a href="#xi-lanh">Công thức cho xi lanh</a></li><li><a href="#he-so">Hệ số đồng thời, rò rỉ, dự phòng</a></li><li><a href="#vi-du">Ví dụ tính cho một xưởng</a></li><li><a href="#don-vi">Quy đổi đơn vị lưu lượng</a></li><li><a href="#dung">Dùng kết quả để chọn ống</a></li><li><a href="#do-thuc-te">Đo lưu lượng bằng đồng hồ bấm giây</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
  <article class="article prose">
  <h2 id="buoc">4 bước tính lưu lượng khí nén</h2>
  <ol>
-@@ -102,6 +102,18 @@
+@@ -103,6 +103,18 @@
  <h2 id="dung">Dùng kết quả để chọn cỡ ống</h2>
  <p>Có lưu lượng (m³/h) và chiều dài tuyến ống chính, tra bảng chọn cỡ ống của catalogue AIRpipe tại bài <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">chọn đường kính ống khí nén</a>. Bảng tính cho mạch vòng 8 bar, sụt áp 0,4 bar. Xưởng có nhiều điểm dùng nên làm <a href="kien-thuc-mach-vong-khi-nen.html">mạch vòng</a>.</p>
  <p>Đã có lưu lượng? Nhập vào <a href="ong-nhom-khi-nen.html#tinh-co-ong">công cụ tính cỡ ống nhôm khí nén</a> để ra cỡ ống chính theo bảng của catalogue.</p>
@@ -5792,32 +6172,32 @@ index 84fb3c0..cdaf0d1 100644
  <div class="faq"><details><summary>Tính lưu lượng khí nén cho xưởng như thế nào?</summary><p>Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm.</p></details><details><summary>Công thức tính lượng khí xi lanh tiêu thụ?</summary><p>Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút.</p></details><details><summary>1 CFM bằng bao nhiêu m³/h?</summary><p>1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút.</p></details><details><summary>Có nên cộng dự phòng khi tính lưu lượng không?</summary><p>Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu.</p></details><details><summary>Lưu lượng FAD là gì?</summary><p>FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị.</p></details><details><summary>Tính xong lưu lượng thì chọn ống thế nào?</summary><p>Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 61919f7..0dd6247 100644
+index 62cc1a4..3d218de 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -80,6 +80,7 @@
+@@ -81,6 +81,7 @@
  <div class="hub-group" id="thep-inox"><h2>Ống thép PCCC và ống inox</h2><div class="cards-2">
- <div class="card"><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
- <div class="card"><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div>
-+<div class="card"><h3>Ống inox 304 hay 316L</h3><p>Khác nhau ở molypden, ngưỡng clorua cho từng mác, nước sinh hoạt Việt Nam và bảng chọn nhanh.</p><a class="link" href="kien-thuc-ong-inox-304-hay-316.html">Đọc bài</a></div>
- <div class="card"><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-ap-luc-lam-viec-thu-pha-huy.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div>
++<div class="card"><span class="ct"><img src="img/t-kien-thuc-ong-inox-304-hay-316.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Ống inox 304 hay 316L</h3><p>Khác nhau ở molypden, ngưỡng clorua cho từng mác, nước sinh hoạt Việt Nam và bảng chọn nhanh.</p><a class="link" href="kien-thuc-ong-inox-304-hay-316.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-chon-gioang-ong-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div>
  </div></div></div></section><section class="cta-band on-dark"><div class="wrap">
  <div><h2>Gửi bản vẽ P&amp;ID hoặc CAD mặt bằng hệ thống</h2><p>Kỹ thuật bên Airpipe sẽ bóc tách khối lượng chi tiết và đề xuất phương án đường ống, chứng nhận cho hồ sơ dự án của bạn.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
 diff --git a/ong-inox-aquapipe.html b/ong-inox-aquapipe.html
-index 7e42f44..da5813d 100644
+index 177ec4b..22829c8 100644
 --- a/ong-inox-aquapipe.html
 +++ b/ong-inox-aquapipe.html
-@@ -131,7 +131,7 @@
+@@ -136,7 +136,7 @@
  
  
- <section class="section"><div class="wrap two">
+ <section class="section" id="hoi-dap"><div class="wrap two">
 -<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-chon-gioang-ong-inox.html">Chọn gioăng EPDM, NBR hay FKM</a>.</p></div>
 +<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-ong-inox-304-hay-316.html">chọn inox 304 hay 316L</a>, <a href="kien-thuc-chon-gioang-ong-inox.html">Chọn gioăng EPDM, NBR hay FKM</a>.</p></div>
  <div class="faq"><details><summary>Ống inox AQUApipe dùng chung cho khí nén và nước sạch được không?</summary><p>Thân ống và phụ kiện giống nhau, chỉ khác gioăng: nước sạch, nước uống dùng EPDM; khí nén dùng NBR hoặc FKM theo catalogue. Khi đặt hàng cần ghi rõ môi chất của từng tuyến.</p></details><details><summary>Nên chọn inox 304 hay 316?</summary><p>Inox 304 là tiêu chuẩn. Inox 316 dùng khi môi chất hoặc môi trường có tính ăn mòn cao hơn, ví dụ gần biển hoặc có hóa chất. Gửi thông tin môi chất để được tư vấn.</p></details><details><summary>Phụ kiện inox có tháo ra dùng lại được không?</summary><p>Coupling cỡ 5" đến 10" tháo lắp lại được theo catalogue AQUApipe. Phụ kiện ép cỡ 1/2" đến 4" là mối nối cố định, không dùng lại sau khi đã ép. Khi cần mở rộng, lắp tê ép và măng sông trượt sửa chữa vào tuyến có sẵn mà không phải hàn.</p></details><details><summary>Kích thước ống trên website lấy từ đâu?</summary><p>Từ AQUApipe Catalog bản Mỹ 2024, đơn vị inch, đã quy đổi sang mm. Mã hàng phân phối tại Việt Nam được xác nhận khi báo giá.</p></details></div>
  </div></section>
  
 diff --git a/sitemap.xml b/sitemap.xml
-index c8d3b21..a6e8fb4 100644
+index 5ec4613..cc0dc94 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -36,7 +36,7 @@

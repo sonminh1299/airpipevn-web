@@ -1,8 +1,8 @@
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 0022cf3..24a0270 100644
+index 537e687..5d7491c 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
-@@ -103,7 +103,7 @@
+@@ -104,7 +104,7 @@
  <li><b>Cơ khí, ô tô</b>: dụng cụ cầm tay, sơn, thổi sạch; nhiều điểm dùng, hay mở rộng.</li>
  <li><b>Ép nhựa, bao bì</b>: thổi khuôn, đẩy sản phẩm, đóng gói.</li>
  <li><b>Thực phẩm, đồ uống, dược</b>: khí tiếp xúc sản phẩm, yêu cầu cấp sạch cao, thường dùng ống inox.</li>
@@ -4765,12 +4765,539 @@ jYQ)+K^@O5HLo3sVT6a}$bY%!)?XJmkNK`ifnjioGQPPxr
 literal 0
 HcmV?d00001
 
+diff --git a/img/t-kien-thuc-khi-nen-xuong-may.webp b/img/t-kien-thuc-khi-nen-xuong-may.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..4a50bccb26ccbfe649d761e0fafa50a0c593a23c
+GIT binary patch
+literal 26880
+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
+LfpztQ4X6MBvt4Qp
+
+literal 0
+HcmV?d00001
+
 diff --git a/kien-thuc-khi-nen-xuong-may.html b/kien-thuc-khi-nen-xuong-may.html
 new file mode 100644
-index 0000000..b1801fb
+index 0000000..d621562
 --- /dev/null
 +++ b/kien-thuc-khi-nen-xuong-may.html
-@@ -0,0 +1,142 @@
+@@ -0,0 +1,144 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
@@ -4795,24 +5322,25 @@ index 0000000..b1801fb
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261222">
++<link rel="stylesheet" href="css/style.css?v=20261223">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống", "description": "Hệ thống khí nén cho xưởng may: thiết bị dùng khí, yêu cầu khí khô không dầu để không ố vải, bố trí đường ống theo chuyền may, chọn máy nén, máy sấy, lọc.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-nha-may-det-soi-ong-tren-tran.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Xưởng may dùng khí nén để làm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Cho máy may tự động (cắt chỉ, hút chỉ, làm mát kim, nâng chân vịt), máy ép nhiệt, máy dập cúc, máy in pad, súng thổi bụi chỉ, hệ thống treo chuyền và các cơ cấu kẹp."}}, {"@type": "Question", "name": "Vì sao khí nén xưởng may cần sạch dầu?", "acceptedAnswer": {"@type": "Answer", "text": "Hạt dầu theo khí thổi vào vải để lại vết ố khó tẩy, nhất là vải sáng màu. Nước ngưng cũng gây ố vải và gỉ chi tiết máy, nên cần máy sấy và lọc."}}, {"@type": "Question", "name": "Xưởng may nên dùng máy nén có dầu hay không dầu?", "acceptedAnswer": {"@type": "Answer", "text": "Máy không dầu loại bỏ nguồn dầu từ buồng nén. Máy có dầu dùng được nếu có lọc tách dầu và lọc than hoạt tính đủ cấp tại điểm thổi vào sản phẩm và thay lõi đúng hạn."}}, {"@type": "Question", "name": "Bố trí đường ống khí nén cho chuyền may thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống chính mạch vòng trên trần, mỗi chuyền một nhánh có van, lấy khí từ đỉnh ống chính, cuối nhánh có lọc và điều áp, điểm thấp có van xả nước."}}, {"@type": "Question", "name": "Đổi chuyền may có phải làm lại đường ống không?", "acceptedAnswer": {"@type": "Answer", "text": "Với ống hợp kim nhôm, chỉ cần khoan và lắp thêm nối nhanh lấy khí lên ống chính, hoặc tháo nhánh cũ lắp sang vị trí mới, không cần cắt, hàn, ren."}}]}</script>
 +</head>
-+<body>
++<body class="m-air">
 +<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
 +<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
 +<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
 +<header class="site"><div class="wrap">
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
-+<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
 +<main id="main">
 +<section class="phero text-only"><div class="wrap">
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Hệ thống khí nén cho xưởng may: máy nén, chất lượng khí và đường ống</h1><p class="lead">Xưởng may dùng khí nén cho máy may tự động (cắt chỉ, hút chỉ, làm mát kim), máy ép nhiệt, máy dập cúc, máy in pad, súng thổi vệ sinh và nhiều cơ cấu kẹp. Điểm dùng nhỏ nhưng rất nhiều, rải đều theo chuyền, và chuyền thay đổi theo mã hàng. Vì vậy hệ khí nén xưởng may cần khí khô, sạch dầu để không làm ố vải; ống chính chạy mạch vòng trên trần dọc theo chuyền; mỗi chuyền một nhánh có van, lọc và điều áp; và đường ống dễ thêm, bớt điểm lấy khí khi đổi chuyền.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 30/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
-+</div></section>
++</div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
 +<section class="section"><div class="wrap layout-side">
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#thiet-bi">Thiết bị dùng khí trong xưởng may</a></li><li><a href="#chat-luong">Chất lượng khí: khô và sạch dầu</a></li><li><a href="#luu-luong">Tính lưu lượng cho xưởng may</a></li><li><a href="#bo-tri">Bố trí đường ống theo chuyền</a></li><li><a href="#phong-may">Máy nén, máy sấy, lọc</a></li><li><a href="#tiet-kiem">Giảm tiền điện khí nén</a></li><li><a href="#vat-lieu">Chọn ống cho xưởng may</a></li><li><a href="#vi-du">Ví dụ chọn cỡ ống</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<article class="article prose">
@@ -4887,7 +5415,7 @@ index 0000000..b1801fb
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
 +<div class="faq"><details><summary>Xưởng may dùng khí nén để làm gì?</summary><p>Cho máy may tự động (cắt chỉ, hút chỉ, làm mát kim, nâng chân vịt), máy ép nhiệt, máy dập cúc, máy in pad, súng thổi bụi chỉ, hệ thống treo chuyền và các cơ cấu kẹp.</p></details><details><summary>Vì sao khí nén xưởng may cần sạch dầu?</summary><p>Hạt dầu theo khí thổi vào vải để lại vết ố khó tẩy, nhất là vải sáng màu. Nước ngưng cũng gây ố vải và gỉ chi tiết máy, nên cần máy sấy và lọc.</p></details><details><summary>Xưởng may nên dùng máy nén có dầu hay không dầu?</summary><p>Máy không dầu loại bỏ nguồn dầu từ buồng nén. Máy có dầu dùng được nếu có lọc tách dầu và lọc than hoạt tính đủ cấp tại điểm thổi vào sản phẩm và thay lõi đúng hạn.</p></details><details><summary>Bố trí đường ống khí nén cho chuyền may thế nào?</summary><p>Ống chính mạch vòng trên trần, mỗi chuyền một nhánh có van, lấy khí từ đỉnh ống chính, cuối nhánh có lọc và điều áp, điểm thấp có van xả nước.</p></details><details><summary>Đổi chuyền may có phải làm lại đường ống không?</summary><p>Với ống hợp kim nhôm, chỉ cần khoan và lắp thêm nối nhanh lấy khí lên ống chính, hoặc tháo nhánh cũ lắp sang vị trí mới, không cần cắt, hàn, ren.</p></details></div>
 +
-+<h2>Bài liên quan</h2><ul><li><a href="he-thong-khi-nen-cong-nghiep.html">Hệ thống khí nén công nghiệp là gì</a></li><li><a href="kien-thuc-tinh-luu-luong-khi-nen.html">Cách tính lưu lượng khí nén</a></li><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li></ul>
++<h2>Bài liên quan</h2><ul class="rel"><li><a href="he-thong-khi-nen-cong-nghiep.html"><img src="img/t-he-thong-khi-nen-cong-nghiep.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Hệ thống khí nén công nghiệp là gì</b></span></a></li><li><a href="kien-thuc-tinh-luu-luong-khi-nen.html"><img src="img/t-kien-thuc-tinh-luu-luong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Cách tính lưu lượng khí nén</b></span></a></li><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén</b></span></a></li></ul>
 +<aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 +</article>
 +</div></section>
@@ -4910,37 +5438,38 @@ index 0000000..b1801fb
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261129b" defer></script>
++<script src="js/main.js?v=20261223" defer></script>
++<script src="js/ui.js?v=20261223" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-ro-ri-sut-ap-khi-nen.html b/kien-thuc-ro-ri-sut-ap-khi-nen.html
-index 047fc35..be627f4 100644
+index 5e8b715..181a171 100644
 --- a/kien-thuc-ro-ri-sut-ap-khi-nen.html
 +++ b/kien-thuc-ro-ri-sut-ap-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261222">
+ <link rel="stylesheet" href="css/style.css?v=20261223">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Rò rỉ và sụt áp khí nén: nguyên nhân, cách đo và khắc phục", "item": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rò rỉ và sụt áp khí nén: nguyên nhân, cách đo và khắc phục", "description": "Sụt áp và rò rỉ khí nén làm máy nén tốn điện. Cách đo sụt áp từ phòng máy tới điểm cuối, tìm nguyên nhân (ống nhỏ, lọc bẩn, rò rỉ) và cách khắc phục.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-ong-nhom-binh-chua-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rò rỉ và sụt áp khí nén: nguyên nhân, cách đo và khắc phục", "description": "Sụt áp và rò rỉ khí nén làm máy nén tốn điện. Cách đo sụt áp từ phòng máy tới điểm cuối, tìm nguyên nhân (ống nhỏ, lọc bẩn, rò rỉ) và cách khắc phục.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-ong-nhom-binh-chua-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-12", "dateModified": "2026-12-30", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html"}</script>
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sụt áp khí nén bao nhiêu là chấp nhận được?", "acceptedAnswer": {"@type": "Answer", "text": "Không có con số chung cho mọi nhà máy; mục tiêu là giữ sụt áp từ máy nén tới điểm dùng nhỏ nhất có thể. Bảng chọn cỡ ống AIRpipe tính với sụt áp 0,4 bar trên mạch vòng 8 bar, có thể dùng làm mốc so sánh cho mạng ống."}}, {"@type": "Question", "name": "Làm sao biết đường ống khí nén bị thiếu cỡ?", "acceptedAnswer": {"@type": "Answer", "text": "Đo áp ở đầu ống chính và điểm xa nhất vào giờ cao điểm. Nếu lọc sạch, đã sửa rò rỉ mà hiệu áp vẫn lớn, và tăng lên khi nhiều máy cùng chạy, ống đang thiếu cỡ so với lưu lượng."}}, {"@type": "Question", "name": "Tăng áp máy nén có phải cách sửa thiếu áp không?", "acceptedAnswer": {"@type": "Answer", "text": "Chỉ là cách tạm và đắt. Tài liệu tiết kiệm năng lượng thường ước mỗi 1 bar tăng thêm làm điện năng tăng khoảng 6–8%, đồng thời làm rò rỉ nhiều hơn. Nên đo và sửa đúng đoạn gây sụt áp."}}, {"@type": "Question", "name": "Rò rỉ khí nén thường ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Ống mềm và đầu nối nhanh ở điểm dùng, bộ lọc điều áp cạnh máy, van xả nước kẹt, mối ren trên ống thép cũ và các nhánh bỏ không nhưng chưa khóa."}}, {"@type": "Question", "name": "Ước lượng lượng rò rỉ bằng cách nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khi mọi thiết bị dùng khí đã tắt, ghi thời gian máy nén chạy tải T và không tải t qua vài chu kỳ. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy."}}, {"@type": "Question", "name": "Thay ống nhôm có giảm sụt áp không?", "acceptedAnswer": {"@type": "Answer", "text": "Có nếu nguyên nhân là ống thép gỉ hoặc ống thiếu cỡ: ống hợp kim nhôm mặt trong nhẵn, không gỉ, và thường được chọn lại đúng cỡ theo lưu lượng khi thay. Nếu nguyên nhân là lọc bẩn hay rò ở ống mềm thì cần sửa các điểm đó trước."}}]}</script>
  </head>
- <body>
-@@ -38,10 +38,10 @@
+ <body class="m-air">
+@@ -39,10 +39,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
 -<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Rò rỉ và sụt áp khí nén: nguyên nhân, cách đo và khắc phục</h1><p class="lead">Sụt áp khí nén là phần áp suất mất đi từ phòng máy tới điểm dùng; rò rỉ là khí thoát ra ngoài qua mối nối, van, ống mềm. Cả hai buộc máy nén chạy lâu hơn hoặc đặt áp cao hơn, nên làm tăng tiền điện. Cách xử lý đúng là đo áp ở nhiều điểm để biết mất áp ở đoạn nào, rồi sửa đúng nguyên nhân thay vì chỉ tăng áp máy nén.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 12/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Rò rỉ và sụt áp khí nén: nguyên nhân, cách đo và khắc phục</h1><p class="lead">Sụt áp khí nén là phần áp suất mất đi từ phòng máy tới điểm dùng; rò rỉ là khí thoát ra ngoài qua mối nối, van, ống mềm. Cả hai buộc máy nén chạy lâu hơn hoặc đặt áp cao hơn, nên làm tăng tiền điện. Cách xử lý đúng là đo áp ở nhiều điểm để biết mất áp ở đoạn nào, rồi sửa đúng nguyên nhân thay vì chỉ tăng áp máy nén.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 30/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
- </div></section>
+ </div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
  <section class="section"><div class="wrap layout-side">
 -<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khac-nhau">Sụt áp và rò rỉ khác nhau thế nào</a></li><li><a href="#nguyen-nhan">Nguyên nhân sụt áp</a></li><li><a href="#do">Cách đo sụt áp từng đoạn</a></li><li><a href="#ro-ri">Tìm và giảm rò rỉ</a></li><li><a href="#khac-phuc">Khắc phục theo nguyên nhân</a></li><li><a href="#ong-nhom">Thay ống: khi nào đáng làm</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khac-nhau">Sụt áp và rò rỉ khác nhau thế nào</a></li><li><a href="#nguyen-nhan">Nguyên nhân sụt áp</a></li><li><a href="#do">Cách đo sụt áp từng đoạn</a></li><li><a href="#ro-ri">Tìm và giảm rò rỉ</a></li><li><a href="#khac-phuc">Khắc phục theo nguyên nhân</a></li><li><a href="#ong-nhom">Thay ống: khi nào đáng làm</a></li><li><a href="#lo-ro">Lỗ rò 3 mm tốn bao nhiêu điện</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
  <article class="article prose">
  <h2 id="khac-nhau">Sụt áp và rò rỉ khí nén khác nhau thế nào</h2>
  <div class="table-wrap"><table class="t"><thead><tr><th></th><th>Sụt áp</th><th>Rò rỉ</th></tr></thead><tbody>
-@@ -94,6 +94,19 @@
+@@ -95,6 +95,19 @@
  <p>Nếu sau khi sửa rò rỉ và thay lọc mà mạng ống vẫn mất nhiều áp, thường là do ống thiếu cỡ hoặc ống thép cũ gỉ bên trong. Khi đó thay từng khu bằng ống hợp kim nhôm có lợi: mặt trong nhẵn, không gỉ nên không sinh cặn; nối nhanh, coupling không cần hàn, ren nên lắp được khi xưởng vẫn chạy; thêm điểm lấy khí về sau không phải cắt ống.</p>
  <figure style="margin:24px 0"><img src="img/ct-truc-dung-ninh-binh-600.webp" srcset="img/ct-truc-dung-ninh-binh-600.webp 600w, img/ct-truc-dung-ninh-binh-1000.webp 1000w, img/ct-truc-dung-ninh-binh-1500.webp 1500w" sizes="(max-width:860px) 100vw, 760px" width="1500" height="1181" alt="Trục đứng ống hợp kim nhôm AIRpipe dọc cột nhà xưởng với van bi ở từng nhánh, Ninh Bình" loading="lazy" decoding="async"><figcaption class="src">Trục đứng ống nhôm tại một nhà xưởng ở Ninh Bình: nhánh ngắn, van riêng từng nhánh. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
  <p>Xem sản phẩm: <a href="ong-nhom-khi-nen.html">ống nhôm khí nén AIRpipe DN20–DN200</a>; cách lắp: <a href="lap-dat-ong-nhom-khi-nen.html">lắp đặt ống nhôm khí nén</a>.</p>
@@ -4961,19 +5490,19 @@ index 047fc35..be627f4 100644
  <div class="faq"><details><summary>Sụt áp khí nén bao nhiêu là chấp nhận được?</summary><p>Không có con số chung cho mọi nhà máy; mục tiêu là giữ sụt áp từ máy nén tới điểm dùng nhỏ nhất có thể. Bảng chọn cỡ ống AIRpipe tính với sụt áp 0,4 bar trên mạch vòng 8 bar, có thể dùng làm mốc so sánh cho mạng ống.</p></details><details><summary>Làm sao biết đường ống khí nén bị thiếu cỡ?</summary><p>Đo áp ở đầu ống chính và điểm xa nhất vào giờ cao điểm. Nếu lọc sạch, đã sửa rò rỉ mà hiệu áp vẫn lớn, và tăng lên khi nhiều máy cùng chạy, ống đang thiếu cỡ so với lưu lượng.</p></details><details><summary>Tăng áp máy nén có phải cách sửa thiếu áp không?</summary><p>Chỉ là cách tạm và đắt. Tài liệu tiết kiệm năng lượng thường ước mỗi 1 bar tăng thêm làm điện năng tăng khoảng 6–8%, đồng thời làm rò rỉ nhiều hơn. Nên đo và sửa đúng đoạn gây sụt áp.</p></details><details><summary>Rò rỉ khí nén thường ở đâu?</summary><p>Ống mềm và đầu nối nhanh ở điểm dùng, bộ lọc điều áp cạnh máy, van xả nước kẹt, mối ren trên ống thép cũ và các nhánh bỏ không nhưng chưa khóa.</p></details><details><summary>Ước lượng lượng rò rỉ bằng cách nào?</summary><p>Khi mọi thiết bị dùng khí đã tắt, ghi thời gian máy nén chạy tải T và không tải t qua vài chu kỳ. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy.</p></details><details><summary>Thay ống nhôm có giảm sụt áp không?</summary><p>Có nếu nguyên nhân là ống thép gỉ hoặc ống thiếu cỡ: ống hợp kim nhôm mặt trong nhẵn, không gỉ, và thường được chọn lại đúng cỡ theo lưu lượng khi thay. Nếu nguyên nhân là lọc bẩn hay rò ở ống mềm thì cần sửa các điểm đó trước.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index c4fbd14..f9de009 100644
+index 69dfab4..3eb4bf1 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -72,6 +72,7 @@
+@@ -73,6 +73,7 @@
  </div></div>
  <div class="hub-group" id="theo-nganh"><h2>Khí nén theo ngành</h2><div class="cards-2">
- <div class="card"><h3>Khí nén cho nhà máy thực phẩm, dược phẩm</h3><p>Khí tiếp xúc trực tiếp và gián tiếp, cấp ISO 8573-1, máy nén, máy sấy, lọc và chọn ống inox hay ống nhôm cho từng khu vực.</p><a class="link" href="kien-thuc-khi-nen-thuc-pham-duoc-pham.html">Đọc bài</a></div>
-+<div class="card"><h3>Hệ thống khí nén cho xưởng may</h3><p>Thiết bị dùng khí, yêu cầu khí khô sạch dầu và bố trí đường ống theo chuyền may.</p><a class="link" href="kien-thuc-khi-nen-xuong-may.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-khi-nen-thuc-pham-duoc-pham.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Khí nén cho nhà máy thực phẩm, dược phẩm</h3><p>Khí tiếp xúc trực tiếp và gián tiếp, cấp ISO 8573-1, máy nén, máy sấy, lọc và chọn ống inox hay ống nhôm cho từng khu vực.</p><a class="link" href="kien-thuc-khi-nen-thuc-pham-duoc-pham.html">Đọc bài</a></div>
++<div class="card"><span class="ct"><img src="img/t-kien-thuc-khi-nen-xuong-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Hệ thống khí nén cho xưởng may</h3><p>Thiết bị dùng khí, yêu cầu khí khô sạch dầu và bố trí đường ống theo chuyền may.</p><a class="link" href="kien-thuc-khi-nen-xuong-may.html">Đọc bài</a></div>
  </div></div>
  <div class="hub-group" id="thep-inox"><h2>Ống thép PCCC và ống inox</h2><div class="cards-2">
- <div class="card"><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index 2c5d56f..3027fb5 100644
+index 44f57fe..e3c631e 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -35,7 +35,7 @@

@@ -13,3 +13,11 @@ html[lang="zh-Hans"] body{line-height:1.75}
 .wxqr img{display:block;width:132px;height:132px}
 .wxqr figcaption{color:#142438;font-size:12px;margin-top:4px;font-weight:600}
 .cta-band .acts{flex-wrap:wrap;align-items:center}
+/* 2026-12-23 界面升级 */
+html[lang="zh-Hans"] .phero h1{line-height:1.25}
+.sbtn{margin-left:-8px}
+@media (max-width:1100px){.sbtn{margin-left:auto}}
+.nm-svg .zn text{font-size:16px}
+.topbar .wx{margin:0}
+footer.site h4{color:var(--paper);font-size:15px;margin-bottom:16px}
+.wxqr{justify-self:start}

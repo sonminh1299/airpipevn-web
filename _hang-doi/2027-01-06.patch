@@ -1,8 +1,8 @@
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 7e7bba1..1b3b122 100644
+index 6a3d46b..5ffd6ce 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
-@@ -99,7 +99,7 @@
+@@ -100,7 +100,7 @@
  
  <h2 id="ung-dung">Ứng dụng khí nén theo ngành</h2>
  <ul>
@@ -6644,12 +6644,276 @@ zj}b6^qF)$+{<S#}NqEI3KeSkjZVDC!JaN#5jBP9T>L$SXqHGVEC3#PoNY!O=NLyyR
 zk3Uled*7g1wcx`UPyMx@rl<5FW@fer5k=K*1BnR?8~$f@Pr_u(H=$60J$Kcs!0No}
 r$7D(rN{v5Gn0&HkFjxkUi1s`Js+hcNKF8~!Ya1kSwK^_jLjV8(yvu{A
 
+diff --git a/img/t-kien-thuc-khi-nen-nha-may-dien-tu.webp b/img/t-kien-thuc-khi-nen-nha-may-dien-tu.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..f7263279e1acf3a0819cd974b6117352b1b2e23d
+GIT binary patch
+literal 13238
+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
+
+literal 0
+HcmV?d00001
+
 diff --git a/kien-thuc-khi-nen-nha-may-dien-tu.html b/kien-thuc-khi-nen-nha-may-dien-tu.html
 new file mode 100644
-index 0000000..66ee2f4
+index 0000000..921d28b
 --- /dev/null
 +++ b/kien-thuc-khi-nen-nha-may-dien-tu.html
-@@ -0,0 +1,134 @@
+@@ -0,0 +1,136 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
@@ -6674,24 +6938,25 @@ index 0000000..66ee2f4
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261222">
++<link rel="stylesheet" href="css/style.css?v=20261223">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống", "item": "https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống", "description": "Khí nén cho nhà máy điện tử: máy SMT, feeder, robot cần khí sạch khô, áp ổn định; chọn cấp sạch, máy sấy, lọc, bố trí đường ống, mở rộng dây chuyền.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-xuong-sach-nhanh-tha-xuong-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-06", "dateModified": "2027-01-06", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Máy SMT cần khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy hãng và model. Nhiều thiết bị SMT làm việc khoảng 0,5–0,7 MPa (5–7 bar); ví dụ tài liệu của một dòng máy gắp đặt ghi tối thiểu 0,5 MPa và 200 lít/phút mỗi máy. Luôn đọc tài liệu của đúng model."}}, {"@type": "Question", "name": "Khí nén cho nhà máy điện tử cần sạch đến mức nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cấp sạch theo ISO 8573-1 do nhà máy chọn theo tài liệu máy và yêu cầu khách hàng. Nhìn chung cần khí khô, sạch dầu và hạt rắn để tránh kẹt feeder, van và lỗi gắp linh kiện."}}, {"@type": "Question", "name": "Vì sao áp khí nén dao động ở dây chuyền SMT?", "acceptedAnswer": {"@type": "Answer", "text": "Thường do ống chính nhỏ, nhánh dài, thiếu bình chứa gần khu tiêu thụ hoặc rò rỉ. Mạch vòng, ống đủ cỡ và bình chứa giúp áp ổn định."}}, {"@type": "Question", "name": "Nhà máy điện tử nên dùng ống gì cho khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Ống hợp kim nhôm phù hợp phần lớn khu sản xuất: không gỉ, lắp nguội không hàn, dễ mở rộng. Đoạn trong phòng sạch có thể dùng ống inox."}}, {"@type": "Question", "name": "Có cần đường ống nitơ riêng không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, nếu nhà máy dùng nitơ. Đường nitơ phải tách riêng, khác màu và nhãn với khí nén, và có biện pháp chống ngạt."}}]}</script>
 +</head>
-+<body>
++<body class="m-air">
 +<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
 +<div class="topbar"><div class="wrap"><span class="hide-s">Báo giá và giao hàng cho công trình trên toàn quốc</span>
 +<span class="contact"><a href="tel:+84399926695">+84399926695</a><a href="https://zalo.me/0399926695">Zalo</a><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
 +<header class="site"><div class="wrap">
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
++<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
-+<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
 +<main id="main">
 +<section class="phero text-only"><div class="wrap">
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Khí nén cho nhà máy điện tử: khí sạch, khô, áp ổn định và đường ống</h1><p class="lead">Nhà máy điện tử dùng khí nén cho máy gắp đặt linh kiện SMT, feeder khí nén, máy in kem hàn, robot gắp, xi lanh, kẹp và thổi sạch. Nhà sản xuất máy thường ghi rõ áp suất và lưu lượng yêu cầu, ví dụ tài liệu của một dòng máy gắp đặt phổ biến ghi tối thiểu 0,5 MPa và 200 lít/phút mỗi máy. Ba yêu cầu chính là khí sạch và khô (dầu, nước, hạt rắn gây lỗi cấp linh kiện và mòn thiết bị), áp ổn định khi nhiều máy dùng cùng lúc, và đường ống dễ mở rộng vì dây chuyền thay đổi theo sản phẩm.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 06/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
-+</div></section>
++</div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
 +<section class="section"><div class="wrap layout-side">
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#dung">Khí nén dùng ở đâu</a></li><li><a href="#yeu-cau">Yêu cầu của máy SMT</a></li><li><a href="#chat-luong">Chọn cấp sạch, máy sấy, lọc</a></li><li><a href="#on-dinh">Giữ áp ổn định</a></li><li><a href="#duong-ong">Bố trí đường ống</a></li><li><a href="#nito">Nitơ trong nhà máy điện tử</a></li><li><a href="#mo-rong">Mở rộng dây chuyền</a></li><li><a href="#vi-du">Ví dụ 10 máy SMT</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<article class="article prose">
@@ -6758,7 +7023,7 @@ index 0000000..66ee2f4
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
 +<div class="faq"><details><summary>Máy SMT cần khí nén bao nhiêu bar?</summary><p>Tùy hãng và model. Nhiều thiết bị SMT làm việc khoảng 0,5–0,7 MPa (5–7 bar); ví dụ tài liệu của một dòng máy gắp đặt ghi tối thiểu 0,5 MPa và 200 lít/phút mỗi máy. Luôn đọc tài liệu của đúng model.</p></details><details><summary>Khí nén cho nhà máy điện tử cần sạch đến mức nào?</summary><p>Cấp sạch theo ISO 8573-1 do nhà máy chọn theo tài liệu máy và yêu cầu khách hàng. Nhìn chung cần khí khô, sạch dầu và hạt rắn để tránh kẹt feeder, van và lỗi gắp linh kiện.</p></details><details><summary>Vì sao áp khí nén dao động ở dây chuyền SMT?</summary><p>Thường do ống chính nhỏ, nhánh dài, thiếu bình chứa gần khu tiêu thụ hoặc rò rỉ. Mạch vòng, ống đủ cỡ và bình chứa giúp áp ổn định.</p></details><details><summary>Nhà máy điện tử nên dùng ống gì cho khí nén?</summary><p>Ống hợp kim nhôm phù hợp phần lớn khu sản xuất: không gỉ, lắp nguội không hàn, dễ mở rộng. Đoạn trong phòng sạch có thể dùng ống inox.</p></details><details><summary>Có cần đường ống nitơ riêng không?</summary><p>Có, nếu nhà máy dùng nitơ. Đường nitơ phải tách riêng, khác màu và nhãn với khí nén, và có biện pháp chống ngạt.</p></details></div>
 +
-+<h2>Bài liên quan</h2><ul><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li><li><a href="kien-thuc-duong-ong-khi-nito.html">Đường ống khí nitơ trong nhà máy</a></li><li><a href="kien-thuc-loc-khi-nen.html">Bộ lọc khí nén: cấp lọc, vị trí lắp</a></li></ul>
++<h2>Bài liên quan</h2><ul class="rel"><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén</b></span></a></li><li><a href="kien-thuc-duong-ong-khi-nito.html"><img src="img/t-kien-thuc-duong-ong-khi-nito.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Đường ống khí nitơ trong nhà máy</b></span></a></li><li><a href="kien-thuc-loc-khi-nen.html"><img src="img/t-kien-thuc-loc-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Bộ lọc khí nén: cấp lọc, vị trí lắp</b></span></a></li></ul>
 +<aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 +</article>
 +</div></section>
@@ -6781,37 +7046,38 @@ index 0000000..66ee2f4
 +</div></footer>
 +
 +<nav class="mbar" aria-label="Liên hệ nhanh"><a href="tel:+84399926695">Gọi</a><a href="https://zalo.me/0399926695">Zalo</a><a href="bao-gia.html">Báo giá</a></nav>
-+<script src="js/main.js?v=20261129b" defer></script>
++<script src="js/main.js?v=20261223" defer></script>
++<script src="js/ui.js?v=20261223" defer></script>
 +</body>
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
-index 321d1b6..099ceec 100644
+index 723d37c..d02fbc2 100644
 --- a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 +++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261222">
+ <link rel="stylesheet" href="css/style.css?v=20261223">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "item": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "description": "Tiêu chuẩn đường ống khí nén nhà máy: chất lượng khí ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc, giá đỡ, thử áp và hồ sơ nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-truc-dung-ninh-binh-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "description": "Tiêu chuẩn đường ống khí nén nhà máy: chất lượng khí ISO 8573-1, PED, ASME B31, màu nhận biết, độ dốc, giá đỡ, thử áp và hồ sơ nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-truc-dung-ninh-binh-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-09", "dateModified": "2027-01-06", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}</script>
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Đường ống khí nén sơn màu gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiều nhà máy dùng màu xanh dương nhạt cho khí nén, kèm nhãn và mũi tên chiều dòng. Màu cụ thể phải theo quy định áp dụng cho dự án. Ống hợp kim nhôm AIRpipe cho khí nén có sẵn màu xanh dương từ nhà máy."}}, {"@type": "Question", "name": "Đường ống khí nén có phải đi dốc không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm xả nước ngưng, có van xả tự động ở điểm thấp. Độ dốc cụ thể ghi trong hồ sơ thiết kế."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt giới hạn của ống, phụ kiện và thiết bị trên tuyến. Thiết bị không chịu được áp thử phải tách ra trước khi thử."}}, {"@type": "Question", "name": "Ống khí nén AIRpipe đạt tiêu chuẩn gì?", "acceptedAnswer": {"@type": "Answer", "text": "Theo hồ sơ của hãng: CE PED 2014/68/EU do TÜV Rheinland cấp, đánh giá theo ASME B31.1 và B31.3 trong chứng nhận PED, tài liệu nhà sản xuất ghi chất lượng khí ISO 8573-1 Class 1.1.1, nhà sản xuất có ISO 9001, 14001, 45001."}}, {"@type": "Question", "name": "Bình chứa khí nén có phải kiểm định không?", "acceptedAnswer": {"@type": "Answer", "text": "Bình chứa khí nén là thiết bị chịu áp và thuộc diện kiểm định an toàn theo quy định hiện hành. Danh mục, chu kỳ và hồ sơ cụ thể cần đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình."}}, {"@type": "Question", "name": "ISO 8573-1 Class 1.1.1 nghĩa là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Là cấp cao nhất được ghi cho cả ba thành phần: hạt rắn cấp 1, nước cấp 1, dầu cấp 1. Cấp khí thực tế tại điểm dùng còn phụ thuộc máy nén, máy sấy, lọc và cần đo sau khi lắp nếu dự án yêu cầu."}}]}</script>
  </head>
- <body>
-@@ -38,10 +38,10 @@
+ <body class="m-air">
+@@ -39,10 +39,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
 -<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp</h1><p class="lead">Không có một tiêu chuẩn duy nhất cho đường ống khí nén. Một hệ đạt yêu cầu thường căn cứ vào: tiêu chuẩn chất lượng khí (ISO 8573-1), tiêu chuẩn thiết bị chịu áp của ống và phụ kiện (như PED 2014/68/EU, ASME B31), quy định nhận biết đường ống, cùng các yêu cầu thi công, thử áp ghi trong hồ sơ thiết kế của dự án. Bài này gom các yêu cầu đó thành danh mục để kiểm tra.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 09/12/2026.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
 +<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp</h1><p class="lead">Không có một tiêu chuẩn duy nhất cho đường ống khí nén. Một hệ đạt yêu cầu thường căn cứ vào: tiêu chuẩn chất lượng khí (ISO 8573-1), tiêu chuẩn thiết bị chịu áp của ống và phụ kiện (như PED 2014/68/EU, ASME B31), quy định nhận biết đường ống, cùng các yêu cầu thi công, thử áp ghi trong hồ sơ thiết kế của dự án. Bài này gom các yêu cầu đó thành danh mục để kiểm tra.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 06/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
- </div></section>
+ </div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
  <section class="section"><div class="wrap layout-side">
 -<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khung">Các nhóm tiêu chuẩn cần biết</a></li><li><a href="#iso-8573">Chất lượng khí ISO 8573-1</a></li><li><a href="#chiu-ap">Tiêu chuẩn ống và phụ kiện chịu áp</a></li><li><a href="#mau">Màu sơn và nhận biết đường ống</a></li><li><a href="#do-doc">Độ dốc, xả nước, điểm lấy khí</a></li><li><a href="#gia-do">Giá đỡ và khoảng cách treo</a></li><li><a href="#thu-ap">Thử áp và nghiệm thu</a></li><li><a href="#kiem-dinh">Kiểm định thiết bị chịu áp</a></li><li><a href="#ho-so">Hồ sơ vật tư cần chuẩn bị</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#khung">Các nhóm tiêu chuẩn cần biết</a></li><li><a href="#iso-8573">Chất lượng khí ISO 8573-1</a></li><li><a href="#chiu-ap">Tiêu chuẩn ống và phụ kiện chịu áp</a></li><li><a href="#mau">Màu sơn và nhận biết đường ống</a></li><li><a href="#do-doc">Độ dốc, xả nước, điểm lấy khí</a></li><li><a href="#gia-do">Giá đỡ và khoảng cách treo</a></li><li><a href="#thu-ap">Thử áp và nghiệm thu</a></li><li><a href="#kiem-dinh">Kiểm định thiết bị chịu áp</a></li><li><a href="#ho-so">Hồ sơ vật tư cần chuẩn bị</a></li><li><a href="#doc-class">Đọc yêu cầu Class 1.4.1 trong hồ sơ</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
  <article class="article prose">
  <h2 id="khung">Các nhóm tiêu chuẩn cần biết cho đường ống khí nén</h2>
  <div class="table-wrap"><table class="t"><thead><tr><th>Nhóm</th><th>Trả lời câu hỏi</th><th>Ví dụ</th></tr></thead><tbody>
-@@ -106,6 +106,17 @@
+@@ -107,6 +107,17 @@
  <li>Tài liệu chất lượng khí ISO 8573-1 và tóm tắt thử nghiệm tiếp xúc thực phẩm (nếu dự án yêu cầu).</li>
  <li>Biên bản thử áp, bản vẽ hoàn công tuyến ống.</li>
  </ul>
@@ -6830,19 +7096,19 @@ index 321d1b6..099ceec 100644
  <div class="faq"><details><summary>Đường ống khí nén sơn màu gì?</summary><p>Nhiều nhà máy dùng màu xanh dương nhạt cho khí nén, kèm nhãn và mũi tên chiều dòng. Màu cụ thể phải theo quy định áp dụng cho dự án. Ống hợp kim nhôm AIRpipe cho khí nén có sẵn màu xanh dương từ nhà máy.</p></details><details><summary>Đường ống khí nén có phải đi dốc không?</summary><p>Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm xả nước ngưng, có van xả tự động ở điểm thấp. Độ dốc cụ thể ghi trong hồ sơ thiết kế.</p></details><details><summary>Thử áp đường ống khí nén bao nhiêu bar?</summary><p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt giới hạn của ống, phụ kiện và thiết bị trên tuyến. Thiết bị không chịu được áp thử phải tách ra trước khi thử.</p></details><details><summary>Ống khí nén AIRpipe đạt tiêu chuẩn gì?</summary><p>Theo hồ sơ của hãng: CE PED 2014/68/EU do TÜV Rheinland cấp, đánh giá theo ASME B31.1 và B31.3 trong chứng nhận PED, tài liệu nhà sản xuất ghi chất lượng khí ISO 8573-1 Class 1.1.1, nhà sản xuất có ISO 9001, 14001, 45001.</p></details><details><summary>Bình chứa khí nén có phải kiểm định không?</summary><p>Bình chứa khí nén là thiết bị chịu áp và thuộc diện kiểm định an toàn theo quy định hiện hành. Danh mục, chu kỳ và hồ sơ cụ thể cần đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình.</p></details><details><summary>ISO 8573-1 Class 1.1.1 nghĩa là gì?</summary><p>Là cấp cao nhất được ghi cho cả ba thành phần: hạt rắn cấp 1, nước cấp 1, dầu cấp 1. Cấp khí thực tế tại điểm dùng còn phụ thuộc máy nén, máy sấy, lọc và cần đo sau khi lắp nếu dự án yêu cầu.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 28e685f..61919f7 100644
+index 68abf19..62cc1a4 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -75,6 +75,7 @@
+@@ -76,6 +76,7 @@
  <div class="hub-group" id="theo-nganh"><h2>Khí nén theo ngành</h2><div class="cards-2">
- <div class="card"><h3>Khí nén cho nhà máy thực phẩm, dược phẩm</h3><p>Khí tiếp xúc trực tiếp và gián tiếp, cấp ISO 8573-1, máy nén, máy sấy, lọc và chọn ống inox hay ống nhôm cho từng khu vực.</p><a class="link" href="kien-thuc-khi-nen-thuc-pham-duoc-pham.html">Đọc bài</a></div>
- <div class="card"><h3>Hệ thống khí nén cho xưởng may</h3><p>Thiết bị dùng khí, yêu cầu khí khô sạch dầu và bố trí đường ống theo chuyền may.</p><a class="link" href="kien-thuc-khi-nen-xuong-may.html">Đọc bài</a></div>
-+<div class="card"><h3>Khí nén cho nhà máy điện tử</h3><p>Yêu cầu khí của máy SMT, chọn cấp sạch, giữ áp ổn định và bố trí đường ống dễ mở rộng.</p><a class="link" href="kien-thuc-khi-nen-nha-may-dien-tu.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-khi-nen-thuc-pham-duoc-pham.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Khí nén cho nhà máy thực phẩm, dược phẩm</h3><p>Khí tiếp xúc trực tiếp và gián tiếp, cấp ISO 8573-1, máy nén, máy sấy, lọc và chọn ống inox hay ống nhôm cho từng khu vực.</p><a class="link" href="kien-thuc-khi-nen-thuc-pham-duoc-pham.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-khi-nen-xuong-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Hệ thống khí nén cho xưởng may</h3><p>Thiết bị dùng khí, yêu cầu khí khô sạch dầu và bố trí đường ống theo chuyền may.</p><a class="link" href="kien-thuc-khi-nen-xuong-may.html">Đọc bài</a></div>
++<div class="card"><span class="ct"><img src="img/t-kien-thuc-khi-nen-nha-may-dien-tu.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Khí nén cho nhà máy điện tử</h3><p>Yêu cầu khí của máy SMT, chọn cấp sạch, giữ áp ổn định và bố trí đường ống dễ mở rộng.</p><a class="link" href="kien-thuc-khi-nen-nha-may-dien-tu.html">Đọc bài</a></div>
  </div></div>
  <div class="hub-group" id="thep-inox"><h2>Ống thép PCCC và ống inox</h2><div class="cards-2">
- <div class="card"><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
+ <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index 22345b3..c8d3b21 100644
+index 4cac91a..5ec4613 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -32,7 +32,7 @@
