@@ -32,43 +32,359 @@
   "bai": "r04"
  },
  {
-  "img": "img/ap-xuong-sach-nhanh-tha-xuong.jpg",
+  "img": "img/v2-ba-ong-khi-nen-ngoai-troi.jpg",
   "bai": "ppr"
  },
  {
-  "img": "img/cat-khung-ong-nhom-mai-xuong.jpg",
+  "img": "img/v2-binh-chua-may-nen-dau-noi.jpg",
   "bai": "ppr"
  },
  {
-  "img": "img/cat-phong-may-nen-xanh-la.jpg",
+  "img": "img/v2-cat-khung-ong-nhom-mai-xuong.jpg",
   "bai": "ppr"
  },
  {
-  "img": "img/cat-xuong-o-to-ong-tren-tran.jpg",
+  "img": "img/v2-cum-loc-may-say-binh-chua.jpg",
   "bai": "ppr"
  },
  {
-  "img": "img/ap-nhanh-tha-xuong-xuong-lap-rap.jpg",
-  "bai": "boctach"
+  "img": "img/v2-g3.jpg",
+  "bai": "ppr"
  },
  {
-  "img": "img/ap-xuong-than-vo-o-to.jpg",
-  "bai": "boctach"
+  "img": "img/v2-g6.jpg",
+  "bai": "ppr"
  },
  {
-  "img": "img/ap-lap-ong-tren-cao-xe-nang.jpg",
-  "bai": "rori"
+  "img": "img/v2-hai-ong-treo-song-song-duoi-tran.jpg",
+  "bai": "ppr"
  },
  {
-  "img": "img/cat-cuon-ong-hoi-nhanh-tha-xuong.jpg",
-  "bai": "rori"
+  "img": "img/v2-ks4.jpg",
+  "bai": "ppr"
  },
  {
-  "img": "img/cat-phong-may-bon-xanh.jpg",
-  "bai": "rori"
+  "img": "img/v2-nhanh-xuong-tuong-van-bi.jpg",
+  "bai": "ppr"
  },
  {
-  "img": "img/ap-xuong-lap-rap-xe-tai.jpg",
+  "img": "img/v2-ong-chinh-qua-hang-cot-xuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ong-khi-nen-hanh-lang-xuong-det.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ong-khi-nen-ngang-khau-do-xuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ong-nhom-co-lon-canh-binh-chua.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ong-nhom-doc-dam-mai-xuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-phong-may-ong-len-gia-treo.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr1.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr2.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr4.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr5.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr6.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-ppr7.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-w2.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-xuong-gia-cong-cnc-ong-doc-tuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/v2-cat-may-say-ong-xanh.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-g1.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ks19.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku1.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku11.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku13.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku19.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku21.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku7.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ku9.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ong-inox-noi-ep-cong-trinh.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ong-inox-phong-loc-khi.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-sl16.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-sl4.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-xuong-lap-rap-nhanh-tren-cao.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-xuong-sach-nhanh-tha-xuong.jpg",
+  "bai": "kaeser"
+ },
+ {
+  "img": "img/v2-ap-xuong-lap-rap-xe-tai.jpg",
   "bai": "chondn"
+ },
+ {
+  "img": "img/v2-g5.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ks12.7.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ks27.5.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ks31.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ks33.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ku25.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-nhanh-tha-tran-phong-sach.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ong-khi-nen-canh-bang-tai.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ong-nhom-xuong-thuc-pham-bon-inox.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ong-tren-khung-may-kep-do.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-phong-san-xuat-ong-doc-tuong.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-sl10.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-sl12.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-sl18.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-sl24.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-tram-khi-canh-may-cnc.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-xuong-thuc-pham-ong-chinh-tren-cao.jpg",
+  "bai": "chondn"
+ },
+ {
+  "img": "img/v2-ap-kho-ong-va-phu-kien.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ap-nha-may-det-soi-ong-tren-tran.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ap-nhanh-tha-xuong-xuong-lap-rap.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ap-xuong-det-nhanh-xanh.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ap-xuong-than-vo-o-to.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-b1.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-b2.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-b4.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-b5.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-b7.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-cat-phong-may-bon-xanh.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-cat-xuong-may-ong-tren-tran.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-cat-xuong-o-to-ong-tren-tran.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-kho-airpipe-7.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ks16.8.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-sl6.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-sl8.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/v2-ap-day-chuyen-nhanh-tha-xuong.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-ap-lap-ong-tren-cao-xe-nang.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-bo-dieu-ap-dong-ho-tai-may.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-cat-cuon-ong-hoi-nhanh-tha-xuong.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-g2.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-g4.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-ks10.5.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-ks21.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-ks23.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-ks8.5.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-long-ong-thep-gi-can.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-sl2.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-w1.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-w4.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/v2-xuong-det-nhanh-dung-xuong-may.jpg",
+  "bai": "rori"
  }
 ]

@@ -1,0 +1,36 @@
+<style>
+body{color:#fff}
+#lg{position:absolute;left:80px;top:56px;background:#fffffffa;border-radius:18px;padding:10px 16px;z-index:9}#lg img{height:62px;display:block}
+#ft{position:absolute;right:80px;top:74px;z-index:9;font-size:34px;font-weight:700;text-shadow:0 2px 14px #000e}
+#nt{position:absolute;right:80px;bottom:22px;z-index:9;font-size:24px;color:#ffffffa8}
+.y{color:#ffd21f}.b{inset:0;background:linear-gradient(0deg,#0c0f11f5 0,#0c0f11b8 25%,#0c0f1100 56%)}
+.k{font-weight:800;letter-spacing:-.03em;line-height:1.06;white-space:nowrap;text-shadow:0 3px 24px #000a}.q{font-size:54px;font-weight:700;color:#e8edf0;text-shadow:0 2px 16px #000c;white-space:nowrap}
+.num{left:80px;top:700px;width:220px;height:220px;background:#ffd21ffa;color:#14181b;font-size:170px;font-weight:800;display:grid;place-items:center;letter-spacing:-.05em;line-height:1}
+.stp{top:905px;height:84px;width:276px;border-top:10px solid #ffffff55;padding-top:16px;font-size:38px;font-weight:700;color:#ffffff88;white-space:nowrap}.stp.on{border-color:#ffd21f;color:#fff}
+</style>
+<div id=lg><img src=logo.png></div><div id=ft>airpipevn.com · Zalo 0399 926 695</div><div id=nt>Ảnh công trình tham khảo của hãng AIRpipe. KAESER là nhãn hiệu của chủ sở hữu tương ứng.</div>
+<script>/*TL*/
+const DTR=['LensPush','ParallaxPush','WhipPan'],TROPT={LensPush:{strength:'0.45',fringe:'0.3'},WhipPan:{blur:'0.3'},ParallaxPush:{pillar:'vec4(0.08,0.09,0.1,1.0)'}};
+const SHOTS=[{s:0,i:'ku7',z:[1.28,1.03],f:[.5,.4]},{s:0,c:'đường ống nên',i:'ku13',f:[.55,.4]},{s:0,c:'Mời các bác',i:'ku9',z:[1.15,1.02],d:[-1,.2]},
+{s:1,i:'ks19',f:[.25,.4]},{s:1,c:'máy nén',i:'ku1',f:[.55,.6],z:[1.3,1.4]},{s:1,c:'bình chứa',i:'ku11',f:[.2,.5],z:[1.3,1.4]},{s:1,c:'lọc trước',i:'sl16',f:[.45,.65],z:[1.35,1.45]},{s:1,c:'máy sấy',i:'cat-may-say-ong-xanh',f:[.35,.55],z:[1.05,1.12]},{s:1,c:'lọc sau',i:'ong-inox-phong-loc-khi',f:[.45,.5],z:[1.1,1.18]},{s:1,c:'rồi mới',i:'xuong-lap-rap-nhanh-tren-cao',f:[.5,.3],z:[1.05,1.14]},
+{s:2,i:'ku21',z:[1.02,1.12]},{s:2,c:'Bảo dưỡng',i:'ku7',f:[.24,.62],z:[2.0,2.12],p:.012},
+{s:3,i:'ku9',f:[.75,.25],z:[1.45,1.58]},{s:3,c:'và từng máy',i:'ku7',f:[.74,.4],z:[1.6,1.72],p:.014},
+{s:4,i:'ku11',f:[.65,.4],z:[1.02,1.12]},{s:4,c:'Đoạn khí nóng',i:'ong-inox-noi-ep-cong-trinh',z:[1.05,1.15]},
+{s:5,i:'ku19',f:[.6,.35],z:[1.02,1.12]},{s:5,c:'điểm xả',i:'xuong-sach-nhanh-tha-xuong',f:[.65,.4],z:[1.4,1.5]},{s:5,c:'có van chặn',i:'sl4',f:[.3,.6],z:[1.3,1.4]},{s:5,c:'đồng hồ',i:'g1',f:[.45,.45]},
+{s:6,i:'ku21',f:[.52,.08],z:[1.75,1.9],p:.012},{s:6,c:'Sau này',i:'ku1',z:[1.02,1.12],d:[-1,.2]},
+{s:7,i:'ku13',dim:.85,f:[.7,.4]}];
+const TR={d:.45,f(s,inn,k){s.style.opacity=inn?cl(k*2-1):cl(1-k*2)}};
+const pt=(n,a,b,cb,x='')=>`<div class=b></div><div class=num data-t=.15 data-fx=wipe>${n}</div><div class=k data-t=.35 data-fx=wipe style="left:345px;top:712px;font-size:104px">${a}</div><div class=q data-c="${cb}" data-fx=left style="left:349px;top:846px">${b}</div>${x}`;
+const DV=[['máy nén','Máy nén'],['bình chứa','Bình chứa'],['lọc trước','Lọc trước'],['máy sấy','Máy sấy'],['lọc sau','Lọc sau'],['ống chính','Ống chính']];
+const SC=[
+{h:`<div class=b></div><div class=k data-t=.15 data-fx=wipe style="left:80px;top:640px;font-size:140px">Phòng máy nén <span class=y>KAESER</span></div><div class=k data-c="đường ống nên" data-fx=wipe style="left:84px;top:806px;font-size:80px">Đường ống khí nén đi thế nào cho gọn?</div><div class=q data-c="Mời các bác" style="left:86px;top:920px;font-size:48px">Ảnh thực tế dùng ống nhôm AIRpipe</div>`},
+{h:`<div class=b></div><div class=k data-t=.15 data-fx=wipe data-out="máy nén" style="left:80px;top:720px;font-size:120px">Thứ tự thiết bị</div>${DV.map((a,i)=>`<div class="k y" data-c="${a[0]}" data-fx=wipe data-u=.35 ${i<5?`data-out="${DV[i+1][0]}"`:''} style="left:80px;top:720px;font-size:140px"><span style="color:#fff">${i+1}.</span> ${a[1]}</div>`).join('')}${DV.map((a,i)=>`<div class=stp data-c="${a[0]}" data-fx=mark style="left:${80+i*297}px">${a[1]}</div>`).join('')}`},
+{h:pt(1,'Mỗi máy một van chặn','Bảo dưỡng máy này, các máy khác vẫn chạy','Bảo dưỡng')},
+{h:pt(2,'Ống góp phải đủ cỡ','Từng máy nối vào ống góp từ phía trên','từng máy')},
+{h:pt(3,'Để ý nhiệt độ khí','Nóng hơn: ống inox, hoặc theo hướng dẫn hãng máy','Đoạn khí nóng hơn',`<div class=k data-c="tám mươi" data-fx=stamp data-out="Đoạn khí nóng" style="left:80px;top:300px;font-size:260px;color:#ffd21f">+80 °C</div>`)},
+{h:pt(4,'Dốc nhẹ ra xưởng','',"điểm xả").replace(/<div class=q.*?<\/div>/,'')+[['điểm xả','Điểm xả nước','có van chặn'],['van chặn tổng','Van chặn tổng','đồng hồ'],['đồng hồ','Đồng hồ áp','']].map(a=>`<div class="q y" data-c="${a[0]}" data-fx=left ${a[2]?`data-out="${a[2]}"`:''} style="left:349px;top:846px;font-size:68px;font-weight:800">${a[1]}</div>`).join('')},
+{h:`<div class=b></div><div class=k data-t=.15 data-fx=wipe data-out="Sau này" style="left:80px;top:690px;font-size:120px">Lắp bằng khớp nối<br><span class=y>không phải hàn</span></div><div class=k data-c="Sau này" data-fx=wipe style="left:80px;top:690px;font-size:120px">Thêm máy, đổi vị trí<br><span class=y>tháo ra, lắp lại được</span></div>`},
+{h:`<div style="inset:0;background:linear-gradient(90deg,#0c0f11f5 38%,#0c0f1144)"></div><div class=k data-t=.15 data-fx=wipe style="left:80px;top:200px;font-size:96px">Gửi mặt bằng và<br>danh sách thiết bị</div><div data-c="Gia lô" data-fx=pop class=k style="left:80px;top:470px;background:#ffd21ffa;color:#14181b;padding:26px 46px;font-size:150px;text-shadow:none">0399 926 695</div><div class=q data-c="Gia lô" style="left:84px;top:725px">Zalo, gọi: Mr. Minh Sơn</div><div class=q data-c="đề xuất" style="left:84px;top:800px;font-size:46px">Đề xuất tuyến ống và bảng vật tư</div><div class="k y" data-c="bảng vật tư" style="left:82px;top:885px;font-size:74px">airpipevn.com</div>`}
+];
+window.FRAME=(t,c)=>{ft.style.opacity=c==7?0:1};
+/*ENGINE*/</script>

@@ -1,0 +1,33 @@
+<style>
+body{color:#fff;background:#062242}svg{position:absolute}
+#lg{position:absolute;left:64px;top:150px;background:#fffffffa;border-radius:20px;padding:12px 18px;z-index:9}#lg img{height:66px;display:block}
+#ft{position:absolute;left:64px;top:1580px;z-index:9;font-size:42px;font-weight:700;text-shadow:0 2px 14px #000e}
+.b{inset:0;background:linear-gradient(0deg,#062242 0,#062242 37%,#062242cc 44%,#06224200 64%)}.y{color:#ffe14d}
+h1{left:62px;font-size:128px;white-space:nowrap;text-shadow:0 4px 28px #000b}h1 span{display:block}
+.q{left:64px;width:952px;height:136px;background:#fffffff5;color:#0b2a55;display:flex;justify-content:space-between;align-items:center;padding:0 40px;font-size:50px;font-weight:700}.q b{font-size:78px;color:#0f6fc0;letter-spacing:-.03em}
+.t{left:66px;font-size:56px;font-weight:700;white-space:nowrap;text-shadow:0 2px 16px #000c}
+</style>
+<div id=lg><img src=logo.png></div><div id=ft>Zalo 0399 926 695 · airpipevn.com</div>
+<script>/*TL*/
+const DTR=['WhipTilt','CrossZoom','LensPush'],TROPT={CrossZoom:{strength:'0.25'},LensPush:{direction:'vec2(0.0,1.0)',strength:'0.4',fringe:'0.3'}};
+const SHOTS=[{s:0,i:'b5',z:[1.25,1.05],f:[.5,.4]},{s:0,c:'làm sao',i:'b1',f:[.55,.5]},{s:0,c:'ống nhôm',i:'ks16.8',f:[.5,.5]},
+{s:1,i:'ap-xuong-than-vo-o-to',f:[.45,.5]},{s:1,c:'Ống chính',i:'b7',dim:.42,f:[.5,.4]},
+{s:2,i:'ap-nha-may-det-soi-ong-tren-tran',f:[.75,.4]},{s:2,c:'Chia cho',i:'ap-kho-ong-va-phu-kien',f:[.4,.5],dim:1.1},
+{s:3,i:'cat-xuong-o-to-ong-tren-tran',f:[.4,.4]},{s:3,c:'thêm mười hai',i:'ap-xuong-det-nhanh-xanh',f:[.42,.4]},
+{s:4,i:'b4',dim:.42},{s:4,c:'năm co',i:'cat-phong-may-bon-xanh',f:[.62,.3],z:[1.05,1.18]},
+{s:5,i:'ap-nhanh-tha-xuong-xuong-lap-rap',f:[.2,.5]},{s:5,c:'đoạn ống thả',i:'cat-xuong-may-ong-tren-tran',f:[.4,.4]},{s:5,c:'khớp nối',i:'sl8',f:[.3,.6],z:[1.02,1.12]},{s:5,c:'và van xả',i:'sl6',f:[.42,.6],z:[1.02,1.12]},
+{s:6,i:'b2',f:[.4,.5]},{s:6,c:'Bên em',i:'kho-airpipe-7',f:[.6,.85],z:[1.05,1.15]}];
+const TR={d:.4,f(s,inn,k){s.style.opacity=inn?cl(k*2-1):cl(1-k*2)}};
+const plan=()=>`<svg data-t=.1 data-fx=fade style="left:64px;top:430px;width:952px;height:640px" viewBox="0 0 952 640"><rect x=6 y=60 width=940 height=470 fill="#06224299" stroke="#fff" stroke-width=7 /><rect x=30 y=430 width=150 height=90 fill="#ffe14d"/><text x=105 y=488 text-anchor=middle font-size=25 font-weight=800 fill="#0b2a55">Phòng máy</text><path class=lp pathLength=1 d="M220 90H916V500H220V90M180 474H220" fill=none stroke="#5bc0ff" stroke-width=22 stroke-linejoin=round stroke-dasharray=1 /><g class=co>${[[220,90],[916,90],[916,500],[220,500],[180,474]].map(([x,y])=>`<circle cx=${x} cy=${y} r=34 fill=none stroke="#ffe14d" stroke-width=12 />`).join('')}</g><text x=568 y=36 text-anchor=middle font-size=46 font-weight=800 fill="#fff">60 m</text><text x=880 y=310 text-anchor=end font-size=46 font-weight=800 fill="#fff">30 m</text></svg>`;
+const st=(i,l,c)=>{QA(i,'.lp').forEach(e=>e.style.strokeDashoffset=1-l);QA(i,'.co circle').forEach((e,j)=>{const z=sp(c*2.4-j*.32);e.style.opacity=z>0?1:0;e.style.transformOrigin=e.getAttribute('cx')+'px '+e.getAttribute('cy')+'px';e.style.transform=`scale(${2-z})`})};
+const SC=[
+{h:`<div class=b></div><h1 data-t=.1 data-fx=wipe data-out="làm sao" style="top:1140px">Có bản vẽ rồi</h1><h1 data-c="làm sao" data-fx=wipe style="top:1040px">Mua bao nhiêu<span class=y>ống nhôm?</span></h1><div class=t data-c="danh sách" data-fx=left style="top:1340px">Cách bóc tách ống khí nén</div>`},
+{h:`<div class=b></div><h1 data-t=.1 data-fx=wipe data-out="Ống chính" style="top:1040px">Ví dụ xưởng<span class=y style="font-size:190px">60 × 30 m</span></h1><div data-c="Ống chính" data-fx=fade style="inset:0">${plan().replace('data-t=.1','')}<div class=q data-t=0 data-fx=left style="position:absolute;top:1160px">Ống chính, mạch vòng<b>DN50</b></div></div><div class=q data-c="một đoạn" data-fx=left style="top:1314px">Đoạn từ phòng máy<b>DN50</b></div>`,f(q,D,i){st(i,eio((q-cue(i,'chạy vòng'))/2.2),0)}},
+{h:`<div class=b></div><h1 data-c="Tổng" data-fx=wipe data-out="Chia cho" style="top:1060px;font-size:70px">Tổng chiều dài DN50</h1><h1 data-c="một trăm tám" data-fx=stamp data-out="Chia cho" style="top:1140px;font-size:310px;letter-spacing:-.05em">186 m</h1><h1 data-c="Chia cho" data-fx=wipe style="top:960px;font-size:100px">÷ 5,8 m mỗi cây</h1><h1 data-c="ba mươi ba" data-fx=stamp class=y style="top:1090px;font-size:290px;letter-spacing:-.05em">33 cây</h1><div class=t data-c="ba mươi ba" style="top:1450px">Đã làm tròn lên</div>`},
+{h:`<div class=b></div><h1 data-t=.1 data-fx=wipe data-out="thêm mười hai" style="top:1040px"><span class=y style="font-size:190px">12 nhánh</span><span style="font-size:108px">DN25 xuống máy</span></h1>${[['mười hai cây','Ống DN25','12 cây'],['mười hai nối','Nối nhanh lấy khí','12 cái'],['mười hai van','Van bi DN25','12 cái']].map((a,j)=>`<div class=q data-c="${a[0]}" data-fx=left style="top:${1060+j*154}px">${a[1]}<b>${a[2]}</b></div>`).join('')}`},
+{h:`<div class=b></div><div data-t=0 data-fx=fade data-out="năm co" style="inset:0">${plan().replace('data-t=.1','')}<h1 style="position:absolute;top:1160px;font-size:104px">4 góc xưởng<span class=y>+ 1 góc phòng máy</span></h1></div><h1 data-c="năm co" data-fx=stamp class=y style="top:1030px;font-size:330px;letter-spacing:-.05em">5 co</h1><div class=t data-c="chín mươi" data-fx=left style="top:1400px;font-size:76px">Co 90°, DN50</div>`,f(q,D,i){st(i,1,cl((q-.3)/2))}},
+{h:`<div class=b></div><h1 data-t=.1 data-fx=wipe data-out="đoạn ống thả" style="top:1080px">3 thứ<span class=y>hay bị quên</span></h1>${[['đoạn ống thả','Đoạn ống<br>thả đứng','khớp nối'],['khớp nối','Khớp nối giữa<br>các cây ống','và van xả'],['van xả','Van<br>xả nước','']].map((a,j)=>`<h1 data-c="${a[0]}" data-fx=pop ${a[2]?`data-out="${a[2]}"`:''} class=y style="top:940px;font-size:220px">${j+1}</h1><h1 data-c="${a[0]}" data-d=.12 data-fx=wipe ${a[2]?`data-out="${a[2]}"`:''} style="top:1190px">${a[1]}</h1>`).join('')}`},
+{h:`<div class=b></div><h1 data-t=.1 data-fx=wipe style="top:880px;font-size:136px">Gửi bản vẽ<span class=y>nhận BOQ</span></h1><div data-c="Gia lô" data-fx=pop style="left:64px;top:1210px;width:952px;text-align:center;background:#ffe14dfa;color:#0b2a55;font-size:138px;font-weight:800;letter-spacing:-.03em;padding:26px 0">0399 926 695</div><div class=t data-c="Gia lô" style="top:1445px">Zalo, gọi: Mr. Minh Sơn</div><div class="t y" data-c="báo giá" style="top:1530px;font-size:76px;font-weight:800">airpipevn.com</div>`}
+];
+window.FRAME=(t,c)=>{ft.style.opacity=c==6?0:1};
+/*ENGINE*/</script>
