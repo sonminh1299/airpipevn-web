@@ -1159,3 +1159,16 @@ footer.site .ffactory-2{margin-top:0;border-top:0;padding-top:0}
 .calc .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .calc-out{margin-top:16px}
 @media (max-width:720px){.calc .grid{grid-template-columns:1fr}}
+/* hộp người biên soạn, mục lục và nhóm chủ đề (22/12/2026) */
+.author-box{margin-top:40px;border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;background:var(--bg)}
+.author-box p{margin:0;font-size:15px;color:var(--ink-2)}
+.author-box p + p{margin-top:8px}
+.author-box b{color:var(--navy)}
+.hub-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+.hub-nav a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--ink-2);text-decoration:none;background:var(--paper)}
+.hub-nav a:hover{border-color:var(--teal-d);color:var(--teal-d)}
+.hub-group{scroll-margin-top:96px}
+.hub-group + .hub-group{margin-top:56px}
+.hub-group h2{margin-bottom:20px}
+@media (max-width:620px){.section .toc{padding:16px 18px}.phero + .section{padding-top:32px}.author-box{padding:16px 18px}}
+@media (min-width:621px) and (max-width:1023px){.phero + .section{padding-top:48px}}
