@@ -283,8 +283,7 @@
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
-  "quy_tac": "Xen kẽ: 1 ngày video dài (Douyin), 1 ngày reels bán ống nhôm. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Không đăng 2 video cùng khuôn (case máy nén khí) liền nhau. Reels phải qua check_anh.py (ĐẠT) trước khi dựng. Từ 22/12/2026 reels làm theo mẫu v2: đọc tools/reels_v2/README.md và project doc claude/mau-reels-v2.md.",
-  "next_type": "reel"
+  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md."
  },
  "reels": [
   {
@@ -343,6 +342,72 @@
    "spec": "tools/reels/specs/r05-hang-san-kho.json",
    "status": "cho_anh",
    "note": "Ảnh kho hiện có là ống thép (màu bạc), không dùng cho reels ống nhôm. Chờ anh Sơn gửi ảnh kho ống nhôm (ống xanh)."
+  }
+ ],
+ "ke_hoach": [
+  {
+   "ngay": "2026-12-24",
+   "loai": "video",
+   "chu_de": "Ống nhựa PPR có dùng cho khí nén được không?",
+   "bai_web": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html",
+   "cach_lam": "tự dựng",
+   "status": "pending"
+  },
+  {
+   "ngay": "2026-12-25",
+   "loai": "reel",
+   "chu_de": "Gửi bản vẽ, nhận bảng bóc tách vật tư ống nhôm khí nén",
+   "bai_web": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html",
+   "cach_lam": "mẫu v2",
+   "status": "pending"
+  },
+  {
+   "ngay": "2026-12-28",
+   "loai": "video",
+   "chu_de": "Ống nhôm khí nén nối máy nén KAESER: đi ống phòng máy thế nào",
+   "bai_web": "https://airpipevn.com/kien-thuc-phong-may-nen-khi.html",
+   "cach_lam": "Douyin 7155660089611816223 + lời Việt",
+   "status": "pending"
+  },
+  {
+   "ngay": "2026-12-29",
+   "loai": "reel",
+   "chu_de": "Khí nén rò rỉ, sụt áp: kiểm tra ở đâu trước?",
+   "bai_web": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html",
+   "cach_lam": "mẫu v2",
+   "status": "pending"
+  },
+  {
+   "ngay": "2026-12-31",
+   "loai": "video",
+   "chu_de": "Máy nén 37, 55, 75 kW: chọn ống nhôm DN mấy?",
+   "bai_web": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html",
+   "cach_lam": "tự dựng",
+   "status": "pending"
+  },
+  {
+   "ngay": "2027-01-01",
+   "loai": "reel",
+   "chu_de": "Đường ống khí nén cho xưởng may",
+   "bai_web": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html",
+   "cach_lam": "mẫu v2",
+   "status": "pending"
+  },
+  {
+   "ngay": "2027-01-04",
+   "loai": "video",
+   "chu_de": "Thi công đường ống khí nén bằng ống nhôm: các bước",
+   "bai_web": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html",
+   "cach_lam": "tự dựng",
+   "status": "pending"
+  },
+  {
+   "ngay": "2027-01-05",
+   "loai": "reel",
+   "chu_de": "Nhà máy sản xuất ống nhôm AIRpipe (r06)",
+   "bai_web": "https://airpipevn.com/ong-nhom-khi-nen.html",
+   "cach_lam": "mẫu v2, spec r06",
+   "status": "pending"
   }
  ]
 }
