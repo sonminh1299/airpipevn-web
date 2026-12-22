@@ -1,0 +1,8 @@
+@font-face{font-family:I;font-weight:600;src:url(Inter-SemiBold.otf)}@font-face{font-family:I;font-weight:700;src:url(Inter-Bold.otf)}@font-face{font-family:I;font-weight:800;src:url(Inter-ExtraBold.otf)}
+*{box-sizing:border-box;margin:0;padding:0}body{overflow:hidden;font-family:I;font-weight:600;color:#0b2a55;position:relative}
+#root{position:absolute;inset:0}.s{position:absolute;inset:0;overflow:hidden}.s>*{position:absolute}
+.im{overflow:hidden}.im img,img.kb{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+h1{font-weight:800;letter-spacing:-.03em;line-height:1.08}b{font-weight:800}
+.chip{white-space:nowrap}
+[data-fx=grow]{transform-origin:0 50%}[data-fx=draw]{stroke-dasharray:1;}
+svg{overflow:visible}svg text{font-family:I}

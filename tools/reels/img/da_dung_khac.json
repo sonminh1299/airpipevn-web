@@ -30,5 +30,45 @@
  {
   "img": "img/pk/vanbuom.png",
   "bai": "r04"
+ },
+ {
+  "img": "img/ap-xuong-sach-nhanh-tha-xuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/cat-khung-ong-nhom-mai-xuong.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/cat-phong-may-nen-xanh-la.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/cat-xuong-o-to-ong-tren-tran.jpg",
+  "bai": "ppr"
+ },
+ {
+  "img": "img/ap-nhanh-tha-xuong-xuong-lap-rap.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/ap-xuong-than-vo-o-to.jpg",
+  "bai": "boctach"
+ },
+ {
+  "img": "img/ap-lap-ong-tren-cao-xe-nang.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/cat-cuon-ong-hoi-nhanh-tha-xuong.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/cat-phong-may-bon-xanh.jpg",
+  "bai": "rori"
+ },
+ {
+  "img": "img/ap-xuong-lap-rap-xe-tai.jpg",
+  "bai": "chondn"
  }
 ]
