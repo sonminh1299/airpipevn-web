@@ -57,12 +57,14 @@
   {
    "id": "7710178212923428130",
    "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
-   "status": "cho_duyet",
+   "status": "posted",
    "youtube_id": "IyCrIIPgTos",
    "file": "08-doan-airpipe-chau-au-tham-tru-so.mp4",
    "ngay": "2026-12-22",
    "title": "Đội ngũ AIRpipe châu Âu thăm trụ sở AIRpipe | Hệ ống khí nén, ống nhôm khí nén",
-   "note": "Cắt bỏ thẻ logo 康帕斯 cuối video (từ 42,9 s), giữ nhạc gốc, thêm logo + Zalo/web"
+   "note": "Cắt bỏ thẻ logo 康帕斯 cuối video (từ 42,9 s), giữ nhạc gốc, thêm logo + Zalo/web",
+   "url": "https://youtu.be/IyCrIIPgTos",
+   "posted_at": "2026-12-22"
   },
   {
    "id": "7259576082012147003",
@@ -259,7 +261,8 @@
  ],
  "douyin_done": [
   "7712423381613710634",
-  "7704986262368832795"
+  "7704986262368832795",
+  "7710178212923428130"
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
