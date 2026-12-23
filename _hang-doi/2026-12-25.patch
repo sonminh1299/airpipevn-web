@@ -4255,7 +4255,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-boc-tach-ong-nhom-khi-nen.html b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 new file mode 100644
-index 0000000..bfe47b2
+index 0000000..98033d5
 --- /dev/null
 +++ b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 @@ -0,0 +1,159 @@
@@ -4318,7 +4318,7 @@ index 0000000..bfe47b2
 +<ol>
 +<li>Đo tổng chiều dài từng cỡ: ống chính, nhánh ngang, đoạn thả đứng xuống điểm dùng (tính từ cao độ ống chính đến cao độ van lấy khí).</li>
 +<li>Số cây = tổng chiều dài chia chiều dài cây, làm tròn lên. Cây ống AIRpipe dài 5,8 m (có loại 2,9 m theo yêu cầu).</li>
-+<li>Đoạn ngắn nhiều (nhánh thả đứng 2 đến 3 m) nên gom theo cách cắt: một cây 5,8 m cắt được hai đoạn 2,8 m, nhưng không cắt được ba đoạn 2 m nếu tính cả phần cắt bỏ đầu ống.</li>
++<li>Đoạn ngắn nhiều (nhánh thả đứng 2 đến 3 m) nên gom theo cách cắt: một cây 5,8 m cắt được hai đoạn 2,8 m, nhưng không cắt được ba đoạn 2 m, vì cần tới 6 m. Tính thêm phần cắt bỏ ở đầu ống khi gom.</li>
 +</ol>
 +
 +<h2 id="phu-kien">Đếm phụ kiện theo nút trên sơ đồ</h2>
