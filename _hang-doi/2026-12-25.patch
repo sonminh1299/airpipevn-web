@@ -4255,7 +4255,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-boc-tach-ong-nhom-khi-nen.html b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 new file mode 100644
-index 0000000..98033d5
+index 0000000..369c9e1
 --- /dev/null
 +++ b/kien-thuc-boc-tach-ong-nhom-khi-nen.html
 @@ -0,0 +1,159 @@
@@ -4340,7 +4340,7 @@ index 0000000..98033d5
 +<ul>
 +<li><b>Kẹp treo</b>: số kẹp mỗi đoạn = chiều dài chia khoảng cách treo theo thiết kế, làm tròn lên, cộng 1; thêm kẹp gần co, tê, van và điểm lấy khí.</li>
 +<li><b>Kẹp dầm, treo dầm, giá treo tường, nẹp điều chỉnh, cáp treo</b>: chọn theo kết cấu nơi treo (dầm thép, bê tông, tường). Catalogue AIRpipe có các loại này kèm mã.</li>
-+<li><b>Dụng cụ</b>: dao cắt ống, dụng cụ vát mép; máy dập vấu cho DN63–DN200; mũi khoan đúng cỡ cho nối nhanh lấy khí. Dụng cụ có thể thuê hoặc mua một lần cho nhiều công trình.</li>
++<li><b>Dụng cụ</b>: dao cắt ống, dụng cụ vát mép; máy dập vấu cho DN63–DN200; mũi khoan đúng cỡ cho nối nhanh lấy khí. Dụng cụ dùng lại được cho nhiều công trình, nên ghi thành dòng riêng.</li>
 +</ul>
 +
 +<h2 id="vi-du">Ví dụ: xưởng 60 × 30 m, mạch vòng DN50</h2>
