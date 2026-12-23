@@ -1,7 +1,8 @@
 name: Lich dang bai tieng Trung hang ngay
 on:
   schedule:
-    - cron: '10 2 * * *'   # 9:10 gio Viet Nam
+    - cron: '40 19 * * *'  # 2:40 gio Viet Nam; GitHub thuong chay tre toi 6 tieng nen bai len truoc gio lam viec
+    - cron: '10 2 * * *'   # 9:10 gio Viet Nam, chay du phong neu lan truoc bi bo
   workflow_dispatch:
 permissions:
   contents: write
