@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:03,950
+Ống inox nối ép trong công trình metro
+Ống AQUApipe, công trình của hãng AIRpipe
+
+2
+00:00:04,000 --> 00:00:07,950
+Van và cụm xử lý nước
+Nối ống inox với van bằng phụ kiện cùng hệ
+
+3
+00:00:08,000 --> 00:00:12,349
+Ống cỡ lớn nối bằng coupling
+Từ 5 inch: tháo ra lắp lại được khi bảo trì
+
+4
+00:00:12,400 --> 00:00:16,750
+Nhiều ống chạy song song sát trần
+Nối nguội, không phải hàn inox tại chỗ
+
+5
+00:00:16,800 --> 00:00:24,149
+Chọn gioăng theo môi chất
+Nước dùng EPDM, khí nén dùng NBR hoặc FKM

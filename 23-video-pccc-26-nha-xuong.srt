@@ -1,0 +1,49 @@
+1
+00:00:00,000 --> 00:00:05,049
+Đi ống chữa cháy cho 26 nhà xưởng 5 tầng
+Thêm 2 tòa ký túc xá. Công trình trong tài liệu hãng AIRpipe
+
+2
+00:00:05,099 --> 00:00:11,150
+Ống chính và nhánh sprinkler treo dưới trần
+Ống thép carbon chống ăn mòn AIRpipe
+
+3
+00:00:11,200 --> 00:00:15,549
+Nối nguội, không hàn trên trần xưởng
+Không có tia lửa hàn bên trên khu làm việc
+
+4
+00:00:15,599 --> 00:00:19,949
+Trục đứng và van khu vực
+Cỡ DN125 đến DN250 nối bằng coupling
+
+5
+00:00:20,000 --> 00:00:25,050
+Đổi hướng bằng co, tê đồng bộ
+Bóc tách và đặt hàng theo từng mã
+
+6
+00:00:25,100 --> 00:00:28,050
+Xả thử nước tại họng chữa cháy
+Thử áp theo hồ sơ thiết kế trước khi nghiệm thu
+
+7
+00:00:28,100 --> 00:00:34,050
+Thợ lắp ngay trên xe nâng người
+Đưa ống lên, cắm vào khớp rồi bấm tại chỗ
+
+8
+00:00:34,100 --> 00:00:42,250
+DN15 đến DN100: bấm ép bằng máy
+Cắt ống, đánh dấu, cắm vào khớp, bấm
+
+9
+00:00:42,299 --> 00:00:49,850
+Một tầng xưởng sau khi lắp xong
+Áp lực làm việc 16 bar (PN16), theo catalogue 2026
+
+10
+00:00:49,899 --> 00:00:57,850
+Cấu hình PCCC theo hồ sơ được thẩm duyệt
+Video chỉ giới thiệu vật tư và cách lắp

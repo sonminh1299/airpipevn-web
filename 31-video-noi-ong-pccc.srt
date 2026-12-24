@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:05,699
+Ống chữa cháy trong tòa nhà cao tầng
+Trục kỹ thuật và nhánh sprinkler, công trình của hãng
+
+2
+00:00:05,749 --> 00:00:13,600
+DN15 đến DN100: nối bấm ép
+Bấm nguội bằng máy, không hàn, không tiện ren
+
+3
+00:00:13,650 --> 00:00:20,399
+Nhánh sprinkler chạy dưới trần bê tông
+Giá đỡ ống DN32 đến DN50: cách nhau 2,5 đến 3 m
+
+4
+00:00:20,449 --> 00:00:26,800
+Nhánh nhỏ rẽ tới từng đầu phun
+Cỡ nhánh thường gặp: DN25 đến DN50
+
+5
+00:00:26,850 --> 00:00:34,000
+Tầng hầm: ống cấp nước chữa cháy
+DN125 đến DN250 nối bằng coupling
+
+6
+00:00:34,049 --> 00:00:41,600
+Tránh dầm, tránh ống gió bằng co
+Đổi hướng không phải hàn
+
+7
+00:00:41,649 --> 00:00:48,500
+Giá đỡ DN65 đến DN250: cách nhau 3 đến 3,5 m
+Theo hướng dẫn thi công AIRpipe
+
+8
+00:00:48,549 --> 00:00:53,899
+Vận tốc nước trong ống không quá 2,5 m/s
+Hệ sprinkler theo thiết kế, tối đa 7 m/s
