@@ -4491,7 +4491,7 @@ index 4ff3f31..3d02567 100644
  <li><b>Đếm theo bản vẽ mặt bằng:</b> mỗi chỗ đổi hướng là một co, mỗi nhánh là một tê hoặc một nối nhanh lấy khí, mỗi chỗ giảm cỡ là một côn thu, đầu tuyến cụt là nút bịt.</li>
  <li><b>Ống dài 5,8 m:</b> mỗi chỗ nối hai cây ống là một khớp nối thẳng (DN63 trở lên là một coupling).</li>
 diff --git a/sitemap.xml b/sitemap.xml
-index 2b697d1..030c9e7 100644
+index c701131..6d19243 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -23,7 +23,7 @@

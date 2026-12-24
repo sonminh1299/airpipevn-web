@@ -7228,7 +7228,7 @@ index 3bd5228..af91059 100644
  <div class="hub-group" id="chi-phi"><h2>Chi phí và khối lượng</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-gia-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Giá ống nhôm khí nén phụ thuộc gì</h3><p>Các yếu tố quyết định chi phí, so sánh tương đối với ống mạ kẽm, inox và cách nhận báo giá nhanh.</p><a class="link" href="kien-thuc-gia-ong-nhom-khi-nen.html">Đọc bài</a></div>
 diff --git a/ong-nhom-khi-nen.html b/ong-nhom-khi-nen.html
-index ff27b51..44dc656 100644
+index b856fbb..f5ebe13 100644
 --- a/ong-nhom-khi-nen.html
 +++ b/ong-nhom-khi-nen.html
 @@ -196,7 +196,7 @@
@@ -7241,7 +7241,7 @@ index ff27b51..44dc656 100644
  
  <section class="section" id="kho-bao-hanh"><div class="wrap">
 diff --git a/sitemap.xml b/sitemap.xml
-index 17423ae..e1c11fa 100644
+index 6024672..9420916 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -34,7 +34,7 @@

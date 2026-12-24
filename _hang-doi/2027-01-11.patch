@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index c6d1bc2..caf51c6 100644
+index f29b189..bf6972d 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -95,6 +95,23 @@
@@ -7451,7 +7451,7 @@ index 89c1f1f..0e65494 100644
  <div class="hub-group" id="thep-inox"><h2>Ống thép PCCC và ống inox</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index e5d3f50..e50f991 100644
+index d70ac00..b76deca 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -11,7 +11,7 @@
