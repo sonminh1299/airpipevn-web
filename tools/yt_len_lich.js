@@ -22,3 +22,7 @@ window.C=async()=>{await WT(1000);const D=DL(),p=__o.ngay.split('-').map(Number)
  const ok=dd===`${p[2]} thg ${p[1]}, ${p[0]}`&&tt.includes('18:30'),u=[...D.querySelectorAll('a')].map(a=>a.href).find(h=>/shorts\/|youtu\.be/.test(h));
  const kt=(D.innerText.match(/Đã kiểm tra xong[^\n]*|Đang kiểm tra[^\n]*|bản quyền[^\n]*/)||[])[0];
  if(ok){D.querySelector('#done-button').click();await WT(7000)} return [ok,dd,tt,u,kt,document.querySelector('ytcp-video-share-dialog')?.textContent.replace(/\s+/g,' ').trim().slice(0,150)]};
+
+// Ghi chu 24/12: trang Studio chan eval nen dan thang noi dung vao javascript_tool. MSG/CLOSE/NX: nhan ca hop "Da len lich" lan "Xu ly video", roi mo hop tai moi ma khong tai lai trang.
+window.MSG=()=>{const e=[...document.querySelectorAll('ytcp-video-share-dialog,tp-yt-paper-dialog,ytcp-dialog')].filter(e=>e.getClientRects().length).map(e=>e.innerText.replace(/\s+/g,' ').trim()).find(t=>/công khai vào lúc/.test(t));return e?e.slice(0,190):null};
+window.OPEN=async()=>{document.querySelector('ytcp-video-share-dialog')?.querySelector('#close-button,#close-icon-button')?.click();for(const b of [...document.querySelectorAll('ytcp-button,button')].filter(b=>b.getClientRects().length&&b.innerText.trim()==='Đóng'))b.click();await WT(2000);document.querySelector('#create-icon,[aria-label="Tạo"]')?.click();await WT(1200);[...document.querySelectorAll('tp-yt-paper-item')].filter(e=>e.offsetParent).find(e=>/Tải video lên/.test(e.innerText))?.click();await WT(3000);window.__up=null;window.__r=null};
