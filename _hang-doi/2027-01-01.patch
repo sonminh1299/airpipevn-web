@@ -7228,7 +7228,7 @@ index 3bd5228..af91059 100644
  <div class="hub-group" id="chi-phi"><h2>Chi phí và khối lượng</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-gia-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Giá ống nhôm khí nén phụ thuộc gì</h3><p>Các yếu tố quyết định chi phí, so sánh tương đối với ống mạ kẽm, inox và cách nhận báo giá nhanh.</p><a class="link" href="kien-thuc-gia-ong-nhom-khi-nen.html">Đọc bài</a></div>
 diff --git a/ong-nhom-khi-nen.html b/ong-nhom-khi-nen.html
-index a31b12b..1b360cd 100644
+index ff27b51..44dc656 100644
 --- a/ong-nhom-khi-nen.html
 +++ b/ong-nhom-khi-nen.html
 @@ -196,7 +196,7 @@
@@ -7241,10 +7241,10 @@ index a31b12b..1b360cd 100644
  
  <section class="section" id="kho-bao-hanh"><div class="wrap">
 diff --git a/sitemap.xml b/sitemap.xml
-index c5d35b7..586b936 100644
+index 17423ae..e1c11fa 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -30,7 +30,7 @@
+@@ -34,7 +34,7 @@
    <url><loc>https://airpipevn.com/ong-thep-khi-nen.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-thuc-pham-duoc-pham.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
@@ -7253,7 +7253,7 @@ index c5d35b7..586b936 100644
    <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-@@ -50,4 +50,5 @@
+@@ -54,4 +54,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>

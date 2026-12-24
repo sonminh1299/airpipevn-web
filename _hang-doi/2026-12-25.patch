@@ -4491,10 +4491,10 @@ index 4ff3f31..3d02567 100644
  <li><b>Đếm theo bản vẽ mặt bằng:</b> mỗi chỗ đổi hướng là một co, mỗi nhánh là một tê hoặc một nối nhanh lấy khí, mỗi chỗ giảm cỡ là một côn thu, đầu tuyến cụt là nút bịt.</li>
  <li><b>Ống dài 5,8 m:</b> mỗi chỗ nối hai cây ống là một khớp nối thẳng (DN63 trở lên là một coupling).</li>
 diff --git a/sitemap.xml b/sitemap.xml
-index d35ab9a..e5eb1cf 100644
+index 2b697d1..030c9e7 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -19,7 +19,7 @@
+@@ -23,7 +23,7 @@
    <url><loc>https://airpipevn.com/kien-thuc-boc-tach-khoi-luong-ong-pccc.html</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-chon-gioang-ong-inox.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
@@ -4502,8 +4502,8 @@ index d35ab9a..e5eb1cf 100644
 +  <url><loc>https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc.html</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
    <url><loc>https://airpipevn.com/ong-inox-aquapipe.html</loc><lastmod>2026-11-26</lastmod><priority>0.9</priority></url>
-   <url><loc>https://airpipevn.com/ong-nhom-khi-nen.html</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
-@@ -47,4 +47,5 @@
+   <url><loc>https://airpipevn.com/ong-nhom-khi-nen.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
+@@ -51,4 +51,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-ong-hop-kim-nhom.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-chon-ong-nhom-khi-nen.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>

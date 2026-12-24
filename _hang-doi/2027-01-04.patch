@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 62ab214..bfe98a2 100644
+index b55be82..c6d1bc2 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -122,7 +122,7 @@
@@ -3739,10 +3739,10 @@ index af91059..58d4f0e 100644
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-treo-do-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Treo đỡ ống nhôm khí nén</h3><p>Khoảng cách kẹp tham khảo, điểm cố định và điểm trượt, cách tính giãn nở nhiệt và phụ kiện treo theo kết cấu.</p><a class="link" href="kien-thuc-treo-do-ong-nhom-khi-nen.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-cai-tao-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Cải tạo đường ống khí nén cũ không dừng sản xuất</h3><p>Khi nào nên thay, khảo sát hiện trạng, chọn phương án, trình tự thay từng khu, nối với ống thép cũ và nghiệm thu.</p><a class="link" href="kien-thuc-cai-tao-duong-ong-khi-nen.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index 586b936..a5a71d9 100644
+index e1c11fa..09b8e27 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -31,7 +31,7 @@
+@@ -35,7 +35,7 @@
    <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-thuc-pham-duoc-pham.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
@@ -3751,7 +3751,7 @@ index 586b936..a5a71d9 100644
    <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/bao-gia-ong-airpipe.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-@@ -51,4 +51,5 @@
+@@ -55,4 +55,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
