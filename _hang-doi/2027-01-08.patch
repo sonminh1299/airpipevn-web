@@ -6197,10 +6197,10 @@ index 09ad38f..3ed483a 100644
  </div></section>
  
 diff --git a/sitemap.xml b/sitemap.xml
-index a266618..d70ac00 100644
+index 6fea6f8..47c0959 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -40,7 +40,7 @@
+@@ -45,7 +45,7 @@
    <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/bao-gia-ong-airpipe.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
@@ -6209,7 +6209,7 @@ index a266618..d70ac00 100644
    <url><loc>https://airpipevn.com/kien-thuc-cai-tao-duong-ong-khi-nen.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-phong-may-nen-khi.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-don-vi-ap-suat-khi-nen.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
-@@ -57,4 +57,5 @@
+@@ -62,4 +62,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2027-01-04</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html</loc><lastmod>2027-01-06</lastmod><priority>0.8</priority></url>
