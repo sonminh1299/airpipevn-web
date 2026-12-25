@@ -1,0 +1,72 @@
+/* Công cụ bóc tách đường ống (cong-cu-boc-tach.html). Màu và phông lấy từ style.css */
+.bt-dau{padding:20px 0 14px;background:var(--bg)}
+.bt-dau h1{font-size:clamp(22px,2.4vw,30px);margin:4px 0 6px}
+.bt-dau p{margin:0;max-width:80ch;color:var(--ink-2)}
+#bt{--v:var(--line);position:relative;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(320px,390px) minmax(0,1fr);grid-template-areas:"dau dau" "buoc cu" "bang ve" "bang tt";height:calc(100svh - 84px);min-height:560px;background:var(--white);border-block:1px solid var(--v);font:14px/1.45 var(--body);color:var(--ink)}
+#bt[data-tab="4"]{grid-template-columns:minmax(420px,44%) minmax(0,1fr)}
+#bt:fullscreen{height:100vh}
+#bt *{box-sizing:border-box}
+#bt button,#bt .bt-nut a{font:600 13px/1.2 var(--body);color:var(--ink);background:var(--white);border:1px solid var(--c-b9c6d6);border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+#bt button:hover:not(:disabled),#bt .bt-nut a:hover{border-color:var(--teal-d);color:var(--teal-d)}
+#bt button:disabled{opacity:.45;cursor:default}
+#bt button.chinh{background:var(--teal-d);border-color:var(--teal-d);color:var(--white)}
+#bt button.chinh:hover{background:var(--c-09625e);color:var(--white)}
+#bt button.xoa{color:var(--red-d)}
+#bt :focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+#bt input:not([type=checkbox]),#bt select{width:100%;font:14px/1.3 var(--body);color:var(--ink);background:var(--white);border:1px solid var(--c-b9c6d6);border-radius:8px;padding:7px 9px;min-height:36px;margin:0}
+#bt h2{font:700 16px/1.3 var(--head);margin:0 0 8px}#bt h2:not(:first-child){margin-top:24px}
+#bt h3{font:700 14px/1.3 var(--head);margin:18px 0 8px}#bt h4{font:600 13px/1.3 var(--body);margin:14px 0 6px}
+#bt p{margin:0 0 10px;font-size:14px}
+.bt-thanh{grid-area:dau;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--v);background:var(--bg)}
+#bt .bt-thanh #bt-ten{flex:1 1 180px;max-width:320px}#bt .bt-thanh #bt-he{flex:0 1 290px}
+.bt-thanh .day{margin-left:auto}
+.bt-buoc{grid-area:buoc;display:grid;grid-template-columns:repeat(4,auto);border-bottom:1px solid var(--v);border-right:1px solid var(--v)}
+#bt .bt-buoc button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 6px;justify-content:center;gap:6px;white-space:nowrap}
+#bt .bt-buoc button[aria-selected=true]{border-bottom-color:var(--teal-d);color:var(--teal-d)}
+#bt-dem{background:var(--red);color:var(--white);border-radius:9px;padding:1px 6px;font-size:11px}
+.bt-cu{grid-area:cu;display:flex;gap:6px;align-items:center;padding:5px 10px;border-bottom:1px solid var(--v);overflow-x:auto;scrollbar-width:thin}
+#bt .bt-cu button{white-space:nowrap;padding:6px 10px;min-height:34px}
+#bt .bt-cu button[aria-pressed=true],#bt #bt-trang button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.bt-cu .ngan{flex:0 0 1px;align-self:stretch;background:var(--v);margin:0 4px}
+#bt-panel{grid-area:bang;overflow-y:auto;padding:16px;border-right:1px solid var(--v);overscroll-behavior:contain}
+.bt-khung{grid-area:ve;position:relative;overflow:hidden;min-height:0}
+#bt-ve{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;outline-offset:-2px!important}
+#bt[data-cc=chon] #bt-ve{cursor:default}
+#bt-trang{position:absolute;left:10px;top:10px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 20px)}
+#bt #bt-trang button{min-height:30px;padding:4px 10px;font-size:12px;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt-tha{position:absolute;inset:0;display:none;place-content:center;text-align:center;color:var(--muted);pointer-events:none;padding:24px}
+#bt.trong .bt-tha{display:grid}
+#bt-tt{grid-area:tt;padding:6px 12px;border-top:1px solid var(--v);font-size:12.5px;color:var(--ink-2);background:var(--bg);min-height:31px;font-variant-numeric:tabular-nums}
+#bt-bao{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);max-width:min(680px,92%);padding:10px 16px;border-radius:10px;background:var(--navy);color:var(--white);font-size:14px;visibility:hidden;opacity:0;transition:opacity .15s;z-index:5;pointer-events:none}
+#bt-bao.show{visibility:visible;opacity:1}#bt-bao.loi{background:var(--red-d)}
+#bt.ban{cursor:progress}#bt.ban .bt-khung{opacity:.5}
+.bt-nut{display:flex;flex-wrap:wrap;gap:8px}
+.bt-o{display:block;margin:0 0 10px}.bt-o>span{display:block;font-weight:600;font-size:13px;margin-bottom:4px}.bt-o small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.bt-luoi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}
+.bt-tick{display:flex;gap:8px;align-items:flex-start;margin:0 0 10px;font-size:14px}.bt-tick input{margin-top:3px;flex:none}
+.bt-dl{margin:16px 0 0}.bt-dl dt{font-weight:600}.bt-dl dd{margin:0 0 10px;color:var(--ink-2)}
+.bt-ds{margin:0 0 12px;padding-left:18px}.bt-ds li{margin-bottom:6px}
+#bt .bt-nhac{background:var(--teal-l);border-radius:8px;padding:9px 12px}#bt .bt-nhac.loi{background:var(--red-l)}#bt .bt-nhac button{margin-top:6px}
+.bt-mo{color:var(--muted)}
+.bt-lop{list-style:none;margin:8px 0 14px;padding:0;max-height:340px;overflow:auto;border:1px solid var(--v);border-radius:8px}
+.bt-lop li{display:grid;grid-template-columns:minmax(0,1fr) 108px auto;gap:6px;align-items:center;padding:5px 8px;border-bottom:1px solid var(--v)}.bt-lop li[hidden]{display:none}.bt-lop li:last-child{border:0}
+.bt-lop label{display:flex;gap:7px;align-items:center;min-width:0}.bt-lop i{flex:none;width:14px;height:4px;border-radius:2px}.bt-lop span{min-width:0;overflow-wrap:anywhere}.bt-lop small{display:block;color:var(--muted);font-size:12px}
+#bt .bt-lop select{min-height:32px;padding:4px}#bt .bt-lop button{min-height:32px;padding:4px 8px}
+.bt-tong{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}.bt-tong div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--ink-2)}.bt-tong b{display:block;font:700 18px/1.3 var(--head);color:var(--ink);font-variant-numeric:tabular-nums}.bt-tong .loi{background:var(--red-l)}.bt-tong .loi b{color:var(--red-d)}
+#bt details{border:1px solid var(--v);border-radius:8px;margin:0 0 12px;padding:0 12px}#bt summary{cursor:pointer;font-weight:600;padding:10px 0;font-size:14px}#bt details[open]{padding-bottom:12px}
+.bt-cb ul{list-style:none;margin:0;padding:0;max-height:240px;overflow:auto}.bt-cb li{padding:7px 0;border-top:1px solid var(--v);font-size:13px}.bt-cb li.loi b{color:var(--red-d)}#bt .bt-cb button{min-height:26px;padding:2px 8px;font-size:12px}
+.bt-bang{overflow-x:auto;margin-bottom:16px}.bt-bang table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;min-width:0;margin:0}
+#bt .bt-bang th,#bt .bt-bang td{padding:7px 8px;border-bottom:1px solid var(--v);text-align:left;vertical-align:top;background:none;color:var(--ink)}#bt .bt-bang thead th{font-size:12px;color:var(--ink-2);white-space:nowrap}
+#bt .bt-bang .so{text-align:right;white-space:nowrap}#bt .bt-bang .nhom th{background:var(--bg);font-weight:700}.bt-bang td small{display:block;color:var(--muted);font-size:12px}
+.bt-bang tr[data-dong]{cursor:pointer}#bt .bt-bang tr[data-dong]:hover td{background:var(--c-f6f9fc)}#bt .bt-bang tr.on td{background:var(--teal-l)}
+.bt-cat{margin:0;padding-left:26px;font-size:12px}.bt-cat li{margin-bottom:4px}
+.bt-cat span{display:flex;gap:2px}.bt-cat i{min-width:0;overflow:hidden;white-space:nowrap;text-align:center;font-style:normal;background:var(--teal-l);border-radius:3px;padding:2px 0}.bt-cat .du{background:var(--bg-2);color:var(--muted)}
+.bt-huong{padding:32px 0 48px}.bt-huong h2{margin-top:0}
+@media (max-width:900px){
+  #bt,#bt[data-tab="4"]{height:auto;grid-template:auto auto 62svh auto auto auto/minmax(0,1fr);grid-template-areas:"dau" "cu" "ve" "tt" "buoc" "bang"}
+  .bt-buoc,#bt-panel{border-right:0}#bt-panel{overflow:visible}.bt-thanh .day{margin-left:0}.bt-tong{grid-template-columns:repeat(2,1fr)}
+}
+@media print{#bt .bt-cu,#bt .bt-thanh,#bt .bt-buoc{display:none}}
+#bt input[type=checkbox]{width:16px;height:16px;min-height:0;flex:none;margin:2px 0 0;padding:0}
+#bt label{font-weight:400;margin-bottom:0}#bt .bt-o{margin-bottom:10px}#bt .bt-tick{margin-bottom:10px}
+#bt .bt-lop li{grid-template-columns:minmax(0,1fr) 92px auto}
