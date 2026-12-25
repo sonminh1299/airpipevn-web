@@ -7228,10 +7228,10 @@ index 3bd5228..af91059 100644
  <div class="hub-group" id="chi-phi"><h2>Chi phí và khối lượng</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-gia-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Giá ống nhôm khí nén phụ thuộc gì</h3><p>Các yếu tố quyết định chi phí, so sánh tương đối với ống mạ kẽm, inox và cách nhận báo giá nhanh.</p><a class="link" href="kien-thuc-gia-ong-nhom-khi-nen.html">Đọc bài</a></div>
 diff --git a/ong-nhom-khi-nen.html b/ong-nhom-khi-nen.html
-index b856fbb..f5ebe13 100644
+index c4e62d6..baf040d 100644
 --- a/ong-nhom-khi-nen.html
 +++ b/ong-nhom-khi-nen.html
-@@ -196,7 +196,7 @@
+@@ -197,7 +197,7 @@
  
  <section class="section alt" id="hoi-dap"><div class="wrap two">
  <div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="giai-phap-khi-nen-nha-may.html">Giải pháp khí nén nhà máy</a>, <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Cách chọn đường kính ống khí nén</a>.</p></div>
@@ -7241,10 +7241,10 @@ index b856fbb..f5ebe13 100644
  
  <section class="section" id="kho-bao-hanh"><div class="wrap">
 diff --git a/sitemap.xml b/sitemap.xml
-index 480a3ac..6a0139d 100644
+index 6089aaf..e2d3638 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
-@@ -39,7 +39,7 @@
+@@ -40,7 +40,7 @@
    <url><loc>https://airpipevn.com/ong-thep-khi-nen.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-thuc-pham-duoc-pham.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
@@ -7253,7 +7253,7 @@ index 480a3ac..6a0139d 100644
    <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-@@ -59,4 +59,5 @@
+@@ -60,4 +60,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>

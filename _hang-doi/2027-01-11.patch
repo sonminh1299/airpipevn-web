@@ -7451,7 +7451,7 @@ index 89c1f1f..0e65494 100644
  <div class="hub-group" id="thep-inox"><h2>Ống thép PCCC và ống inox</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index 47c0959..a7692cd 100644
+index e8fff82..73300d6 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -16,7 +16,7 @@
@@ -7463,7 +7463,7 @@ index 47c0959..a7692cd 100644
    <url><loc>https://airpipevn.com/giai-phap-nuoc-sach-inox.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/giai-phap-pccc-noi-ep.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/giai-phap.html</loc><lastmod>2026-11-26</lastmod><priority>0.8</priority></url>
-@@ -63,4 +63,5 @@
+@@ -64,4 +64,5 @@
    <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2027-01-04</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-nha-may-dien-tu.html</loc><lastmod>2027-01-06</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html</loc><lastmod>2027-01-08</lastmod><priority>0.8</priority></url>
