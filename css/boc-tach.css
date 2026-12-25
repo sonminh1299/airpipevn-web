@@ -5,7 +5,7 @@
 #bt{--v:var(--line);position:relative;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(320px,390px) minmax(0,1fr);grid-template-areas:"dau dau" "buoc cu" "bang ve" "bang tt";height:calc(100svh - 84px);min-height:560px;background:var(--white);border-block:1px solid var(--v);font:14px/1.45 var(--body);color:var(--ink)}
 #bt[data-tab="4"]{grid-template-columns:minmax(420px,44%) minmax(0,1fr)}
 #bt:fullscreen{height:100vh}
-#bt *{box-sizing:border-box}
+#bt *{box-sizing:border-box}#bt [hidden]{display:none!important}
 #bt button,#bt .bt-nut a{font:600 13px/1.2 var(--body);color:var(--ink);background:var(--white);border:1px solid var(--c-b9c6d6);border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 #bt button:hover:not(:disabled),#bt .bt-nut a:hover{border-color:var(--teal-d);color:var(--teal-d)}
 #bt button:disabled{opacity:.45;cursor:default}

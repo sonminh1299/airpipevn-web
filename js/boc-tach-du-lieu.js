@@ -121,6 +121,12 @@ export const HE = {
 };
 export const tra = (bang, dn) => { const d = bang.find(x => dn >= x.tu && dn <= x.den); return d ? d.v : null; };
 
+/* Đường kính trong ống nhôm (mm), theo bảng trên trang ong-nhom-khi-nen.html.
+   DN125 chưa có số liệu: lấy tạm theo bề dày nằm giữa DN100 và DN150, công cụ có nhắc khi dùng */
+export const TRONG = { 20: 17.5, 25: 22.5, 40: 36.5, 50: 45.7, 63: 63, 80: 80, 100: 96.8, 125: 127.7, 150: 147.5, 200: 197.8 };
+/* Chiều dài tương đương của phụ kiện, tính bằng số lần đường kính trong. Giá trị kỹ thuật thông dụng, không phải số đo của AIRpipe */
+export const TUONG_DUONG = { co90: 30, teThang: 20, teRe: 60, vanBi: 3, vanBuom: 45, motChieu: 100 };
+
 /* Khởi thủy ống thép: nhánh -> [lỗ khoét, ống chính từ, đến] */
 export const KHOI_THUY = { 25: ['35–39', 65, 200], 32: ['44–46', 65, 200], 40: ['49–51', 65, 250], 50: ['61', 80, 250], 65: ['79–81', 125, 250], 80: ['86–89', 125, 250] };
 /* Cùm treo ống thép nhỏ hơn một bậc */

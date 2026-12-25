@@ -1,7 +1,7 @@
 /* Phần tính của công cụ bóc tách đường ống: không dùng giao diện, chạy được trong trình duyệt và Node.
    Các bước: nét vẽ -> mạng nút và cạnh (3 chiều) -> phụ kiện từng nút -> đoạn thẳng, khớp nối, cắt ống -> BOQ.
    Quy tắc đếm: kien-thuc-boc-tach-ong-nhom-khi-nen.html và kien-thuc-boc-tach-khoi-luong-ong-pccc.html */
-import { NHOM, HE, tra, KHOI_THUY, CUM_THEP, NGHI_IN_NHAM, OD_SANG_DN, INCH_SANG_DN } from './boc-tach-du-lieu.js?v=1';
+import { NHOM, HE, tra, TUONG_DUONG, KHOI_THUY, CUM_THEP, NGHI_IN_NHAM, OD_SANG_DN, INCH_SANG_DN } from './boc-tach-du-lieu.js?v=1';
 
 export const CAI_DAT = {
   saiSo: 0.02,          // m: hai đầu ống cách nhau trong mức này coi là một điểm
@@ -316,8 +316,8 @@ export function tinhTrang(trang, he, cdVao) {
   for (const d of trang.diem || []) {
     const p = [d.x * k, d.y * k]; let best = null;
     for (const s of co) { const c = chieu(p, s.a, s.b); if (!best || c.d < best.d - 1e-9) best = { ...c, s }; }
-    if (!best || best.d > cd.batDiem) { bao('loi', `Một ${d.loai === 'van' ? 'van' : d.loai === 'cuoi' ? 'kiểu đầu ống' : 'điểm lấy ra'} nằm cách ống ${best ? soVN(best.d) + ' m' : 'quá xa'}, chưa được tính`, p); continue; }
-    let q = best.q; for (const e of [best.s.a, best.s.b]) if (Math.hypot(q[0] - e[0], q[1] - e[1]) <= Math.max(cd.saiSo, d.loai === 'cuoi' ? cd.batDiem : 0.05)) q = e;
+    if (!best || best.d > cd.batDiem) { bao('loi', `Một ${d.loai === 'van' ? 'van' : d.loai === 'cuoi' ? 'kiểu đầu ống' : d.loai === 'nguon' ? 'nguồn khí' : 'điểm lấy ra'} nằm cách ống ${best ? soVN(best.d) + ' m' : 'quá xa'}, chưa được tính`, p); continue; }
+    let q = best.q; for (const e of [best.s.a, best.s.b]) if (Math.hypot(q[0] - e[0], q[1] - e[1]) <= Math.max(cd.saiSo, d.loai === 'cuoi' || d.loai === 'nguon' ? cd.batDiem : 0.05)) q = e;
     diem.push({ d, q, z: tron(best.s.z || 0) });
   }
   const m = dungMang(co, cd, diem), key = (c, z) => c + '|' + z, N = new Map();
@@ -362,12 +362,13 @@ export function tinhTrang(trang, he, cdVao) {
     const P = [n.x, n.y], pk = taoPhuKien(he, cd, (a, b) => bao(a, b, P)), mon = [], chiem = new Map(), ke = n.ke;
     const chiemThem = (e, v) => chiem.set(e, (chiem.get(e) || 0) + v); let khopBot = [];
     const noiLien = dn => khopBot.push(dn); // hai phụ kiện gắn sát nhau dùng chung một khớp
-    const van = n.diem.filter(d => d.loai === 'van' || (d.van && +d.cao)), ra = n.diem.filter(d => d.loai === 'nhanh' && !+d.cao), cuoi = n.diem.find(d => d.loai === 'cuoi');
+    const van = n.diem.filter(d => d.loai === 'van' || (d.van && +d.cao)), ra = n.diem.filter(d => d.loai === 'nhanh' && !+d.cao), cuoi = n.diem.find(d => d.loai === 'cuoi') || (ke.length === 1 && n.diem.some(d => d.loai === 'nguon') ? { dau: 'bich' } : null);
+    const themLd = (e, x) => { e.ld = (e.ld || 0) + x; }, ldVan = (v, dn) => v.kieu === 'mot-chieu' ? TUONG_DUONG.motChieu : dn >= 63 ? TUONG_DUONG.vanBuom : TUONG_DUONG.vanBi; // cho phần sụt áp
     let lien = null; // hai cạnh đi thẳng liền ống qua nút
     if (ke.length === 1) {
       const e = ke[0].e, dn = e.dn; let sau = [];
       const nhanh = n.c < 0 ? n.diem[0] : null;
-      van.forEach(v => sau.push(pk.van(dn, v.kieu === 'mot-chieu')));
+      van.forEach(v => { sau.push(pk.van(dn, v.kieu === 'mot-chieu')); themLd(e, ldVan(v, dn)); });
       let cuoiKieu = nhanh ? nhanh.dau || 'ren-ngoai' : ra.length ? ra[0].dau || 'ren-trong' : cuoi ? cuoi.dau : 'bit', ren = (nhanh || ra[0] || cuoi || {}).ren;
       if (!nhanh && !ra.length && !cuoi) bao('xem', `Đầu ống DN${dn} để hở, đang tính nút bịt`, P);
       if (!nhanh && ra.length && ra[0].dau === 'dau-phun' && he !== 'nhom' && dn <= 50) sau.push({ ...pk.dau('ren-trong', dn, ren || '1/2'), loai: 'coRen', ten: 'Co ren trong 90° cho đầu phun' });
@@ -377,6 +378,8 @@ export function tinhTrang(trang, he, cdVao) {
     } else {
       let cap = null; for (let i = 0; i < ke.length; i++) for (let j = i + 1; j < ke.length; j++) { const lech = 180 - goc(ke[i].h, ke[j].h), diem = lech - 0.01 * Math.min(ke[i].e.dn, ke[j].e.dn); if (!cap || diem < cap.diem) cap = { diem, lech, i, j }; }
       const u = ke[cap.i], v = ke[cap.j], D = Math.max(u.e.dn, v.e.dn), M = Math.max(...ke.map(x => x.e.dn)), re = ke.filter((_, i) => i !== cap.i && i !== cap.j);
+      if (re.length) { re.forEach(b => themLd(b.e, TUONG_DUONG.teRe)); [u.e, v.e].forEach(e => themLd(e, TUONG_DUONG.teThang / 2)); } else if (cap.lech > cd.gocThang) [u.e, v.e].forEach(e => themLd(e, TUONG_DUONG.co90 / 2 * cap.lech / 90));
+      van.forEach(x => [u.e, v.e].forEach(e => themLd(e, ldVan(x, e.dn) / 2)));
       let cat = u.e.dn !== v.e.dn, trucCo = false, soTe = 0;
       if (ke.length === 2) {
         if (cap.lech > cd.gocThang) {
@@ -415,6 +418,8 @@ export function tinhTrang(trang, he, cdVao) {
     if (mon.length) nut.push({ id: trang.id + ':' + n.id, trang: trang.id, x: n.x / k, y: n.y / k, z: tron(n.z), mon, khop });
   });
 
+  if (he === 'nhom') kq.mang = { trang: trang.id, nut: nuts.map(n => ({ x: n.x / k, y: n.y / k, nguon: n.diem.some(d => d.loai === 'nguon'), q: n.diem.filter(d => d.loai === 'nhanh').map(d => d.q > 0 ? +d.q : null) })), canh: E.filter(e => HE.nhom.dn.includes(e.dn)).map(e => ({ u: e.n[0].id, v: e.n[1].id, dn: e.dn, L: e.L, ld: e.ld || 0 })) };
+
   /* đoạn ống giữa hai chỗ cắt */
   const cay = cd.cay || H.cay, xong = new Set();
   const doc = (e0, n0) => { // đi hết đoạn liền ống từ nút n0
@@ -445,13 +450,13 @@ export function xepCat(doanLe, cay, mach) {
 
 /* ---------- cộng cả dự án thành BOQ ---------- */
 export function tinhDuAn(da) {
-  const he = da.he, H = HE[he], cd = { ...CAI_DAT, ...da.caiDat, ...(he === 'nhom' ? {} : { truPhuKien: false }) }, cay = cd.cay || H.cay, kq = { doan: [], nut: [], canhBao: [], boq: [], cat: {}, tong: {} };
+  const he = da.he, H = HE[he], cd = { ...CAI_DAT, ...da.caiDat, ...(he === 'nhom' ? {} : { truPhuKien: false }) }, cay = cd.cay || H.cay, kq = { doan: [], nut: [], canhBao: [], boq: [], cat: {}, tong: {}, mang: [] };
   const dong = new Map();
   const cong = (nhom, ten, co, ma, dvt, sl, nguon, them = {}) => { if (!sl) return; const k = [nhom, ten, co, ma].join('|'); let d = dong.get(k); if (!d) dong.set(k, d = { khoa: k, nhom, ten, co, ma, dvt, kl: 0, viTri: {}, nguon: [], ghiChu: '', ...them }); d.kl += sl; if (nguon) { d.viTri[nguon.trang] = (d.viTri[nguon.trang] || 0) + sl; d.nguon.push(nguon.id); } return d; };
   const le = {}, nguyen = {}, met = {};
   for (const tr of da.trang) {
     const t = tinhTrang(tr, he, cd), n = Math.max(1, Math.round(tr.soTang || 1));
-    kq.canhBao.push(...t.canhBao); t.doan.forEach(d => { d.nhan = n; kq.doan.push(d); }); t.nut.forEach(x => { x.nhan = n; kq.nut.push(x); });
+    if (t.mang) kq.mang.push(t.mang); kq.canhBao.push(...t.canhBao); t.doan.forEach(d => { d.nhan = n; kq.doan.push(d); }); t.nut.forEach(x => { x.nhan = n; kq.nut.push(x); });
     for (const d of t.doan) {
       const m = met[d.dn] ||= { m: 0, ngang: 0, dung: 0, viTri: {}, nguon: [] }; m.m += d.L * n; m[d.dung ? 'dung' : 'ngang'] += d.L * n; m.viTri[tr.id] = (m.viTri[tr.id] || 0) + d.L * n; m.nguon.push(d.id);
       nguyen[d.dn] = (nguyen[d.dn] || 0) + (d.soManh - 1) * n; for (let i = 0; i < n; i++) (le[d.dn] ||= []).push({ L: d.le, id: d.id });
