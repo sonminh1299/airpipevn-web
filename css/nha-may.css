@@ -51,3 +51,5 @@
 .nm-cap b{display:block;font-weight:700;font-size:16px}
 .nm-tour{position:absolute;left:0;top:0;height:3px;width:100%;background:var(--al-hi);transform:scaleX(0);transform-origin:0 0}
 @media (max-width:620px){.nm-cap{left:16px;top:14px;font-size:14.5px;max-width:calc(100% - 136px)}.nm-bar{right:12px;top:12px}.nm-all{left:12px;bottom:12px;padding:9px 12px;font-size:13px}.nhamay.tour .nm-cap{left:12px;right:12px;top:auto;bottom:12px;max-width:none;padding:9px 12px;font-size:13.5px}.nm-cap b{font-size:14.5px}.nm-bar .tr span{display:none}.nm-bar .tr{width:44px;padding:0;justify-content:center}}
+
+@media (prefers-reduced-motion:reduce){.nhamay.live.run .mk.on .rg{animation:mk 1.5s var(--ease-out) infinite}}

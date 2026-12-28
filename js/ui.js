@@ -48,7 +48,7 @@
   var nm = $('.nhamay');
   if (nm) {
     var svg = $('.nm-svg', nm), stage = $('.nm-stage', nm), all = $('.nm-all', nm), V = JSON.parse(nm.getAttribute('data-view'));
-    var FULL = [-100, 90, 1300, 510], cur = FULL.slice(), raf = 0;
+    var FULL = [-100, 90, 1300, 510], cur = FULL.slice(), raf = 0, still = calm;
     var fit = function (v) {      // khung nhin om tron vung can xem, giu dung ti le khung hinh
       var r = stage.getBoundingClientRect(), k = r.height / r.width, w = v[2], h = v[3];
       if (h / w < k) h = w * k; else w = h / k;
@@ -59,7 +59,7 @@
     var set = function (v) { cur = v; svg.setAttribute('viewBox', v.map(function (n) { return n.toFixed(1); }).join(' ')); };
     var go = function (to) {
       cancelAnimationFrame(raf);
-      if (calm) return set(to);
+      if (still) return set(to);
       var a = cur, t0 = null;
       var step = function (t) {
         if (t0 === null) t0 = t; var p = Math.min(1, (t - t0) / 620), e = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
@@ -103,14 +103,21 @@
     /* chuyen dong nang cao: chi trang tieng Viet, chi tai khi sap cuon toi */
     nm.api = { sys: function (k) { sys(k, phone && phone.matches); }, spot: spot, home: function () { view = phone && phone.matches ? nm.getAttribute('data-on') : null; mark(0); all.hidden = view === null; go(target()); } };
     var here = (D.currentScript && D.currentScript.src || '').replace(/ui\.js.*$/, ''), save = navigator.connection && navigator.connection.saveData;
-    if (!zh && !calm && !save && 'IntersectionObserver' in W && W.MutationObserver) {
-      var pre = new IntersectionObserver(function (es) {
-        if (!es[0].isIntersecting) return; pre.disconnect();
-        var css = D.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/js\/$/, 'css/') + 'nha-may.css?v=20261228a';
+    if (!zh && 'IntersectionObserver' in W && W.MutationObserver) {
+      var load = function () {
+        still = false;
+        var css = D.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/js\/$/, 'css/') + 'nha-may.css?v=20261228b';
         var js = function (u, f) { var s = D.createElement('script'); s.src = here + u; s.onload = f; D.head.appendChild(s); };
-        css.onload = function () { js('gsap.min.js?v=3151', function () { js('nha-may.js?v=20261228a'); }); };
+        css.onload = function () { js('gsap.min.js?v=3151', function () { js('nha-may.js?v=20261228b'); }); };
         D.head.appendChild(css);
-      }, { rootMargin: '500px 0px' }); pre.observe(stage);
+      }, want = false; try { want = localStorage.getItem('nm_chay') === '1'; } catch (e) {}
+      if ((calm || save) && !want) {   /* may tat hieu ung hoac tiet kiem du lieu: dung yen, nguoi xem tu bam moi chay */
+        var on = D.createElement('button'); on.type = 'button'; on.className = 'nm-on'; on.textContent = 'Cho nhà máy chạy';
+        on.addEventListener('click', function () { on.remove(); try { localStorage.setItem('nm_chay', '1'); } catch (e) {} ev('xem_so_do', { muc: 'bat chuyen dong' }); load(); });
+        stage.appendChild(on);
+      } else {
+        var pre = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { pre.disconnect(); load(); } }, { rootMargin: '500px 0px' }); pre.observe(stage);
+      }
     }
   }
 

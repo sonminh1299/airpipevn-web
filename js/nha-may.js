@@ -14,7 +14,7 @@
   ['air', 'fire', 'water', 'ssair'].forEach(function (k) { S[k] = $('.sys.' + k); });
   var arm0 = $('.arm'), coil = $('.coil');
   if (!eqs || !arm0 || !coil || !S.air || !S.fire || !S.water || !S.ssair) return;
-  var seen = nm.classList.contains('run');
+  var seen = nm.classList.contains('run') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   var COL = { air: '#2f8be6', fire: '#e2392f', water: '#b4c2d0', ssair: '#b4c2d0' };
 
   /* ---- ong: mach vong tach hai nua de khi di hai phia ---- */
@@ -205,7 +205,7 @@
   new MutationObserver(function () { if (nm.classList.contains('run')) intro(); sync(); }).observe(nm, { attributes: true, attributeFilter: ['data-on', 'class'] });
   document.addEventListener('visibilitychange', sync);
 
-  ps.addEventListener('click', function () { hold = !hold; nm.classList.toggle('hold', hold); ps.innerHTML = hold ? PL : PA; ps.setAttribute('aria-label', hold ? 'Chạy tiếp chuyển động' : 'Tạm dừng chuyển động'); if (hold) stop(); sync(); });
+  ps.addEventListener('click', function () { hold = !hold; nm.classList.toggle('hold', hold); ps.innerHTML = hold ? PL : PA; ps.setAttribute('aria-label', hold ? 'Chạy tiếp chuyển động' : 'Tạm dừng chuyển động'); if (hold) stop(); try { if (localStorage.getItem('nm_chay')) localStorage.setItem('nm_chay', hold ? '0' : '1'); } catch (e) {} sync(); });
   var stop = function (home) {
     if (!tour) return; tour.kill(); tour = null; nm.classList.remove('tour'); g.set(ln, { scaleX: 0 }); tr.innerHTML = PL + '<span>Đi một vòng nhà máy</span>'; tr.setAttribute('aria-label', 'Đi một vòng nhà máy'); if (home) nm.api.home(); say(CAP[nm.getAttribute('data-on')]);
   };
