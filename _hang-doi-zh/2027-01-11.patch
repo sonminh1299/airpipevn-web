@@ -1,0 +1,613 @@
+diff --git a/zh/img/c-textile-factory-compressed-air.webp b/zh/img/c-textile-factory-compressed-air.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..267687fb999cd7990f370f2811b922649820f328
+GIT binary patch
+literal 12980
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/zh/img/t-textile-factory-compressed-air.webp b/zh/img/t-textile-factory-compressed-air.webp
+new file mode 100644
+index 0000000000000000000000000000000000000000..b6c9bb0b8b95f92001a47e89d3d5fd40bacb4789
+GIT binary patch
+literal 12300
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/zh/knowledge.html b/zh/knowledge.html
+index 16f8fce..ca8ee37 100644
+--- a/zh/knowledge.html
++++ b/zh/knowledge.html
+@@ -36,7 +36,7 @@
+ </div></header>
+ <main id="main">
+ <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">技术文章</span></nav><h1>铝合金压缩空气管道技术文章</h1><p class="lead">压缩空气管道选型、安装、算量与改造：写给在越南建厂的中资企业工程和采购人员。</p></div></div></section>
+-<section class="section"><div class="wrap"><div class="hubs"><label class="sr" for="hub-q">搜索文章</label><input type="search" id="hub-q" placeholder="搜索文章：管径、泄漏、不锈钢" autocomplete="off"><p class="hubs-n" aria-live="polite"></p></div><div class="apps kn"><article class="app"><span class="ct"><img src="img/t-compressed-air-flow-calculation.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-flow-calculation.html">压缩空气用气量怎么算：从设备耗气到主管流量</a></h3><p>选管径前先算压缩空气用气量：设备耗气量汇总、同时使用系数、泄漏和扩产余量、m³/min 与 m³/h、L/s 换算，附计算表格式和示例。</p><p class="small muted">2027-01-10</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-faq.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-faq.html">铝合金压缩空气管道常见问题 30 问</a></h3><p>铝合金压缩空气管道 30 个常见问题：规格、压力、温度、介质、安装、试压、改造、采购、交期、质保和报审资料，答案依据 AIRpipe 目录和测试资料。</p><p class="small muted">2027-01-09</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-dew-point-vietnam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-dew-point-vietnam.html">越南湿热气候下的压缩空气露点、干燥与排水</a></h3><p>越南气温高、湿度大，压缩空气含水多。说明压力露点与 ISO 8573-1 水分等级、干燥机选型思路、管网排水，以及管道进入空调区和低温区时的结露问题。</p><p class="small muted">2027-01-08</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-vs-stainless-cost.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-vs-stainless-cost.html">铝合金与不锈钢压缩空气管道：总成本怎么比较</a></h3><p>铝合金管道和不锈钢卡压管用于压缩空气，总成本怎么比较：材料、管件、安装工具、工期、改造和重复使用、压力温度范围。本文不列单价，只给比较方法。</p><p class="small muted">2027-01-07</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-pressure-test.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-pressure-test.html">压缩空气管道试压与验收：步骤和检查清单</a></h3><p>铝合金压缩空气管道安装后怎样试压和验收：试压前检查、分段升压、保压查漏、吹扫投用、验收记录。试验压力和保压时间按设计文件确定。</p><p class="small muted">2027-01-06</p></article><article class="app"><span class="ct"><img src="img/t-food-factory-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="food-factory-compressed-air.html">食品厂压缩空气管道：ISO 8573-1 等级与材质选择</a></h3><p>越南食品、饮料厂压缩空气管道怎么做：ISO 8573-1 颗粒、水、油等级含义，铝合金与不锈钢分区使用，过滤干燥配置，食品接触测试资料和验收要点。</p><p class="small muted">2027-01-05</p></article><article class="app"><span class="ct"><img src="img/t-injection-molding-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="injection-molding-compressed-air.html">注塑、汽车零部件车间压缩空气管道怎么配</a></h3><p>注塑和汽车零部件车间的压缩空气管道配置：机械手、吹模、气动工具和喷涂用气特点，主管环形布置、支管管径、取气点高度、油水处理和扩产预留。</p><p class="small muted">2027-01-04</p></article><article class="app"><span class="ct"><img src="img/t-electronics-factory-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="electronics-factory-compressed-air.html">电子厂压缩空气管道：洁净、干燥与产线调整</a></h3><p>越南电子厂压缩空气管道怎么选：贴片、组装、测试产线的用气特点，铝合金与不锈钢的分区使用，过滤干燥位置，环形主管与取气点布置和验收项目。</p><p class="small muted">2027-01-03</p></article><article class="app"><span class="ct"><img src="img/t-rented-factory-air-piping.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="rented-factory-air-piping.html">租赁厂房压缩空气管道：怎样做到搬迁时拆装再用</a></h3><p>在越南租标准厂房，压缩空气管道怎样做才能搬迁时带走：明装布置、与房东确认事项、铝合金管道拆卸步骤、重装前检查，以及哪些部件要更换。</p><p class="small muted">2027-01-02</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-nitrogen-vacuum.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-nitrogen-vacuum.html">铝合金管道用于氮气和真空：适用范围与注意事项</a></h3><p>铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。</p><p class="small muted">2027-01-01</p></article><article class="app"><span class="ct"><img src="img/t-compressor-room-piping.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressor-room-piping.html">空压机房管道配置：储气罐、干燥机、过滤器接口</a></h3><p>空压机房管道怎么配：空压机出口软管、止回阀、储气罐、干燥机、过滤器、旁通和排水的顺序与接口，附铝合金管道可用的阀门、法兰、软管规格表。</p><p class="small muted">2026-12-31</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-support-spacing.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-support-spacing.html">压缩空气管道吊架间距与热胀冷缩处理</a></h3><p>铝合金压缩空气管道吊架怎样布置：间距依据、必须加吊架的位置、固定点与滑动点、热胀冷缩补偿、不同厂房结构的吊挂配件和安装检查清单。</p><p class="small muted">2026-12-30</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-colors.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-colors.html">铝合金管道颜色怎么选：蓝、灰、绿与介质标识</a></h3><p>AIRpipe 铝合金管道有蓝色、灰色和绿色（至 DN100）。说明工厂怎样用颜色区分压缩空气、氮气和真空，怎样贴介质名称与流向标识，以及报价清单怎样写颜色。</p><p class="small muted">2026-12-29</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-leak-pressure-drop.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-leak-pressure-drop.html">压缩空气泄漏和压降怎么减少：检查方法与管网改造</a></h3><p>工厂压缩空气泄漏和压降的常见原因、检查方法和改造方案：老旧镀锌管锈蚀、螺纹接头泄漏、管径偏小、枝状管网，用铝合金管道分段改造。</p><p class="small muted">2026-12-28</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-supplier-vietnam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-supplier-vietnam.html">在越南采购铝合金压缩空气管道：仓库、交期、发票与质保</a></h3><p>在越南采购铝合金压缩空气管道：Airpipe Việt Nam 北部兴安、南部隆安两地仓库，1–3 天交货，越南开票，工程 5 年质保，越南工程师对接。</p><p class="small muted">2026-12-27</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-boq.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-boq.html">铝合金压缩空气管道材料清单（BOQ）怎么算</a></h3><p>铝合金压缩空气管道 BOQ 算量方法：管材按 5.8 m 每根计算、管件按图纸统计、DN63 以上卡箍单独计数、吊架和阀门补全，附示例清单格式。</p><p class="small muted">2026-12-26</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-ring-main.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-ring-main.html">压缩空气环形管网设计：主管、支管与取气点</a></h3><p>工厂压缩空气环形管网怎么设计：环形与枝状对比、主管布置、顶部取气、坡度与排水、分区阀门、预留扩建，适用于铝合金压缩空气管道。</p><p class="small muted">2026-12-25</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-test-reports.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-test-reports.html">铝合金压缩空气管道耐压测试数据：爆破、真空、循环、阻燃</a></h3><p>AIRpipe 铝合金压缩空气管道测试数据：SGS 见证爆破试验、24 小时真空试验、DN200 三万次循环压力试验、Intertek UL 94 阻燃测试，附测试条件。</p><p class="small muted">2026-12-24</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-material.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-material.html">压缩空气管道选什么材质：铝合金、不锈钢还是 PPR</a></h3><p>压缩空气管道材质怎么选：铝合金管、不锈钢管、PPR 管、镀锌钢管的适用场景、压力温度限制和优缺点对比，以及越南工厂的常见选择。</p><p class="small muted">2026-12-23</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-vs-galvanized-steel-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-vs-galvanized-steel-pipe.html">铝合金压缩空气管道与镀锌钢管：8 项对比</a></h3><p>压缩空气管道选铝合金管还是镀锌钢管？从压降、生锈、空气质量、安装、重量、扩建、重复使用、成本 8 个方面对比，帮助越南工厂选材。</p><p class="small muted">2026-12-22</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-fittings.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-fittings.html">铝合金压缩空气管道管件清单：三通、弯头、取气点、阀门</a></h3><p>AIRpipe 铝合金压缩空气管道管件一览：直接、弯头、三通、异径、螺纹转换、取气接头、墙挂式取气点、球阀、蝶阀、法兰、软管，附规格范围和卡箍计数规则。</p><p class="small muted">2026-12-21</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-installation.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-installation.html">铝合金压缩空气管道安装步骤：快插接头与卡箍</a></h3><p>铝合金压缩空气管道安装全过程：切管、倒角、插入深度、卡箍压凸、吊架、试压，附 DN20–DN200 插入深度和压凸参数及所需工具清单。</p><p class="small muted">2026-12-20</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-air-pipe-sizing.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-air-pipe-sizing.html">压缩空气铝合金管道管径怎么选：流量×长度速查表</a></h3><p>压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。</p><p class="small muted">2026-12-19</p></article></div></div></section>
++<section class="section"><div class="wrap"><div class="hubs"><label class="sr" for="hub-q">搜索文章</label><input type="search" id="hub-q" placeholder="搜索文章：管径、泄漏、不锈钢" autocomplete="off"><p class="hubs-n" aria-live="polite"></p></div><div class="apps kn"><article class="app"><span class="ct"><img src="img/t-textile-factory-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="textile-factory-compressed-air.html">纺织厂压缩空气管道：喷气织机、飞花与高湿环境</a></h3><p>越南纺织、服装厂压缩空气管道怎么配：喷气织机等大用气设备的主管设计，车间飞花和高湿环境下的管道选择，取气点布置和扩产预留。</p><p class="small muted">2027-01-11</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-flow-calculation.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-flow-calculation.html">压缩空气用气量怎么算：从设备耗气到主管流量</a></h3><p>选管径前先算压缩空气用气量：设备耗气量汇总、同时使用系数、泄漏和扩产余量、m³/min 与 m³/h、L/s 换算，附计算表格式和示例。</p><p class="small muted">2027-01-10</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-faq.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-faq.html">铝合金压缩空气管道常见问题 30 问</a></h3><p>铝合金压缩空气管道 30 个常见问题：规格、压力、温度、介质、安装、试压、改造、采购、交期、质保和报审资料，答案依据 AIRpipe 目录和测试资料。</p><p class="small muted">2027-01-09</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-dew-point-vietnam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-dew-point-vietnam.html">越南湿热气候下的压缩空气露点、干燥与排水</a></h3><p>越南气温高、湿度大，压缩空气含水多。说明压力露点与 ISO 8573-1 水分等级、干燥机选型思路、管网排水，以及管道进入空调区和低温区时的结露问题。</p><p class="small muted">2027-01-08</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-vs-stainless-cost.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-vs-stainless-cost.html">铝合金与不锈钢压缩空气管道：总成本怎么比较</a></h3><p>铝合金管道和不锈钢卡压管用于压缩空气，总成本怎么比较：材料、管件、安装工具、工期、改造和重复使用、压力温度范围。本文不列单价，只给比较方法。</p><p class="small muted">2027-01-07</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-pressure-test.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-pressure-test.html">压缩空气管道试压与验收：步骤和检查清单</a></h3><p>铝合金压缩空气管道安装后怎样试压和验收：试压前检查、分段升压、保压查漏、吹扫投用、验收记录。试验压力和保压时间按设计文件确定。</p><p class="small muted">2027-01-06</p></article><article class="app"><span class="ct"><img src="img/t-food-factory-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="food-factory-compressed-air.html">食品厂压缩空气管道：ISO 8573-1 等级与材质选择</a></h3><p>越南食品、饮料厂压缩空气管道怎么做：ISO 8573-1 颗粒、水、油等级含义，铝合金与不锈钢分区使用，过滤干燥配置，食品接触测试资料和验收要点。</p><p class="small muted">2027-01-05</p></article><article class="app"><span class="ct"><img src="img/t-injection-molding-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="injection-molding-compressed-air.html">注塑、汽车零部件车间压缩空气管道怎么配</a></h3><p>注塑和汽车零部件车间的压缩空气管道配置：机械手、吹模、气动工具和喷涂用气特点，主管环形布置、支管管径、取气点高度、油水处理和扩产预留。</p><p class="small muted">2027-01-04</p></article><article class="app"><span class="ct"><img src="img/t-electronics-factory-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="electronics-factory-compressed-air.html">电子厂压缩空气管道：洁净、干燥与产线调整</a></h3><p>越南电子厂压缩空气管道怎么选：贴片、组装、测试产线的用气特点，铝合金与不锈钢的分区使用，过滤干燥位置，环形主管与取气点布置和验收项目。</p><p class="small muted">2027-01-03</p></article><article class="app"><span class="ct"><img src="img/t-rented-factory-air-piping.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="rented-factory-air-piping.html">租赁厂房压缩空气管道：怎样做到搬迁时拆装再用</a></h3><p>在越南租标准厂房，压缩空气管道怎样做才能搬迁时带走：明装布置、与房东确认事项、铝合金管道拆卸步骤、重装前检查，以及哪些部件要更换。</p><p class="small muted">2027-01-02</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-nitrogen-vacuum.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-nitrogen-vacuum.html">铝合金管道用于氮气和真空：适用范围与注意事项</a></h3><p>铝合金管道能不能输送氮气、能不能做真空管路：目录适用介质、工作压力、24 小时真空试验结果、颜色区分、氮气窒息风险和选型前要确认的参数。</p><p class="small muted">2027-01-01</p></article><article class="app"><span class="ct"><img src="img/t-compressor-room-piping.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressor-room-piping.html">空压机房管道配置：储气罐、干燥机、过滤器接口</a></h3><p>空压机房管道怎么配：空压机出口软管、止回阀、储气罐、干燥机、过滤器、旁通和排水的顺序与接口，附铝合金管道可用的阀门、法兰、软管规格表。</p><p class="small muted">2026-12-31</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-support-spacing.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-support-spacing.html">压缩空气管道吊架间距与热胀冷缩处理</a></h3><p>铝合金压缩空气管道吊架怎样布置：间距依据、必须加吊架的位置、固定点与滑动点、热胀冷缩补偿、不同厂房结构的吊挂配件和安装检查清单。</p><p class="small muted">2026-12-30</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-colors.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-colors.html">铝合金管道颜色怎么选：蓝、灰、绿与介质标识</a></h3><p>AIRpipe 铝合金管道有蓝色、灰色和绿色（至 DN100）。说明工厂怎样用颜色区分压缩空气、氮气和真空，怎样贴介质名称与流向标识，以及报价清单怎样写颜色。</p><p class="small muted">2026-12-29</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-leak-pressure-drop.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-leak-pressure-drop.html">压缩空气泄漏和压降怎么减少：检查方法与管网改造</a></h3><p>工厂压缩空气泄漏和压降的常见原因、检查方法和改造方案：老旧镀锌管锈蚀、螺纹接头泄漏、管径偏小、枝状管网，用铝合金管道分段改造。</p><p class="small muted">2026-12-28</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-supplier-vietnam.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-supplier-vietnam.html">在越南采购铝合金压缩空气管道：仓库、交期、发票与质保</a></h3><p>在越南采购铝合金压缩空气管道：Airpipe Việt Nam 北部兴安、南部隆安两地仓库，1–3 天交货，越南开票，工程 5 年质保，越南工程师对接。</p><p class="small muted">2026-12-27</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-boq.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-boq.html">铝合金压缩空气管道材料清单（BOQ）怎么算</a></h3><p>铝合金压缩空气管道 BOQ 算量方法：管材按 5.8 m 每根计算、管件按图纸统计、DN63 以上卡箍单独计数、吊架和阀门补全，附示例清单格式。</p><p class="small muted">2026-12-26</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-ring-main.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-ring-main.html">压缩空气环形管网设计：主管、支管与取气点</a></h3><p>工厂压缩空气环形管网怎么设计：环形与枝状对比、主管布置、顶部取气、坡度与排水、分区阀门、预留扩建，适用于铝合金压缩空气管道。</p><p class="small muted">2026-12-25</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-test-reports.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-test-reports.html">铝合金压缩空气管道耐压测试数据：爆破、真空、循环、阻燃</a></h3><p>AIRpipe 铝合金压缩空气管道测试数据：SGS 见证爆破试验、24 小时真空试验、DN200 三万次循环压力试验、Intertek UL 94 阻燃测试，附测试条件。</p><p class="small muted">2026-12-24</p></article><article class="app"><span class="ct"><img src="img/t-compressed-air-pipe-material.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="compressed-air-pipe-material.html">压缩空气管道选什么材质：铝合金、不锈钢还是 PPR</a></h3><p>压缩空气管道材质怎么选：铝合金管、不锈钢管、PPR 管、镀锌钢管的适用场景、压力温度限制和优缺点对比，以及越南工厂的常见选择。</p><p class="small muted">2026-12-23</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-vs-galvanized-steel-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-vs-galvanized-steel-pipe.html">铝合金压缩空气管道与镀锌钢管：8 项对比</a></h3><p>压缩空气管道选铝合金管还是镀锌钢管？从压降、生锈、空气质量、安装、重量、扩建、重复使用、成本 8 个方面对比，帮助越南工厂选材。</p><p class="small muted">2026-12-22</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-fittings.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-fittings.html">铝合金压缩空气管道管件清单：三通、弯头、取气点、阀门</a></h3><p>AIRpipe 铝合金压缩空气管道管件一览：直接、弯头、三通、异径、螺纹转换、取气接头、墙挂式取气点、球阀、蝶阀、法兰、软管，附规格范围和卡箍计数规则。</p><p class="small muted">2026-12-21</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-pipe-installation.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-pipe-installation.html">铝合金压缩空气管道安装步骤：快插接头与卡箍</a></h3><p>铝合金压缩空气管道安装全过程：切管、倒角、插入深度、卡箍压凸、吊架、试压，附 DN20–DN200 插入深度和压凸参数及所需工具清单。</p><p class="small muted">2026-12-20</p></article><article class="app"><span class="ct"><img src="img/t-aluminum-air-pipe-sizing.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3><a href="aluminum-air-pipe-sizing.html">压缩空气铝合金管道管径怎么选：流量×长度速查表</a></h3><p>压缩空气铝合金管道管径选型：按空压机流量（Nm³/h）和管路长度查表选 DN20–DN200，附环形管网计算条件、换算方法和选型常见错误。</p><p class="small muted">2026-12-19</p></article></div></div></section>
+ <section class="cta-band on-dark"><div class="wrap">
+ <div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
+ <div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
+diff --git a/zh/sitemap.xml b/zh/sitemap.xml
+index 76c2a51..494f384 100644
+--- a/zh/sitemap.xml
++++ b/zh/sitemap.xml
+@@ -35,4 +35,5 @@
+   <url><loc>https://airpipecongnghiep.com/compressed-air-dew-point-vietnam.html</loc><lastmod>2027-01-08</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/aluminum-pipe-faq.html</loc><lastmod>2027-01-09</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipecongnghiep.com/compressed-air-flow-calculation.html</loc><lastmod>2027-01-10</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipecongnghiep.com/textile-factory-compressed-air.html</loc><lastmod>2027-01-11</lastmod><priority>0.8</priority></url>
+ </urlset>
+diff --git a/zh/textile-factory-compressed-air.html b/zh/textile-factory-compressed-air.html
+new file mode 100644
+index 0000000..a1db0ab
+--- /dev/null
++++ b/zh/textile-factory-compressed-air.html
+@@ -0,0 +1,79 @@
++<!DOCTYPE html>
++<html lang="zh-Hans">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>纺织厂压缩空气管道：喷气织机、飞花与湿度 | AIRpipe</title>
++<meta name="description" content="越南纺织、服装厂压缩空气管道怎么配：喷气织机等大用气设备的主管设计，车间飞花和高湿环境下的管道选择，取气点布置和扩产预留。">
++<link rel="canonical" href="https://airpipecongnghiep.com/textile-factory-compressed-air.html">
++<meta property="og:type" content="article">
++<meta property="og:locale" content="zh_CN">
++<meta property="og:site_name" content="AIRpipe 越南工业管道">
++<meta property="og:title" content="纺织厂压缩空气管道：喷气织机、飞花与湿度 | AIRpipe">
++<meta property="og:description" content="越南纺织、服装厂压缩空气管道怎么配：喷气织机等大用气设备的主管设计，车间飞花和高湿环境下的管道选择，取气点布置和扩产预留。">
++<meta property="og:url" content="https://airpipecongnghiep.com/textile-factory-compressed-air.html">
++<meta property="og:image" content="https://airpipecongnghiep.com/img/c-textile-factory-compressed-air.webp">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="theme-color" content="#142438">
++<link rel="icon" href="favicon.ico" sizes="32x32">
++<link rel="icon" href="img/logo/favicon-512.png" type="image/png" sizes="512x512">
++<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
++<script>document.documentElement.classList.add('js')</script>
++<link rel="stylesheet" href="css/style.css?v=20261223c">
++<link rel="stylesheet" href="css/zh.css?v=20261223c">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://airpipecongnghiep.com/knowledge.html"}, {"@type": "ListItem", "position": 3, "name": "纺织厂压缩空气管道：喷气织机、飞花与高湿环境", "item": "https://airpipecongnghiep.com/textile-factory-compressed-air.html"}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "纺织厂压缩空气管道：喷气织机、飞花与高湿环境", "description": "越南纺织、服装厂压缩空气管道怎么配：喷气织机等大用气设备的主管设计，车间飞花和高湿环境下的管道选择，取气点布置和扩产预留。", "inLanguage": "zh-Hans", "datePublished": "2027-01-11", "dateModified": "2027-01-11", "author": {"@type": "Person", "name": "Minh Sơn", "jobTitle": "项目部经理"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam"}, "mainEntityOfPage": "https://airpipecongnghiep.com/textile-factory-compressed-air.html", "image": "https://airpipecongnghiep.com/img/c-textile-factory-compressed-air.webp"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "喷气织机车间的主管用多大？", "acceptedAnswer": {"@type": "Answer", "text": "按全部设备的总耗气量、同时使用情况和主管长度查表。例如 3,000 Nm³/h、500 m 环形管网、8 bar 为 DN100。"}}, {"@type": "Question", "name": "车间湿度高，铝合金管道会生锈吗？", "acceptedAnswer": {"@type": "Answer", "text": "铝合金管道不会像钢管那样生锈产生锈渣。压缩空气本身的水分仍要靠干燥机和排水处理。"}}, {"@type": "Question", "name": "飞花会影响管道吗？", "acceptedAnswer": {"@type": "Answer", "text": "主要影响清洁和查漏。管道明装、定期清扫外表面即可。"}}, {"@type": "Question", "name": "一排织机怎样取气？", "acceptedAnswer": {"@type": "Answer", "text": "从主管引一根支管沿设备排布置，支管首端装阀门，每台设备用取气接头接出。"}}, {"@type": "Question", "name": "可以分期安装吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。按区域安装、分区试压通气，主管末端预留阀门和堵头。"}}]}</script>
++</head>
++<body class="m-air">
++<a class="skip" href="#main">跳到正文</a>
++<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货 · <a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi">Tiếng Việt</a></span>
++<span class="contact"><a href="tel:+84399926695">+84 399 926 695</a><em class="kisu">越南籍工程师接听</em><a href="https://zalo.me/0399926695">Zalo</a><span class="wx">微信 +84 399 926 695</span><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
++<header class="site"><div class="wrap">
++<a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png?v=2" alt="AIRpipe" width="182" height="38"></a>
++<button class="sbtn" type="button" aria-label="搜索网站内容"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
++<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
++<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html"><img src="img/t-aluminum-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html"><img src="img/t-stainless-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html"><img src="img/t-steel-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html"><img src="img/t-compressed-air-system.webp" width="480" height="320" alt="" loading="lazy" decoding="async">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html"><img src="img/t-vietnam-sourcing-guide.webp" width="480" height="320" alt="" loading="lazy" decoding="async">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
++</div></header>
++<main id="main">
++<section class="phero art"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="knowledge.html">技术文章</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">纺织厂压缩空气管道：喷气织机、飞花与高湿环境</span></nav><span class="kicker">行业 · 纺织服装</span><h1>纺织厂压缩空气管道：喷气织机、飞花与高湿环境</h1><p class="lead">纺织厂用气量大、设备成排，主管要按扩产后的总流量选，并做成环形管网，减小远端压降。车间飞花多、湿度高，管道宜明装、便于清扫，选不生锈的铝合金管道；取气点从主管顶部引出，低点排水。</p><p class="small muted">作者：Mr. Minh Sơn，Công ty TNHH Airpipe Việt Nam 项目部经理 · 发布：2027-01-11</p><div class="cta"><a class="btn btn-primary" href="quote.html">发送图纸询价</a><a class="btn btn-ghost" href="aluminum-pipe.html">铝合金管道规格</a></div></div><figure><img src="img/c-textile-factory-compressed-air.webp" width="640" height="400" alt="纺织车间上方的蓝色压缩空气支管" fetchpriority="high"></figure></div></section>
++<section class="section"><div class="wrap two">
++<div><span class="kicker">用气</span><h2>纺织和服装车间的用气特点</h2></div>
++<div class="prose"><div class="table-wrap"><table class="t"><thead><tr><th>设备或工序</th><th>用气特点</th><th>配管要点</th></tr></thead><tbody><tr><td>喷气织机</td><td>用气量大，连续用气</td><td>主管按总流量选，环形供气，分区阀门</td></tr><tr><td>络筒、并捻等辅机</td><td>多点、小流量</td><td>支管加取气接头</td></tr><tr><td>缝制车间气动夹具</td><td>工位多、间歇用气</td><td>沿工位排布置支管，每个工位独立阀门</td></tr><tr><td>清洁吹扫</td><td>间歇、短时</td><td>墙挂式取气点</td></tr></tbody></table></div>
++<p class="small muted">以上为行业常见情况，耗气量以设备样本为准。</p></div>
++</div></section>
++<section class="section alt"><div class="wrap two">
++<div><span class="kicker">环境</span><h2>飞花和高湿环境</h2></div>
++<div class="prose"><ul><li>纺织车间常加湿，湿度高；铝合金管道不会像钢管那样生锈产生锈渣。</li><li>飞花会附着在管道和吊架上，管道明装，便于定期清扫和查漏。</li><li>主管避开空调风管、照明和行车，留出检修空间。</li><li>目录注明管道阻燃；Intertek 按 UL 94 HB 对蓝色涂层铝管样品做过测试。</li></ul></div>
++</div></section>
++<section class="section"><div class="wrap two">
++<div><span class="kicker">主管</span><h2>主管、支管和取气点</h2></div>
++<div class="prose"><ul><li>主管沿车间柱网做成环形，按扩产后的总流量选管径。</li><li>例：总流量 3,000 Nm³/h、主管长 500 m、环形管网、8 bar，查表为 DN100。</li><li>一排设备用一根支管，支管首端装阀门。</li><li>单台设备用快插取气接头接出，支管常用 DN20 或 DN25。</li><li>一根支管带多台设备时，可用大支管取气接头（100×40 至 200×50）。</li></ul><p>流量计算见 <a href="compressed-air-flow-calculation.html">压缩空气用气量怎么算</a>，管径见 <a href="aluminum-air-pipe-sizing.html">管径速查表</a>。</p></div>
++</div></section>
++<section class="section alt"><div class="wrap two">
++<div><span class="kicker">扩产</span><h2>扩产和车间调整</h2></div>
++<div class="prose"><ul><li>主管末端预留阀门和堵头，下一期直接接上。</li><li>增加设备时，在主管上开孔加取气接头，不必更换主管。</li><li>调整车间布局时，快插接头和卡箍可拆下，检查后再用。</li><li>可以按区域安装、分区试压和通气，不影响其他区域生产。</li></ul></div>
++</div></section>
++<section class="section"><div class="wrap two"><div><span class="kicker">常见问题</span><h2>常见问题</h2></div><div class="faq"><details><summary>喷气织机车间的主管用多大？</summary><p>按全部设备的总耗气量、同时使用情况和主管长度查表。例如 3,000 Nm³/h、500 m 环形管网、8 bar 为 DN100。</p></details><details><summary>车间湿度高，铝合金管道会生锈吗？</summary><p>铝合金管道不会像钢管那样生锈产生锈渣。压缩空气本身的水分仍要靠干燥机和排水处理。</p></details><details><summary>飞花会影响管道吗？</summary><p>主要影响清洁和查漏。管道明装、定期清扫外表面即可。</p></details><details><summary>一排织机怎样取气？</summary><p>从主管引一根支管沿设备排布置，支管首端装阀门，每台设备用取气接头接出。</p></details><details><summary>可以分期安装吗？</summary><p>可以。按区域安装、分区试压通气，主管末端预留阀门和堵头。</p></details></div></div></section>
++<section class="section alt"><div class="wrap"><div class="sec-head"><div><span class="kicker">相关阅读</span><h2>相关页面</h2></div></div><ul class="rel rel-3"><li><a href="compressed-air-flow-calculation.html"><img src="img/t-compressed-air-flow-calculation.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>压缩空气用气量怎么算：从设备耗气到主管流量</b></span></a></li><li><a href="compressed-air-ring-main.html"><img src="img/t-compressed-air-ring-main.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>压缩空气环形管网设计：主管、支管与取气点</b></span></a></li><li><a href="injection-molding-compressed-air.html"><img src="img/t-injection-molding-compressed-air.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>注塑、汽车零部件车间压缩空气管道怎么配</b></span></a></li></ul></div></section>
++<section class="cta-band on-dark"><div class="wrap">
++<div><h2>发送图纸或 BOQ，获取项目报价</h2><p>我们核对材料清单，补全配件，并按产品编码报价。</p><a class="phone" href="tel:+84399926695">+84 399 926 695</a><p class="small" style="margin-top:6px">Mr. Sơn，项目部经理。<em class="kisu">越南籍工程师接听</em>，可通过电话、微信（同手机号）或 Zalo 联系，也可用中文或英文文字留言。</p></div>
++<div class="acts"><figure class="wxqr"><img src="img/wechat-qr.png" width="132" height="132" alt="微信二维码：Minh Sơn Airpipe" loading="lazy" decoding="async"><figcaption>微信扫码添加</figcaption></figure><a class="btn btn-primary" href="quote.html">提交项目询价</a><a class="btn btn-ghost" href="mailto:Son-sale@airpipetech.com">发送邮件</a></div>
++</div></section>
++</main>
++<footer class="site"><div class="wrap">
++<div class="cols">
++<div><a class="brand" href="index.html"><img src="img/logo/airpipe-logo-ngang-trang-96.png?v=2" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
++<p class="about">面向在越南投资建厂的中资及外资企业，提供 AIRpipe、AQUApipe 管道系统的选型、算量与报价，由 Công ty TNHH Airpipe Việt Nam 项目部负责。</p></div>
++<div><h4>产品与方案</h4><ul><li><a href="aluminum-pipe.html">铝合金压缩空气管道</a></li><li><a href="stainless-pipe.html">AQUApipe 不锈钢卡压管</a></li><li><a href="steel-pipe.html">消防热镀锌钢管</a></li><li><a href="compressed-air-system.html">工厂压缩空气管网</a></li><li><a href="vietnam-sourcing-guide.html">越南建厂管道采购指南</a></li></ul></div>
++<div><h4>信息</h4><ul><li><a href="knowledge.html">技术文章</a></li><li><a href="projects.html">项目案例</a></li><li><a href="downloads.html">资料下载</a></li><li><a href="about.html">关于我们</a></li><li><a href="privacy.html">隐私政策</a></li><li><a href="https://airpipevn.com/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></li></ul></div>
++<div><h4>联系方式</h4><ul><li>Mr. Sơn，项目部经理</li><li>电话：<a href="tel:+84399926695">+84 399 926 695</a> <em class="kisu">越南籍工程师接听</em></li><li>Zalo：<a href="https://zalo.me/0399926695">+84 399 926 695</a></li><li>微信：+84 399 926 695（同手机号）</li><li>邮箱：<a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>服务越南全境项目</li><li><a href="quote.html">提交询价</a></li></ul></div>
++</div>
++<div class="legal"><p>产品、发票及质保由 Công ty TNHH Airpipe Việt Nam（越南 AIRpipe 有限责任公司）提供，税号 0315138121。地址：132 Đường 2, Khu nhà ở Vạn Phúc 1, Phường Hiệp Bình, TP. Hồ Chí Minh（胡志明市）。</p><p>© 2026 AIRpipe 越南工业管道。AIRpipe 与 AQUApipe 为 AIRpipe 集团商标。</p></div>
++</div></footer>
++<nav class="mbar" aria-label="快速联系"><a href="tel:+84399926695">电话</a><a href="https://zalo.me/0399926695">Zalo</a><a href="quote.html">询价</a></nav>
++<script src="js/main-zh.js?v=20261223c" defer></script>
++<script src="js/ui.js?v=20261223c" defer></script>
++</body>
++</html>
