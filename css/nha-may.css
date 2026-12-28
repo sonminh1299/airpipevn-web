@@ -1,0 +1,53 @@
+/* So do nha may song dong, chi tai khi nguoi xem cuon toi gan (xem js/nha-may.js) */
+.nhamay.live .fl{animation:none;display:none}
+.nhamay.live .spray{display:none}
+.nhamay.live .sys .gh{fill:none;stroke-linejoin:round;opacity:.3}
+.sys .gw{fill:none;stroke-linejoin:round;opacity:0;transition:opacity .5s}
+.nhamay[data-on=air] .air .gw,.nhamay[data-on=fire] .fire .gw,.nhamay[data-on=water] .water .gw,.nhamay[data-on=ssair] .ssair .gw{opacity:.17}
+.sys .f1,.sys .f2{fill:none;stroke:#fff;stroke-linejoin:round;stroke-linecap:round;opacity:0;transition:opacity .4s}
+.sys .f1{stroke-dasharray:22 48}
+.sys .f2{stroke-dasharray:7 63;stroke-dashoffset:-15}
+.sys.water .f1,.sys.water .f2,.sys.ssair .f1,.sys.ssair .f2{stroke:#1673cf}
+.nhamay[data-on=air] .air.go .f1,.nhamay[data-on=fire] .fire.go .f1,.nhamay[data-on=water] .water.go .f1,.nhamay[data-on=ssair] .ssair.go .f1{opacity:.38}
+.nhamay[data-on=air] .air.go .f2,.nhamay[data-on=fire] .fire.go .f2,.nhamay[data-on=water] .water.go .f2,.nhamay[data-on=ssair] .ssair.go .f2{opacity:1}
+.nhamay.live.run .go .f1{animation:nmf1 1.15s linear infinite}
+.nhamay.live.run .go .f2{animation:nmf2 1.15s linear infinite}
+.nhamay.live.hold .go .f1,.nhamay.live.hold .go .f2,.nhamay.live.hold .mk .rg{animation-play-state:paused!important}
+@keyframes nmf1{to{stroke-dashoffset:-70}}
+@keyframes nmf2{from{stroke-dashoffset:-15}to{stroke-dashoffset:-85}}
+@media (hover:hover){.nhamay.live .sys:hover{opacity:.85!important}}
+.nm-svg .bx{fill:#d9a866;stroke:#7d5726;stroke-width:1.2}
+.nm-svg .bt{stroke:#7d5726;stroke-width:1.2;fill:none}
+.nm-svg .ok{fill:#1f6fd8}
+.nm-svg .lk1{stroke:#f1b13b;stroke-width:13;stroke-linecap:round}
+.nm-svg .lk2{stroke:#f7c562;stroke-width:9;stroke-linecap:round}
+.nm-svg .fg{stroke:#dbe7f4;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.nm-svg .rod{fill:#e8f0f8;stroke:#12294a;stroke-width:.8}
+.nm-svg .cyl{fill:#8aa2be;stroke:#e8f0f8;stroke-width:1.2}
+.nm-svg .pf{stroke:#fff;stroke-width:1.8;stroke-linecap:round;opacity:0}
+.nm-svg .belt{stroke:#a9c3e0;stroke-width:1.6;stroke-dasharray:3 9;fill:none}
+.nm-svg .fan{fill:#a9c3e0}
+.nm-svg .fr{fill:#12294a;stroke:#a9c3e0;stroke-width:1.4}
+.nm-svg .wk{fill:#c3d6ea}
+.nm-svg .sp{stroke:#ffd27a;stroke-width:1.4;stroke-linecap:round;opacity:0}
+.nm-svg .dr{stroke:#a9dcff;stroke-width:1.7;stroke-linecap:round;opacity:0}
+.nm-svg .sm{fill:#dfe9f4;opacity:0}
+.nm-svg .fo{fill:#ff7a2e}.nm-svg .fi{fill:#ffd35c}
+.nm-svg .al{fill:none;stroke:#ffd35c;stroke-width:2;opacity:0}
+.nm-svg .gl{fill:#12294a;stroke:#5f7690;stroke-width:1.2}
+.nm-svg .lv{fill:#4aa8ef}
+.nm-svg .bo{fill:#9fd3ea;fill-opacity:.3;stroke:#e6f5fb;stroke-width:1.1}
+.nm-svg .bl{fill:#ffb648}
+.nm-svg .cp{fill:#1f6fd8;opacity:0}
+.nm-svg .du{fill:#5a4a33}
+.nm-bar{position:absolute;right:14px;top:14px;display:flex;gap:8px}
+.nm-bar button{display:flex;align-items:center;gap:9px;min-height:44px;border:0;border-radius:var(--r-s);padding:0 16px;background:var(--paper);color:var(--navy);font:600 14.5px/1.2 var(--body);cursor:pointer}
+.nm-bar button:focus-visible{outline:3px solid var(--al-hi);outline-offset:2px}
+.nm-bar .ps{width:44px;padding:0;justify-content:center;background:var(--deep);color:var(--paper)}
+.nm-bar svg{width:15px;height:15px;fill:currentColor;flex:none}
+.nm-cap{position:absolute;left:20px;top:18px;max-width:min(430px,calc(100% - 330px));margin:0;color:var(--paper);font:600 16px/1.45 var(--body);text-shadow:0 1px 3px rgba(9,20,36,.8);pointer-events:none}
+.nhamay.tour .nm-all{display:none}
+.nhamay.tour .nm-cap{left:14px;top:14px;padding:11px 16px 12px;border-radius:var(--r-s);background:var(--deep);text-shadow:none;font-weight:400;font-size:15px}
+.nm-cap b{display:block;font-weight:700;font-size:16px}
+.nm-tour{position:absolute;left:0;top:0;height:3px;width:100%;background:var(--al-hi);transform:scaleX(0);transform-origin:0 0}
+@media (max-width:620px){.nm-cap{left:16px;top:14px;font-size:14.5px;max-width:calc(100% - 136px)}.nm-bar{right:12px;top:12px}.nm-all{left:12px;bottom:12px;padding:9px 12px;font-size:13px}.nhamay.tour .nm-cap{left:12px;right:12px;top:auto;bottom:12px;max-width:none;padding:9px 12px;font-size:13.5px}.nm-cap b{font-size:14.5px}.nm-bar .tr span{display:none}.nm-bar .tr{width:44px;padding:0;justify-content:center}}

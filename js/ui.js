@@ -100,6 +100,18 @@
     set(target());
     var rt = 0; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { set(target()); }, 120); });
     if ('IntersectionObserver' in W) new IntersectionObserver(function (es) { nm.classList.toggle('run', es[0].isIntersecting); }, { threshold: .15 }).observe(stage);
+    /* chuyen dong nang cao: chi trang tieng Viet, chi tai khi sap cuon toi */
+    nm.api = { sys: function (k) { sys(k, phone && phone.matches); }, spot: spot, home: function () { view = phone && phone.matches ? nm.getAttribute('data-on') : null; mark(0); all.hidden = view === null; go(target()); } };
+    var here = (D.currentScript && D.currentScript.src || '').replace(/ui\.js.*$/, ''), save = navigator.connection && navigator.connection.saveData;
+    if (!zh && !calm && !save && 'IntersectionObserver' in W && W.MutationObserver) {
+      var pre = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return; pre.disconnect();
+        var css = D.createElement('link'); css.rel = 'stylesheet'; css.href = here.replace(/js\/$/, 'css/') + 'nha-may.css?v=20261228a';
+        var js = function (u, f) { var s = D.createElement('script'); s.src = here + u; s.onload = f; D.head.appendChild(s); };
+        css.onload = function () { js('gsap.min.js?v=3151', function () { js('nha-may.js?v=20261228a'); }); };
+        D.head.appendChild(css);
+      }, { rootMargin: '500px 0px' }); pre.observe(stage);
+    }
   }
 
   /* ---------- goi y nhanh co ong theo kW ---------- */
