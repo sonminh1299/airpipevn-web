@@ -1,10 +1,10 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 5469baf..7eccd4e 100644
+index 7707307..f4886a5 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
-@@ -139,7 +139,7 @@
+@@ -138,7 +138,7 @@
  <tr><td>Đường ống khí nén sơn màu gì?</td><td>Thường là màu xanh dương, kèm nhãn "KHÍ NÉN" và mũi tên chiều dòng. Màu cụ thể theo quy định của chủ đầu tư.</td><td><a href="kien-thuc-tieu-chuan-duong-ong-khi-nen.html">Tiêu chuẩn đường ống khí nén</a></td></tr>
- <tr><td>Áp lực làm việc bao nhiêu bar?</td><td>Đa số xưởng chạy 6–8 bar. Ống nhôm và ống thép AIRpipe có áp lực làm việc 16 bar (ống nhôm DN200: 13 bar).</td><td><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Áp làm việc, áp thử, áp phá hủy</a></td></tr>
+ <tr><td>Áp lực làm việc bao nhiêu bar?</td><td>Đa số xưởng chạy 6–8 bar. Ống nhôm AIRpipe có áp lực làm việc 16 bar (DN200: 13 bar).</td><td><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Áp làm việc, áp thử, áp phá hủy</a></td></tr>
  <tr><td>Thử áp thế nào?</td><td>Tăng áp từng nấc, giữ áp, kiểm tra từng mối nối bằng nước xà phòng. Áp thử và thời gian giữ lấy theo hồ sơ thiết kế.</td><td><a href="kien-thuc-thi-cong-duong-ong-khi-nen.html">Quy trình thi công 10 bước</a></td></tr>
 -<tr><td>Có phải kiểm định an toàn không?</td><td>Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, sau đó thông thường 3 năm một lần.</td><td><a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=204049" target="_blank" rel="noopener">Thông tư 08/2021/TT-BLĐTBXH</a>, quy trình QTKĐ 31-2021</td></tr>
 +<tr><td>Có phải kiểm định an toàn không?</td><td>Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, sau đó thông thường 3 năm một lần.</td><td><a href="kien-thuc-kiem-dinh-duong-ong-khi-nen.html">Kiểm định đường ống khí nén</a> (Thông tư 08/2021/TT-BLĐTBXH)</td></tr>
@@ -5237,7 +5237,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-bao-tri-he-thong-khi-nen.html b/kien-thuc-bao-tri-he-thong-khi-nen.html
-index f27a800..8238231 100644
+index 30a0a07..9a44a0f 100644
 --- a/kien-thuc-bao-tri-he-thong-khi-nen.html
 +++ b/kien-thuc-bao-tri-he-thong-khi-nen.html
 @@ -24,7 +24,7 @@
@@ -5281,7 +5281,7 @@ index f27a800..8238231 100644
  <div class="faq"><details><summary>Bao lâu nên bảo trì đường ống khí nén một lần?</summary><p>Kiểm tra nhanh áp suất và van xả hằng ngày, đi dò rò rỉ và đo chênh áp lọc hằng tháng, đóng mở thử van và kiểm tra giá đỡ hằng quý, đo tổng rò rỉ và cập nhật sơ đồ hằng năm. Xưởng chạy 3 ca hoặc môi trường ẩm nên làm dày hơn.</p></details><details><summary>Làm sao biết hệ thống khí nén đang rò rỉ nhiều?</summary><p>Tắt mọi thiết bị dùng khí, cho máy nén chạy và ghi thời gian chạy tải T và không tải t. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy. Máy vẫn chạy tải đều đặn khi xưởng nghỉ là dấu hiệu rò nhiều.</p></details><details><summary>Dò rò rỉ khí nén bằng cách nào?</summary><p>Nghe khi xưởng yên tĩnh để tìm điểm rò lớn, quét nước xà phòng lên mối nối để xác định chính xác, hoặc dùng máy dò siêu âm để dò toàn tuyến khi xưởng đang chạy. Đánh số từng điểm rò, sửa và ghi sổ.</p></details><details><summary>Vì sao có nước ở đầu súng khí, xi lanh?</summary><p>Thường do máy sấy không đạt, van xả nước tự động bị kẹt, hoặc điểm lấy khí đặt ở đáy ống chính. Kiểm tra máy sấy, van xả ở điểm thấp và chuyển điểm lấy khí lên phía trên ống chính.</p></details><details><summary>Ống hợp kim nhôm có cần bảo trì không?</summary><p>Có, nhưng ít hơn ống thép vì không gỉ. Việc chính là kiểm tra mối nối, van, ống mềm và xả nước. Khi sửa mối nối phải xả áp trước, kiểm tra chiều sâu cắm, gioăng và lực siết theo catalogue rồi mới lắp lại.</p></details><details><summary>Khi nào nên thay cả đường ống thay vì sửa?</summary><p>Khi ống thép đã gỉ bên trong, rò ở nhiều mối ren, sụt áp lớn dù lọc sạch, hoặc xưởng thay đổi bố trí. Có thể thay dần từng khu bằng ống hợp kim nhôm mà không dừng cả xưởng.</p></details></div>
  
 diff --git a/kien-thuc-binh-chua-khi-nen.html b/kien-thuc-binh-chua-khi-nen.html
-index cf6bdd2..1c0e4df 100644
+index 996704f..5699d6e 100644
 --- a/kien-thuc-binh-chua-khi-nen.html
 +++ b/kien-thuc-binh-chua-khi-nen.html
 @@ -25,7 +25,7 @@
@@ -5304,7 +5304,7 @@ index cf6bdd2..1c0e4df 100644
  <aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 diff --git a/kien-thuc-kiem-dinh-duong-ong-khi-nen.html b/kien-thuc-kiem-dinh-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..d20e660
+index 0000000..50380dd
 --- /dev/null
 +++ b/kien-thuc-kiem-dinh-duong-ong-khi-nen.html
 @@ -0,0 +1,154 @@
@@ -5345,7 +5345,7 @@ index 0000000..d20e660
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
 +<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
-+<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Đường ống khí nén nhà máy<span>Chọn ống, thiết kế, nghiệm thu</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Đường ống khí nén nhà máy<span>Chọn ống, thiết kế, nghiệm thu</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
 +<main id="main">
 +<section class="phero text-only"><div class="wrap">
@@ -5464,7 +5464,7 @@ index 0000000..d20e660
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
-index 1bfb663..75da5b8 100644
+index 123ce6d..c946861 100644
 --- a/kien-thuc-thi-cong-duong-ong-khi-nen.html
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 @@ -100,7 +100,7 @@
@@ -5477,7 +5477,7 @@ index 1bfb663..75da5b8 100644
  <li>Ghi nhãn môi chất và mũi tên chiều dòng; đánh số van theo sơ đồ.</li>
  <li>Biên bản thử áp, bản vẽ hoàn công có vị trí van, điểm xả nước, điểm lấy khí.</li>
 diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
-index 46da1f8..6201a0d 100644
+index 77d189f..f4039a2 100644
 --- a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 +++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 @@ -111,7 +111,7 @@
@@ -5490,7 +5490,7 @@ index 46da1f8..6201a0d 100644
  <h2 id="ho-so">Hồ sơ vật tư cần chuẩn bị cho nghiệm thu</h2>
  <ul>
 diff --git a/kien-thuc.html b/kien-thuc.html
-index faf7f9a..d47a5c4 100644
+index f9de163..9324e6d 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -58,6 +58,7 @@
