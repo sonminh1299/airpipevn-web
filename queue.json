@@ -1,650 +1,652 @@
 {
- "_huong_dan": "Mỗi mục là 1 video chờ đăng YouTube. status: pending = chờ đăng, posted = đã đăng. File mp4 nằm cùng nhánh video-queue. Chỉ thêm video đã được Mr Minh Sơn duyệt nội dung.",
- "items": [
-  {
-   "file": "04-ong-nhom-khi-nen.mp4",
-   "status": "posted",
-   "posted_at": "2026-12-18",
-   "url": "https://youtube.com/shorts/wYWak3RRPBw",
-   "title": "Ống nhôm khí nén AIRpipe – lắp không hàn, áp suất tới 16 bar #shorts",
-   "tags": [
-    "ống nhôm khí nén",
-    "đường ống khí nén",
-    "ống khí nén nhà xưởng",
-    "AIRpipe",
-    "AIRpipe Việt Nam",
-    "ống nhôm AIRpipe",
-    "hệ thống khí nén"
-   ],
-   "ai_label": true
-  },
-  {
-   "file": "05-khach-tham-nha-may-airpipe.mp4",
-   "status": "posted",
-   "posted_at": "2026-12-18",
-   "url": "https://youtu.be/68BFq5kDWFQ",
-   "type": "video ngang",
-   "source": "Douyin 康帕斯 (7712423381613710634), them logo + Zalo/web",
-   "title": "Đoàn Chủ đầu tư & Tổng thầu Việt Nam thăm trụ sở và nhà máy AIRpipe",
-   "ai_label": false
-  },
-  {
-   "file": "07-airpipe-comvac-asia-2026.mp4",
-   "status": "posted",
-   "posted_at": "2026-12-18",
-   "url": "https://youtu.be/ND540iPOOyc",
-   "source": "douyin 7704986262368832795",
-   "title": "AIRpipe tại ComVac Asia 2026 – Triển lãm máy nén khí Thượng Hải | Hệ ống khí nén AIRpipe",
-   "ai_label": false
-  }
- ],
- "douyin_channel": {
-  "name": "康帕斯股份 (AIRpipeGroup)",
-  "sec_uid": "MS4wLjABAAAAUlVrnEniZxx-4hoRwKFzbq-QRMBh50c0WBk0xxMofPgQDBlp7BE20KMLrlQS2vM2"
- },
- "douyin_queue": [
-  {
-   "id": "7271441101284822307",
-   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之Gardner Denver #铝合金管路   #铝合金管路系统   #压缩空气管路",
-   "status": "posted",
-   "file": "08-case-gardner-denver-ong-nhom.mp4",
-   "youtube_id": "6o9zbR2jkWI",
-   "title": "Ống nhôm khí nén AIRpipe kết nối máy nén khí Gardner Denver | Case thực tế",
-   "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
-   "ai_label": false,
-   "note": "Gốc dọc 38 giây, chữ Trung; dựng lại khung ngang bằng tools/dy_case_ngang.py, giữ nhạc gốc",
-   "ngay": "2026-12-22",
-   "posted_at": "2026-12-22",
-   "url": "https://youtu.be/6o9zbR2jkWI"
-  },
-  {
-   "id": "7710178212923428130",
-   "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
-   "status": "posted",
-   "youtube_id": "IyCrIIPgTos",
-   "file": "08-doan-airpipe-chau-au-tham-tru-so.mp4",
-   "ngay": "2026-12-22",
-   "title": "Đội ngũ AIRpipe châu Âu thăm trụ sở AIRpipe | Hệ ống khí nén, ống nhôm khí nén",
-   "note": "Cắt bỏ thẻ logo 康帕斯 cuối video (từ 42,9 s), giữ nhạc gốc, thêm logo + Zalo/web",
-   "url": "https://youtu.be/IyCrIIPgTos",
-   "posted_at": "2026-12-22"
-  },
-  {
-   "id": "7259576082012147003",
-   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之开山 KAISHAN#铝合金管路  #铝合金管路系统  #压缩空气管路",
-   "status": "skip",
-   "note": "Khung hình đã dùng trong video 31/12 và reels tháng 1"
-  },
-  {
-   "id": "7520050705743236371",
-   "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
-   "status": "skip",
-   "note": "22/12: chỉ cảnh công trường xây dựng nhà xưởng (flycam), không có ống, chữ Trung lớn – không hợp kênh ống khí nén"
-  },
-  {
-   "id": "7176816630230453541",
-   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之寿力 SULLAIR#铝合金管道 #压缩空气管路 #空压机",
-   "status": "skip",
-   "note": "Khung hình đã dùng làm ảnh reels r04 (dy-sullair-*), không đăng thành video dài để tránh lặp hình"
-  },
-  {
-   "id": "7305216807864896809",
-   "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
-   "status": "posted",
-   "file": "09-day-chuyen-san-xuat-ong-airpipe-vi.mp4",
-   "ngay": "2026-12-22",
-   "ai_label": false,
-   "note": "Không có lời nói, giữ nhạc gốc; cắt thẻ logo 康帕斯 cuối (từ 48,4 s); thêm logo + Zalo/web. Dây chuyền ống INOX.",
-   "youtube_id": "WD7-zSb4q70",
-   "title": "Dây chuyền tự động sản xuất ống inox AIRpipe | Nhà máy ống & hệ ống khí nén AIRpipe",
-   "uploaded": "2026-12-22, Riêng tư, chờ anh Sơn duyệt. Bản phụ đề Việt: chữ Trung được làm mờ, thay bằng chữ Việt (tools/dy_vsub.py); ngôn ngữ video Tiếng Việt; có phụ đề Tiếng Việt trên YouTube",
-   "srt": "09-day-chuyen-san-xuat-ong-airpipe-vi.srt",
-   "ban_cu": "mRgQyaiy9Jg (riêng tư, không phụ đề) – chưa xóa, chờ anh Sơn đồng ý",
-   "url": "https://youtu.be/WD7-zSb4q70",
-   "posted_at": "2026-12-22"
-  },
-  {
-   "id": "7155660089611816223",
-   "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之KAESER#铝合金管 #铝合金管道 #压缩空气管路 ",
-   "status": "cho_duyet",
-   "file": "12-video-phong-may-kaeser.mp4",
-   "note": "Dựng lại từ ảnh trong video, xem ke_hoach"
-  },
-  {
-   "id": "7158714279347178765",
-   "desc": "AIRpipe颇具科技感的展位设计让观众印象深刻。我们的创造力不仅仅体现在产品上，步履不停，创新不止！#展会 #压缩空气管道#铝合金管道   ",
-   "status": "pending"
-  },
-  {
-   "id": "7111258404592700685",
-   "desc": "掌握核心技术，引领行业健康、稳定发展，坚持高标准、高品质，为客户提供优质的产品和服务#康帕斯 #铝合金管 #桥架 ",
-   "status": "pending"
-  },
-  {
-   "id": "7199441611254779194",
-   "desc": "祝贺印度康帕斯第8届经销商会议圆满成功#铝合金管 #铝合金管道 #压缩空气管路",
-   "status": "pending"
-  },
-  {
-   "id": "7313856619924688162",
-   "desc": "专业”智”造|数字化分条线塑高效生产新格局！ #康帕斯   #管材管件  #不锈钢管材  #不锈钢管件  #智能制造",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0114"
-  },
-  {
-   "id": "7702009011968822528",
-   "desc": "给排水行业专家莅临康帕斯总部参观交流 #康帕斯  #第18届给水排水大会  #建筑给排水  #消防管道  #管道系统方案",
-   "status": "pending"
-  },
-  {
-   "id": "7706105636123184384",
-   "desc": "浙江· 宁波｜康帕斯赴约建筑给水排水2026设备展 深耕管路品质，聚焦管路长期可靠性。\\n#康帕斯  #建筑给排水  #消防管道  #设计院  #建筑学会",
-   "status": "pending"
-  },
-  {
-   "id": "7659699299982331187",
-   "desc": "深耕越南市场 8 年！ 客户团到访康帕斯总部开展消防管路全链路技术交流。#康帕斯 始终以本地工程需求为核心，推动产品与服务的持续优化。  #消防管道 #消防喷淋管",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0111"
-  },
-  {
-   "id": "7418898013348728101",
-   "desc": "超耐腐碳钢消防管路系统在实际项目中的应用 #康帕斯 #消防 #消防管道安装 #喷淋系统",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0121"
-  },
-  {
-   "id": "7520521529025727783",
-   "desc": "康帕斯超耐腐碳钢消防管 | 为26栋5层标准化厂房+2栋宿舍楼提供安全可靠的消防系统供水保障 #康帕斯 #消防 #消防安全 #喷淋 #安装现场",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0107"
-  },
-  {
-   "id": "7660434800758623503",
-   "desc": "NFPA 2026，LAS VEGAS 全球布局进阶｜康帕斯亮相美国顶级消防盛会，硬核管路方案适配北美严苛标准。\\n#消防管路  #消防喷淋管  #康帕斯",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0128"
-  },
-  {
-   "id": "7658158168647716131",
-   "desc": "康帕斯携创新管道方案，亮相全球消防行业顶流盛会。 #消防展 #消防管道 #消防喷淋管",
-   "status": "pending"
-  },
-  {
-   "id": "7488658804716932406",
-   "desc": "Hannover Messe 2025 | 欧洲康帕斯亮相德国汉诺威工业博览会 #汉诺威工业博览会 #康帕斯 #展会现场 #管材管件 #全球化",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0104"
-  },
-  {
-   "id": "7346543799943974178",
-   "desc": "AQUApipe在轨道交通中的应用 #康帕斯 #不锈钢管 #管件管材 #地铁 #轨道交通",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0118"
-  },
-  {
-   "id": "7359824106616851751",
-   "desc": "直击2024水协年会现场，康帕斯高光时刻精彩再现！#铝合金管路  #不锈钢管路  #定制管路  #管路系统",
-   "status": "pending"
-  },
-  {
-   "id": "7494568276308069686",
-   "desc": "2025中国水协年会 | 跟随康帕斯直击盛会现场 #康帕斯 #水务 #水协年会 #不锈钢管 #饮用水安全",
-   "status": "pending"
-  },
-  {
-   "id": "7108630980281240839",
-   "desc": "康帕斯股份入驻抖音啦！快来了解我们的一站式绿能工程服务吧！#康帕斯 #康帕斯股份 #康帕斯流体  ",
-   "status": "skip",
-   "note": "Khung hình đã đưa vào kho ảnh reels (dy-lap-ong-nhom-tren-cao, dy-trung-bay-ong-nhom)"
-  },
-  {
-   "id": "7109408000535694629",
-   "desc": "听说康帕斯的海外子公司火了，来了来了，有图有真相 #康帕斯硬实力 #康帕斯超级管道#康帕斯 ",
-   "status": "pending"
-  },
-  {
-   "id": "7701308171993845002",
-   "desc": "深耕十载·合势共进丨康帕斯美国子公司核心团队到访总部 #康帕斯#全球化布局 #消防管道  #海外业务 #不锈钢管",
-   "status": "cho_duyet",
-   "note": "Bài tháng 1/2027: v0125"
-  },
-  {
-   "id": "7416299489478118665",
-   "desc": "重磅消息 | 国家级专精特新“小巨人”企业，康帕斯复核通过！#康帕斯 #国家级专精特新小巨人企业 #专精特新 #实力厂家",
-   "status": "pending"
-  },
-  {
-   "id": "7295304069671963954",
-   "desc": "智融在水 · 质潜于心，直击康帕斯珠海水展精彩瞬间\\n#展会现场 #康帕斯 #不锈钢管 #管件管材 #抱箍",
-   "status": "pending"
-  },
-  {
-   "id": "7700951261226536242",
-   "desc": "第18届建筑给水排水大会在宁波圆满落幕，康帕斯与行业专家共话技术发展\\n#建筑给排水  #消防管道  #设计院  #给排水  #消防管道安装",
-   "status": "pending"
-  },
-  {
-   "id": "7629354539104205745",
-   "desc": "诚邀莅临，共话城镇给排水优质发展 #康帕斯 #不锈钢管 #展会现场 #供水排水 #消防管道",
-   "status": "pending"
-  },
-  {
-   "id": "7473807670265269516",
-   "desc": "管通百业 · 热传万家 | 跟随康帕斯直击中国供热展ISH China & CIHE现场 #康帕斯 #中国供热展 #展会现场 #管材管件",
-   "status": "pending"
-  },
-  {
-   "id": "7370126121947483418",
-   "desc": "展会速递 | 康帕斯亮相ISH中国供热展 #康帕斯 #暖通工程 #展会现场 #超耐腐碳钢",
-   "status": "pending"
-  },
-  {
-   "id": "7703489477133536538",
-   "desc": "陕西·西安丨康帕斯亮相第28届燃气供热展 以可靠燃气输送管路解决方案，守护城市燃气输送安全。\\n#康帕斯#西安燃气展#燃气管路#不锈钢燃气管 #碳钢燃气管",
-   "status": "pending"
-  },
-  {
-   "id": "7509422495200447798",
-   "desc": "WGC · 2025 - 世界燃气大会 | 跟随康帕斯直击盛会现场，用技术保障燃气系统安全运行 #康帕斯 #燃气 #世界燃气大会 #管材管件",
-   "status": "pending"
-  },
-  {
-   "id": "7582506777422515513",
-   "desc": "第27届燃气供热展 | 跟随康帕斯直击盛会现场#康帕斯 #燃气 #第二十七届燃气供热展 #管材管件",
-   "status": "pending"
-  },
-  {
-   "id": "7431128399160118528",
-   "desc": "展会速递 | 创新驱动新质发展 （康帕斯2024年中国国际燃气展览会精彩回顾）#康帕斯 #燃气 #展会现场 #超耐腐碳钢 #不锈钢",
-   "status": "pending"
-  },
-  {
-   "id": "7229593552236334396",
-   "desc": "展会直击！ 康帕斯携卡压系列管路产品亮相中国国际燃气、供热技术与设备展览会#燃气管道 #燃气",
-   "status": "pending"
-  },
-  {
-   "id": "7370125577228979483",
-   "desc": "展会速递 | 康帕斯四川燃协年会精彩回顾 #康帕斯 #四川燃气 #展会现场 #超耐腐碳钢",
-   "status": "pending"
-  },
-  {
-   "id": "7345752306891181339",
-   "desc": "印度康帕斯第九届经销商大会 | 志合心连，携手共进！ #康帕斯 #经销商合作 #印度 #海外",
-   "status": "pending"
-  },
-  {
-   "id": "7457489035519462697",
-   "desc": "乘势而上踏新征，实干创新赢未来 | 康帕斯2024年度销售大会圆满举行！#康帕斯 #年终总结 #会议记录 #2024",
-   "status": "pending"
-  },
-  {
-   "id": "7325764463984954675",
-   "desc": "服务为先 · 点滴为您 | 康帕斯23年年度销售大会圆满举行 #康帕斯 #总结会 #团队力量",
-   "status": "pending"
-  }
- ],
- "douyin_done": [
-  "7712423381613710634",
-  "7704986262368832795",
-  "7710178212923428130",
-  "7305216807864896809"
- ],
- "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
- "lich": {
-  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md. Bài status \"da_len_lich\": YouTube tự đăng, không làm lại; đã qua giờ đăng thì kiểm tra Công khai rồi đổi thành \"posted\". Chỉ dựng bài \"pending\" khi ngày đăng còn tối đa 4 ngày. Từ 24/12: VIDEO THƯỜNG ưu tiên lấy từ Douyin của hãng. Có giọng nói thì lồng tiếng Việt; không có giọng thì thay chữ Trung bằng chữ Việt, giữ nhạc gốc (tools/douyin_vi)."
- },
- "reels": [
-  {
-   "spec": "tools/reels/specs/r01-xu-huong.json",
-   "status": "posted",
-   "ngay": "2026-12-18",
-   "file": "04-ong-nhom-khi-nen.mp4",
-   "url": "https://youtube.com/shorts/wYWak3RRPBw"
-  },
-  {
-   "spec": "tools/reels/specs/r02-thay-ong-thep-ma-kem.json",
-   "status": "posted",
-   "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
-   "file_tiktok": "reel-r02-thay-ong-thep-ma-kem-TIKTOK.mp4",
-   "voice": "tools/reels/specs/r02-adam.wav",
-   "note": "Gửi anh Sơn xem 18/12 tối",
-   "youtube_id": "GK0IrGuiL_g",
-   "title": "Thay ống thép mạ kẽm khí nén bằng ống nhôm AIRpipe – có nên không? #shorts",
-   "uploaded": "2026-12-19 v2 slide 1-2 anh ong thep gi, Riêng tư, chờ anh Sơn duyệt",
-   "youtube_id_cu": "zQaZlYOzvyM (ban cu anh xanh, rieng tu, cho anh Son dong y xoa)",
-   "url": "https://youtube.com/shorts/GK0IrGuiL_g",
-   "posted": "2026-12-19, anh Sơn duyệt trong chat",
-   "ngay": "2026-12-19"
-  },
-  {
-   "spec": "tools/reels/specs/r03-chon-co-ong.json",
-   "status": "posted",
-   "file": "reel-r03-chon-co-ong-b.mp4",
-   "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
-   "voice": "tools/reels/specs/r03-adam.wav",
-   "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
-   "note": "Giọng Adam. 22/12 thay ảnh slide 7 vì trùng r01. Bản cũ 1dfVW0uHLX0 (riêng tư) chưa xóa.",
-   "youtube_id": "0rgRUU66D5o",
-   "uploaded": "2026-12-21 ban 2 anh moi, Riêng tư, chờ anh Sơn duyệt",
-   "ai_label": true,
-   "ngay": "2026-12-22",
-   "youtube_id_cu": "tj6PWG3bMi0 (ban anh cu, rieng tu, cho anh Son dong y xoa)",
-   "url": "https://youtube.com/shorts/0rgRUU66D5o"
-  },
-  {
-   "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
-   "status": "posted",
-   "note": "Mẫu v2 (tools/reels_v2). Giọng NamMinh. Anh Sơn yêu cầu đăng luôn 22/12.",
-   "ngay": "2026-12-22",
-   "youtube_id": "wT52Y1NLbn8",
-   "url": "https://youtube.com/shorts/wT52Y1NLbn8",
-   "file": "reel-r04-phu-kien-ong-nhom.mp4",
-   "file_tiktok": "reel-r04-phu-kien-ong-nhom-TIKTOK.mp4"
-  },
-  {
-   "spec": "tools/reels/specs/r06-nha-may-airpipe.json",
-   "status": "pending",
-   "note": "PHAI doi anh va loi theo check_anh.py (dang trung reels truoc) roi moi dung"
-  },
-  {
-   "spec": "tools/reels/specs/r05-hang-san-kho.json",
-   "status": "cho_anh",
-   "note": "Ảnh kho hiện có là ống thép (màu bạc), không dùng cho reels ống nhôm. Chờ anh Sơn gửi ảnh kho ống nhôm (ống xanh)."
-  }
- ],
- "ke_hoach": [
-  {
-   "ngay": "2026-12-24",
-   "loai": "video",
-   "chu_de": "Ống nhựa PPR có dùng cho khí nén được không?",
-   "bai_web": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html",
-   "cach_lam": "tự dựng",
-   "status": "posted",
-   "file": "10-video-ong-ppr-khi-nen-v2.mp4",
-   "title": "Ống PPR đi hơi máy nén khí được không? Vì sao không nên dùng",
-   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
-   "youtube_id": "ObdCDGk2iEo",
-   "url": "https://youtu.be/ObdCDGk2iEo",
-   "gio_dang": "2026-12-24 18:30 (giờ VN)"
-  },
-  {
-   "ngay": "2026-12-25",
-   "loai": "reel",
-   "chu_de": "Gửi bản vẽ, nhận bảng bóc tách vật tư ống nhôm khí nén",
-   "bai_web": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html",
-   "cach_lam": "mẫu v2",
-   "status": "posted",
-   "file": "11-reel-boc-tach-ong-nhom-v2.mp4",
-   "title": "Bóc tách khối lượng ống khí nén: xưởng 60×30 m cần bao nhiêu cây? #shorts",
-   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
-   "youtube_id": "QoenSGvcEuQ",
-   "url": "https://youtube.com/shorts/QoenSGvcEuQ",
-   "gio_dang": "2026-12-25 18:30 (giờ VN)"
-  },
-  {
-   "ngay": "2026-12-28",
-   "loai": "video",
-   "chu_de": "Ống nhôm khí nén nối máy nén KAESER: đi ống phòng máy thế nào",
-   "bai_web": "https://airpipevn.com/kien-thuc-phong-may-nen-khi.html",
-   "cach_lam": "Douyin 7155660089611816223 + lời Việt",
-   "status": "da_len_lich",
-   "file": "12-video-phong-may-kaeser-v2.mp4",
-   "title": "Thi công đường ống khí nén phòng máy KAESER: 4 điểm cần nhớ",
-   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
-   "youtube_id": "aTTVa2N-da4",
-   "url": "https://youtu.be/aTTVa2N-da4",
-   "gio_dang": "2026-12-28 18:30 (giờ VN)"
-  },
-  {
-   "ngay": "2026-12-29",
-   "loai": "reel",
-   "chu_de": "Khí nén rò rỉ, sụt áp: kiểm tra ở đâu trước?",
-   "bai_web": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html",
-   "cach_lam": "mẫu v2",
-   "status": "da_len_lich",
-   "file": "13-reel-ro-ri-khi-nen-v2.mp4",
-   "title": "Máy nén khí bị yếu hơi, tụt áp? Kiểm tra 3 chỗ này trước #shorts",
-   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
-   "youtube_id": "wUIhn8oQoro",
-   "url": "https://youtube.com/shorts/wUIhn8oQoro",
-   "gio_dang": "2026-12-29 18:30 (giờ VN)"
-  },
-  {
-   "ngay": "2026-12-31",
-   "loai": "video",
-   "chu_de": "Máy nén 37, 55, 75 kW: chọn ống nhôm DN mấy?",
-   "bai_web": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html",
-   "cach_lam": "tự dựng",
-   "status": "da_len_lich",
-   "file": "14-video-chon-dn-37-55-75kw-v2.mp4",
-   "title": "Máy nén khí trục vít 37, 55, 75 kW: đường ống khí nén DN mấy là đủ?",
-   "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
-   "youtube_id": "m99SIzF1gK8",
-   "url": "https://youtu.be/m99SIzF1gK8",
-   "gio_dang": "2026-12-31 18:30 (giờ VN)"
-  },
-  {
-   "ngay": "2027-01-01",
-   "loai": "reel",
-   "chu_de": "Xưởng may đi ống hơi khí nén thế nào để vải không dính dầu? #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "20-reel-xuong-may.mp4",
-   "title": "Xưởng may đi ống hơi khí nén thế nào để vải không dính dầu? #shorts",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "Q6lErLgdRIQ",
-   "url": "https://youtube.com/shorts/Q6lErLgdRIQ"
-  },
-  {
-   "ngay": "2027-01-04",
-   "loai": "video",
-   "chu_de": "Ống hơi khí nén công nghiệp ở châu Âu dùng loại gì? Xem tại Hannover Messe 2025",
-   "bai_web": "https://airpipevn.com/ong-nhom-khi-nen.html",
-   "cach_lam": "Douyin 7488658804716932406 Việt hóa",
-   "status": "da_len_lich",
-   "file": "21-video-hannover-messe-2025.mp4",
-   "title": "Ống hơi khí nén công nghiệp ở châu Âu dùng loại gì? Xem tại Hannover Messe 2025",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "Mu_Fz5yEnWk",
-   "url": "https://youtu.be/Mu_Fz5yEnWk"
-  },
-  {
-   "ngay": "2027-01-05",
-   "loai": "reel",
-   "chu_de": "Cuối xưởng yếu hơi khí nén? Xem lại cách đi đường ống #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "22-reel-mach-vong.mp4",
-   "title": "Cuối xưởng yếu hơi khí nén? Xem lại cách đi đường ống #shorts",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "n4rr1CcyrdE",
-   "url": "https://youtube.com/shorts/n4rr1CcyrdE"
-  },
-  {
-   "ngay": "2027-01-07",
-   "loai": "video",
-   "chu_de": "Thi công PCCC nhà xưởng: đi ống không hàn cho 26 nhà xưởng 5 tầng",
-   "bai_web": "https://airpipevn.com/ong-thep-pccc.html",
-   "cach_lam": "Douyin 7520521529025727783 Việt hóa",
-   "status": "da_len_lich",
-   "file": "23-video-pccc-26-nha-xuong.mp4",
-   "title": "Thi công PCCC nhà xưởng: đi ống không hàn cho 26 nhà xưởng 5 tầng",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "FST9aaMTHas",
-   "url": "https://youtu.be/FST9aaMTHas"
-  },
-  {
-   "ngay": "2027-01-08",
-   "loai": "reel",
-   "chu_de": "1 bar bằng bao nhiêu kg? Đổi nhanh bar, psi, MPa #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-don-vi-ap-suat-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "24-reel-doi-bar.mp4",
-   "title": "1 bar bằng bao nhiêu kg? Đổi nhanh bar, psi, MPa #shorts",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "0NU2L8bHeL4",
-   "url": "https://youtube.com/shorts/0NU2L8bHeL4"
-  },
-  {
-   "ngay": "2027-01-11",
-   "loai": "video",
-   "chu_de": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
-   "bai_web": "https://airpipevn.com/tai-lieu.html",
-   "cach_lam": "Douyin 7659699299982331187 Việt hóa",
-   "status": "da_len_lich",
-   "file": "25-video-khach-viet-nam-xem-nha-may.mp4",
-   "title": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "QqPCAOKTCHc",
-   "url": "https://youtu.be/QqPCAOKTCHc"
-  },
-  {
-   "ngay": "2027-01-12",
-   "loai": "reel",
-   "chu_de": "Thi công đường ống khí nén không cần hàn: 5 bước #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "26-reel-5-buoc-lap-ong.mp4",
-   "title": "Thi công đường ống khí nén không cần hàn: 5 bước #shorts",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "CpPEGZg8BBA",
-   "url": "https://youtube.com/shorts/CpPEGZg8BBA"
-  },
-  {
-   "ngay": "2027-01-14",
-   "loai": "video",
-   "chu_de": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
-   "bai_web": "https://airpipevn.com/ong-inox-aquapipe.html",
-   "cach_lam": "Douyin 7313856619924688162 Việt hóa",
-   "status": "da_len_lich",
-   "file": "27-video-xe-cuon-inox.mp4",
-   "title": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "Tfj8-Uh7df4",
-   "url": "https://youtu.be/Tfj8-Uh7df4"
-  },
-  {
-   "ngay": "2027-01-15",
-   "loai": "reel",
-   "chu_de": "Bình chứa khí nén bao nhiêu lít là đủ? #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-binh-chua-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "28-reel-binh-chua.mp4",
-   "title": "Bình chứa khí nén bao nhiêu lít là đủ? #shorts",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "A6Nd_8sZrUA",
-   "url": "https://youtube.com/shorts/A6Nd_8sZrUA"
-  },
-  {
-   "ngay": "2027-01-18",
-   "loai": "video",
-   "chu_de": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
-   "bai_web": "https://airpipevn.com/giai-phap-nuoc-sach-inox.html",
-   "cach_lam": "Douyin 7346543799943974178 Việt hóa",
-   "status": "da_len_lich",
-   "file": "29-video-ong-inox-metro.mp4",
-   "title": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "baIpc54bb_A",
-   "url": "https://youtu.be/baIpc54bb_A"
-  },
-  {
-   "ngay": "2027-01-19",
-   "loai": "reel",
-   "chu_de": "Có máy sấy mà khí nén vẫn ra nước? Kiểm tra 4 chỗ này #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-diem-suong-may-say-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "30-reel-khi-nen-lan-nuoc.mp4",
-   "title": "Có máy sấy mà khí nén vẫn ra nước? Kiểm tra 4 chỗ này #shorts",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "2hpl8pVGKtM",
-   "url": "https://youtube.com/shorts/2hpl8pVGKtM"
-  },
-  {
-   "ngay": "2027-01-21",
-   "loai": "video",
-   "chu_de": "Cách nối ống PCCC không cần hàn, không tiện ren: DN15 đến DN250",
-   "bai_web": "https://airpipevn.com/kien-thuc-bam-ep-hay-coupling.html",
-   "cach_lam": "Douyin 7418898013348728101 Việt hóa",
-   "status": "da_len_lich",
-   "file": "31-video-noi-ong-pccc.mp4",
-   "title": "Cách nối ống PCCC không cần hàn, không tiện ren: DN15 đến DN250",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "Rzeg6p8bXzE",
-   "url": "https://youtu.be/Rzeg6p8bXzE"
-  },
-  {
-   "ngay": "2027-01-22",
-   "loai": "reel",
-   "chu_de": "Thay đường ống khí nén cũ mà không dừng nhà máy #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-cai-tao-duong-ong-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "32-reel-cai-tao.mp4",
-   "title": "Thay đường ống khí nén cũ mà không dừng nhà máy #shorts",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "ZYcVOa4twIs",
-   "url": "https://youtube.com/shorts/ZYcVOa4twIs"
-  },
-  {
-   "ngay": "2027-01-25",
-   "loai": "video",
-   "chu_de": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
-   "bai_web": "https://airpipevn.com/giai-phap.html",
-   "cach_lam": "Douyin 7701308171993845002 Việt hóa",
-   "status": "da_len_lich",
-   "file": "33-video-ben-trong-nha-may.mp4",
-   "title": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "itnLxFUUKr4",
-   "url": "https://youtu.be/itnLxFUUKr4"
-  },
-  {
-   "ngay": "2027-01-26",
-   "loai": "reel",
-   "chu_de": "Bảo trì máy nén khí mà quên đường ống? Lịch kiểm tra đây #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "34-reel-bao-tri.mp4",
-   "title": "Bảo trì máy nén khí mà quên đường ống? Lịch kiểm tra đây #shorts",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "Wm4q-3Pwvxo",
-   "url": "https://youtube.com/shorts/Wm4q-3Pwvxo"
-  },
-  {
-   "ngay": "2027-01-28",
-   "loai": "video",
-   "chu_de": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
-   "bai_web": "https://airpipevn.com/giai-phap-pccc-noi-ep.html",
-   "cach_lam": "Douyin 7660434800758623503 Việt hóa",
-   "status": "da_len_lich",
-   "file": "35-video-nfpa-2026.mp4",
-   "title": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "kMS0GhsUzxw",
-   "url": "https://youtu.be/kMS0GhsUzxw"
-  },
-  {
-   "ngay": "2027-01-29",
-   "loai": "reel",
-   "chu_de": "Súng vặn ốc bằng hơi bị yếu? Đừng vội tăng áp máy nén #shorts",
-   "bai_web": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html",
-   "cach_lam": "anh_that/thang1",
-   "status": "da_len_lich",
-   "file": "36-reel-gara-o-to.mp4",
-   "title": "Súng vặn ốc bằng hơi bị yếu? Đừng vội tăng áp máy nén #shorts",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
-   "youtube_id": "65FRCphSxVU",
-   "url": "https://youtube.com/shorts/65FRCphSxVU"
-  }
- ]
+  "_huong_dan": "Mỗi mục là 1 video chờ đăng YouTube. status: pending = chờ đăng, posted = đã đăng. File mp4 nằm cùng nhánh video-queue. Chỉ thêm video đã được Mr Minh Sơn duyệt nội dung.",
+  "items": [
+    {
+      "file": "04-ong-nhom-khi-nen.mp4",
+      "status": "posted",
+      "posted_at": "2026-12-18",
+      "url": "https://youtube.com/shorts/wYWak3RRPBw",
+      "title": "Ống nhôm khí nén AIRpipe – lắp không hàn, áp suất tới 16 bar #shorts",
+      "tags": [
+        "ống nhôm khí nén",
+        "đường ống khí nén",
+        "ống khí nén nhà xưởng",
+        "AIRpipe",
+        "AIRpipe Việt Nam",
+        "ống nhôm AIRpipe",
+        "hệ thống khí nén"
+      ],
+      "ai_label": true
+    },
+    {
+      "file": "05-khach-tham-nha-may-airpipe.mp4",
+      "status": "posted",
+      "posted_at": "2026-12-18",
+      "url": "https://youtu.be/68BFq5kDWFQ",
+      "type": "video ngang",
+      "source": "Douyin 康帕斯 (7712423381613710634), them logo + Zalo/web",
+      "title": "Đoàn Chủ đầu tư & Tổng thầu Việt Nam thăm trụ sở và nhà máy AIRpipe",
+      "ai_label": false
+    },
+    {
+      "file": "07-airpipe-comvac-asia-2026.mp4",
+      "status": "posted",
+      "posted_at": "2026-12-18",
+      "url": "https://youtu.be/ND540iPOOyc",
+      "source": "douyin 7704986262368832795",
+      "title": "AIRpipe tại ComVac Asia 2026 – Triển lãm máy nén khí Thượng Hải | Hệ ống khí nén AIRpipe",
+      "ai_label": false
+    }
+  ],
+  "douyin_channel": {
+    "name": "康帕斯股份 (AIRpipeGroup)",
+    "sec_uid": "MS4wLjABAAAAUlVrnEniZxx-4hoRwKFzbq-QRMBh50c0WBk0xxMofPgQDBlp7BE20KMLrlQS2vM2"
+  },
+  "douyin_queue": [
+    {
+      "id": "7271441101284822307",
+      "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之Gardner Denver #铝合金管路   #铝合金管路系统   #压缩空气管路",
+      "status": "posted",
+      "file": "08-case-gardner-denver-ong-nhom.mp4",
+      "youtube_id": "6o9zbR2jkWI",
+      "title": "Ống nhôm khí nén AIRpipe kết nối máy nén khí Gardner Denver | Case thực tế",
+      "uploaded": "2026-12-21, Riêng tư, chờ anh Sơn duyệt",
+      "ai_label": false,
+      "note": "Gốc dọc 38 giây, chữ Trung; dựng lại khung ngang bằng tools/dy_case_ngang.py, giữ nhạc gốc",
+      "ngay": "2026-12-22",
+      "posted_at": "2026-12-22",
+      "url": "https://youtu.be/6o9zbR2jkWI"
+    },
+    {
+      "id": "7710178212923428130",
+      "desc": "深耕全球，共谋新局丨康帕斯欧洲子公司团队赴中国总部交流 #康帕斯#全球化布局  #消防管道  #压缩空气管道 #海外子公司",
+      "status": "posted",
+      "youtube_id": "IyCrIIPgTos",
+      "file": "08-doan-airpipe-chau-au-tham-tru-so.mp4",
+      "ngay": "2026-12-22",
+      "title": "Đội ngũ AIRpipe châu Âu thăm trụ sở AIRpipe | Hệ ống khí nén, ống nhôm khí nén",
+      "note": "Cắt bỏ thẻ logo 康帕斯 cuối video (từ 42,9 s), giữ nhạc gốc, thêm logo + Zalo/web",
+      "url": "https://youtu.be/IyCrIIPgTos",
+      "posted_at": "2026-12-22"
+    },
+    {
+      "id": "7259576082012147003",
+      "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之开山 KAISHAN#铝合金管路  #铝合金管路系统  #压缩空气管路",
+      "status": "skip",
+      "note": "Khung hình đã dùng trong video 31/12 và reels tháng 1"
+    },
+    {
+      "id": "7520050705743236371",
+      "desc": "康帕斯总部-3号生产基地 | 历时400天，顺利封顶 #康帕斯 #企业实力 #城市建设",
+      "status": "skip",
+      "note": "22/12: chỉ cảnh công trường xây dựng nhà xưởng (flycam), không có ống, chữ Trung lớn – không hợp kênh ống khí nén"
+    },
+    {
+      "id": "7176816630230453541",
+      "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之寿力 SULLAIR#铝合金管道 #压缩空气管路 #空压机",
+      "status": "skip",
+      "note": "Khung hình đã dùng làm ảnh reels r04 (dy-sullair-*), không đăng thành video dài để tránh lặp hình"
+    },
+    {
+      "id": "7305216807864896809",
+      "desc": "专业”智”造|自动化制管线助力行业新发展！#康帕斯  #管材管件 #不锈钢管材 #不锈钢管件 #智能制造",
+      "status": "posted",
+      "file": "09-day-chuyen-san-xuat-ong-airpipe-vi.mp4",
+      "ngay": "2026-12-22",
+      "ai_label": false,
+      "note": "Không có lời nói, giữ nhạc gốc; cắt thẻ logo 康帕斯 cuối (từ 48,4 s); thêm logo + Zalo/web. Dây chuyền ống INOX.",
+      "youtube_id": "WD7-zSb4q70",
+      "title": "Dây chuyền tự động sản xuất ống inox AIRpipe | Nhà máy ống & hệ ống khí nén AIRpipe",
+      "uploaded": "2026-12-22, Riêng tư, chờ anh Sơn duyệt. Bản phụ đề Việt: chữ Trung được làm mờ, thay bằng chữ Việt (tools/dy_vsub.py); ngôn ngữ video Tiếng Việt; có phụ đề Tiếng Việt trên YouTube",
+      "srt": "09-day-chuyen-san-xuat-ong-airpipe-vi.srt",
+      "ban_cu": "mRgQyaiy9Jg (riêng tư, không phụ đề) – chưa xóa, chờ anh Sơn đồng ý",
+      "url": "https://youtu.be/WD7-zSb4q70",
+      "posted_at": "2026-12-22"
+    },
+    {
+      "id": "7155660089611816223",
+      "desc": "康帕斯铝合金管路案例分享：品牌空压机的应用之KAESER#铝合金管 #铝合金管道 #压缩空气管路 ",
+      "status": "cho_duyet",
+      "file": "12-video-phong-may-kaeser.mp4",
+      "note": "Dựng lại từ ảnh trong video, xem ke_hoach"
+    },
+    {
+      "id": "7158714279347178765",
+      "desc": "AIRpipe颇具科技感的展位设计让观众印象深刻。我们的创造力不仅仅体现在产品上，步履不停，创新不止！#展会 #压缩空气管道#铝合金管道   ",
+      "status": "pending"
+    },
+    {
+      "id": "7111258404592700685",
+      "desc": "掌握核心技术，引领行业健康、稳定发展，坚持高标准、高品质，为客户提供优质的产品和服务#康帕斯 #铝合金管 #桥架 ",
+      "status": "pending"
+    },
+    {
+      "id": "7199441611254779194",
+      "desc": "祝贺印度康帕斯第8届经销商会议圆满成功#铝合金管 #铝合金管道 #压缩空气管路",
+      "status": "pending"
+    },
+    {
+      "id": "7313856619924688162",
+      "desc": "专业”智”造|数字化分条线塑高效生产新格局！ #康帕斯   #管材管件  #不锈钢管材  #不锈钢管件  #智能制造",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0114"
+    },
+    {
+      "id": "7702009011968822528",
+      "desc": "给排水行业专家莅临康帕斯总部参观交流 #康帕斯  #第18届给水排水大会  #建筑给排水  #消防管道  #管道系统方案",
+      "status": "pending"
+    },
+    {
+      "id": "7706105636123184384",
+      "desc": "浙江· 宁波｜康帕斯赴约建筑给水排水2026设备展 深耕管路品质，聚焦管路长期可靠性。\\n#康帕斯  #建筑给排水  #消防管道  #设计院  #建筑学会",
+      "status": "pending"
+    },
+    {
+      "id": "7659699299982331187",
+      "desc": "深耕越南市场 8 年！ 客户团到访康帕斯总部开展消防管路全链路技术交流。#康帕斯 始终以本地工程需求为核心，推动产品与服务的持续优化。  #消防管道 #消防喷淋管",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0111"
+    },
+    {
+      "id": "7418898013348728101",
+      "desc": "超耐腐碳钢消防管路系统在实际项目中的应用 #康帕斯 #消防 #消防管道安装 #喷淋系统",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0121"
+    },
+    {
+      "id": "7520521529025727783",
+      "desc": "康帕斯超耐腐碳钢消防管 | 为26栋5层标准化厂房+2栋宿舍楼提供安全可靠的消防系统供水保障 #康帕斯 #消防 #消防安全 #喷淋 #安装现场",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0107"
+    },
+    {
+      "id": "7660434800758623503",
+      "desc": "NFPA 2026，LAS VEGAS 全球布局进阶｜康帕斯亮相美国顶级消防盛会，硬核管路方案适配北美严苛标准。\\n#消防管路  #消防喷淋管  #康帕斯",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0128"
+    },
+    {
+      "id": "7658158168647716131",
+      "desc": "康帕斯携创新管道方案，亮相全球消防行业顶流盛会。 #消防展 #消防管道 #消防喷淋管",
+      "status": "pending"
+    },
+    {
+      "id": "7488658804716932406",
+      "desc": "Hannover Messe 2025 | 欧洲康帕斯亮相德国汉诺威工业博览会 #汉诺威工业博览会 #康帕斯 #展会现场 #管材管件 #全球化",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0104"
+    },
+    {
+      "id": "7346543799943974178",
+      "desc": "AQUApipe在轨道交通中的应用 #康帕斯 #不锈钢管 #管件管材 #地铁 #轨道交通",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0118"
+    },
+    {
+      "id": "7359824106616851751",
+      "desc": "直击2024水协年会现场，康帕斯高光时刻精彩再现！#铝合金管路  #不锈钢管路  #定制管路  #管路系统",
+      "status": "pending"
+    },
+    {
+      "id": "7494568276308069686",
+      "desc": "2025中国水协年会 | 跟随康帕斯直击盛会现场 #康帕斯 #水务 #水协年会 #不锈钢管 #饮用水安全",
+      "status": "pending"
+    },
+    {
+      "id": "7108630980281240839",
+      "desc": "康帕斯股份入驻抖音啦！快来了解我们的一站式绿能工程服务吧！#康帕斯 #康帕斯股份 #康帕斯流体  ",
+      "status": "skip",
+      "note": "Khung hình đã đưa vào kho ảnh reels (dy-lap-ong-nhom-tren-cao, dy-trung-bay-ong-nhom)"
+    },
+    {
+      "id": "7109408000535694629",
+      "desc": "听说康帕斯的海外子公司火了，来了来了，有图有真相 #康帕斯硬实力 #康帕斯超级管道#康帕斯 ",
+      "status": "pending"
+    },
+    {
+      "id": "7701308171993845002",
+      "desc": "深耕十载·合势共进丨康帕斯美国子公司核心团队到访总部 #康帕斯#全球化布局 #消防管道  #海外业务 #不锈钢管",
+      "status": "cho_duyet",
+      "note": "Bài tháng 1/2027: v0125"
+    },
+    {
+      "id": "7416299489478118665",
+      "desc": "重磅消息 | 国家级专精特新“小巨人”企业，康帕斯复核通过！#康帕斯 #国家级专精特新小巨人企业 #专精特新 #实力厂家",
+      "status": "pending"
+    },
+    {
+      "id": "7295304069671963954",
+      "desc": "智融在水 · 质潜于心，直击康帕斯珠海水展精彩瞬间\\n#展会现场 #康帕斯 #不锈钢管 #管件管材 #抱箍",
+      "status": "pending"
+    },
+    {
+      "id": "7700951261226536242",
+      "desc": "第18届建筑给水排水大会在宁波圆满落幕，康帕斯与行业专家共话技术发展\\n#建筑给排水  #消防管道  #设计院  #给排水  #消防管道安装",
+      "status": "pending"
+    },
+    {
+      "id": "7629354539104205745",
+      "desc": "诚邀莅临，共话城镇给排水优质发展 #康帕斯 #不锈钢管 #展会现场 #供水排水 #消防管道",
+      "status": "pending"
+    },
+    {
+      "id": "7473807670265269516",
+      "desc": "管通百业 · 热传万家 | 跟随康帕斯直击中国供热展ISH China & CIHE现场 #康帕斯 #中国供热展 #展会现场 #管材管件",
+      "status": "pending"
+    },
+    {
+      "id": "7370126121947483418",
+      "desc": "展会速递 | 康帕斯亮相ISH中国供热展 #康帕斯 #暖通工程 #展会现场 #超耐腐碳钢",
+      "status": "pending"
+    },
+    {
+      "id": "7703489477133536538",
+      "desc": "陕西·西安丨康帕斯亮相第28届燃气供热展 以可靠燃气输送管路解决方案，守护城市燃气输送安全。\\n#康帕斯#西安燃气展#燃气管路#不锈钢燃气管 #碳钢燃气管",
+      "status": "pending"
+    },
+    {
+      "id": "7509422495200447798",
+      "desc": "WGC · 2025 - 世界燃气大会 | 跟随康帕斯直击盛会现场，用技术保障燃气系统安全运行 #康帕斯 #燃气 #世界燃气大会 #管材管件",
+      "status": "pending"
+    },
+    {
+      "id": "7582506777422515513",
+      "desc": "第27届燃气供热展 | 跟随康帕斯直击盛会现场#康帕斯 #燃气 #第二十七届燃气供热展 #管材管件",
+      "status": "pending"
+    },
+    {
+      "id": "7431128399160118528",
+      "desc": "展会速递 | 创新驱动新质发展 （康帕斯2024年中国国际燃气展览会精彩回顾）#康帕斯 #燃气 #展会现场 #超耐腐碳钢 #不锈钢",
+      "status": "pending"
+    },
+    {
+      "id": "7229593552236334396",
+      "desc": "展会直击！ 康帕斯携卡压系列管路产品亮相中国国际燃气、供热技术与设备展览会#燃气管道 #燃气",
+      "status": "pending"
+    },
+    {
+      "id": "7370125577228979483",
+      "desc": "展会速递 | 康帕斯四川燃协年会精彩回顾 #康帕斯 #四川燃气 #展会现场 #超耐腐碳钢",
+      "status": "pending"
+    },
+    {
+      "id": "7345752306891181339",
+      "desc": "印度康帕斯第九届经销商大会 | 志合心连，携手共进！ #康帕斯 #经销商合作 #印度 #海外",
+      "status": "pending"
+    },
+    {
+      "id": "7457489035519462697",
+      "desc": "乘势而上踏新征，实干创新赢未来 | 康帕斯2024年度销售大会圆满举行！#康帕斯 #年终总结 #会议记录 #2024",
+      "status": "pending"
+    },
+    {
+      "id": "7325764463984954675",
+      "desc": "服务为先 · 点滴为您 | 康帕斯23年年度销售大会圆满举行 #康帕斯 #总结会 #团队力量",
+      "status": "pending"
+    }
+  ],
+  "douyin_done": [
+    "7712423381613710634",
+    "7704986262368832795",
+    "7710178212923428130",
+    "7305216807864896809"
+  ],
+  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
+  "lich": {
+    "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md. Bài status \"da_len_lich\": YouTube tự đăng, không làm lại; đã qua giờ đăng thì kiểm tra Công khai rồi đổi thành \"posted\". Chỉ dựng bài \"pending\" khi ngày đăng còn tối đa 4 ngày. Từ 24/12: VIDEO THƯỜNG ưu tiên lấy từ Douyin của hãng. Có giọng nói thì lồng tiếng Việt; không có giọng thì thay chữ Trung bằng chữ Việt, giữ nhạc gốc (tools/douyin_vi)."
+  },
+  "reels": [
+    {
+      "spec": "tools/reels/specs/r01-xu-huong.json",
+      "status": "posted",
+      "ngay": "2026-12-18",
+      "file": "04-ong-nhom-khi-nen.mp4",
+      "url": "https://youtube.com/shorts/wYWak3RRPBw"
+    },
+    {
+      "spec": "tools/reels/specs/r02-thay-ong-thep-ma-kem.json",
+      "status": "posted",
+      "file": "reel-r02-thay-ong-thep-ma-kem.mp4",
+      "file_tiktok": "reel-r02-thay-ong-thep-ma-kem-TIKTOK.mp4",
+      "voice": "tools/reels/specs/r02-adam.wav",
+      "note": "Gửi anh Sơn xem 18/12 tối",
+      "youtube_id": "GK0IrGuiL_g",
+      "title": "Thay ống thép mạ kẽm khí nén bằng ống nhôm AIRpipe – có nên không? #shorts",
+      "uploaded": "2026-12-19 v2 slide 1-2 anh ong thep gi, Riêng tư, chờ anh Sơn duyệt",
+      "youtube_id_cu": "zQaZlYOzvyM (ban cu anh xanh, rieng tu, cho anh Son dong y xoa)",
+      "url": "https://youtube.com/shorts/GK0IrGuiL_g",
+      "posted": "2026-12-19, anh Sơn duyệt trong chat",
+      "ngay": "2026-12-19"
+    },
+    {
+      "spec": "tools/reels/specs/r03-chon-co-ong.json",
+      "status": "posted",
+      "file": "reel-r03-chon-co-ong-b.mp4",
+      "file_tiktok": "reel-r03-chon-co-ong-TIKTOK.mp4",
+      "voice": "tools/reels/specs/r03-adam.wav",
+      "title": "Ống nhôm khí nén AIRpipe DN20–DN200: chọn cỡ ống thế nào? #shorts",
+      "note": "Giọng Adam. 22/12 thay ảnh slide 7 vì trùng r01. Bản cũ 1dfVW0uHLX0 (riêng tư) chưa xóa.",
+      "youtube_id": "0rgRUU66D5o",
+      "uploaded": "2026-12-21 ban 2 anh moi, Riêng tư, chờ anh Sơn duyệt",
+      "ai_label": true,
+      "ngay": "2026-12-22",
+      "youtube_id_cu": "tj6PWG3bMi0 (ban anh cu, rieng tu, cho anh Son dong y xoa)",
+      "url": "https://youtube.com/shorts/0rgRUU66D5o"
+    },
+    {
+      "spec": "tools/reels/specs/r04-phu-kien-dong-bo.json",
+      "status": "posted",
+      "note": "Mẫu v2 (tools/reels_v2). Giọng NamMinh. Anh Sơn yêu cầu đăng luôn 22/12.",
+      "ngay": "2026-12-22",
+      "youtube_id": "wT52Y1NLbn8",
+      "url": "https://youtube.com/shorts/wT52Y1NLbn8",
+      "file": "reel-r04-phu-kien-ong-nhom.mp4",
+      "file_tiktok": "reel-r04-phu-kien-ong-nhom-TIKTOK.mp4"
+    },
+    {
+      "spec": "tools/reels/specs/r06-nha-may-airpipe.json",
+      "status": "pending",
+      "note": "PHAI doi anh va loi theo check_anh.py (dang trung reels truoc) roi moi dung"
+    },
+    {
+      "spec": "tools/reels/specs/r05-hang-san-kho.json",
+      "status": "cho_anh",
+      "note": "Ảnh kho hiện có là ống thép (màu bạc), không dùng cho reels ống nhôm. Chờ anh Sơn gửi ảnh kho ống nhôm (ống xanh)."
+    }
+  ],
+  "ke_hoach": [
+    {
+      "ngay": "2026-12-24",
+      "loai": "video",
+      "chu_de": "Ống nhựa PPR có dùng cho khí nén được không?",
+      "bai_web": "https://airpipevn.com/kien-thuc-ong-ppr-khi-nen.html",
+      "cach_lam": "tự dựng",
+      "status": "posted",
+      "file": "10-video-ong-ppr-khi-nen-v2.mp4",
+      "title": "Ống PPR đi hơi máy nén khí được không? Vì sao không nên dùng",
+      "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+      "youtube_id": "ObdCDGk2iEo",
+      "url": "https://youtu.be/ObdCDGk2iEo",
+      "gio_dang": "2026-12-24 18:30 (giờ VN)"
+    },
+    {
+      "ngay": "2026-12-25",
+      "loai": "reel",
+      "chu_de": "Gửi bản vẽ, nhận bảng bóc tách vật tư ống nhôm khí nén",
+      "bai_web": "https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html",
+      "cach_lam": "mẫu v2",
+      "status": "posted",
+      "file": "11-reel-boc-tach-ong-nhom-v2.mp4",
+      "title": "Bóc tách khối lượng ống khí nén: xưởng 60×30 m cần bao nhiêu cây? #shorts",
+      "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+      "youtube_id": "QoenSGvcEuQ",
+      "url": "https://youtube.com/shorts/QoenSGvcEuQ",
+      "gio_dang": "2026-12-25 18:30 (giờ VN)"
+    },
+    {
+      "ngay": "2026-12-28",
+      "loai": "video",
+      "chu_de": "Ống nhôm khí nén nối máy nén KAESER: đi ống phòng máy thế nào",
+      "bai_web": "https://airpipevn.com/kien-thuc-phong-may-nen-khi.html",
+      "cach_lam": "Douyin 7155660089611816223 + lời Việt",
+      "status": "posted",
+      "file": "12-video-phong-may-kaeser-v2.mp4",
+      "title": "Thi công đường ống khí nén phòng máy KAESER: 4 điểm cần nhớ",
+      "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+      "youtube_id": "aTTVa2N-da4",
+      "url": "https://youtu.be/aTTVa2N-da4",
+      "gio_dang": "2026-12-28 18:30 (giờ VN)",
+      "ngay_dang": "2026-12-28",
+      "kiem_tra": "2026-12-29: oEmbed cong khai"
+    },
+    {
+      "ngay": "2026-12-29",
+      "loai": "reel",
+      "chu_de": "Khí nén rò rỉ, sụt áp: kiểm tra ở đâu trước?",
+      "bai_web": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html",
+      "cach_lam": "mẫu v2",
+      "status": "da_len_lich",
+      "file": "13-reel-ro-ri-khi-nen-v2.mp4",
+      "title": "Máy nén khí bị yếu hơi, tụt áp? Kiểm tra 3 chỗ này trước #shorts",
+      "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+      "youtube_id": "wUIhn8oQoro",
+      "url": "https://youtube.com/shorts/wUIhn8oQoro",
+      "gio_dang": "2026-12-29 18:30 (giờ VN)"
+    },
+    {
+      "ngay": "2026-12-31",
+      "loai": "video",
+      "chu_de": "Máy nén 37, 55, 75 kW: chọn ống nhôm DN mấy?",
+      "bai_web": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html",
+      "cach_lam": "tự dựng",
+      "status": "da_len_lich",
+      "file": "14-video-chon-dn-37-55-75kw-v2.mp4",
+      "title": "Máy nén khí trục vít 37, 55, 75 kW: đường ống khí nén DN mấy là đủ?",
+      "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
+      "youtube_id": "m99SIzF1gK8",
+      "url": "https://youtu.be/m99SIzF1gK8",
+      "gio_dang": "2026-12-31 18:30 (giờ VN)"
+    },
+    {
+      "ngay": "2027-01-01",
+      "loai": "reel",
+      "chu_de": "Xưởng may đi ống hơi khí nén thế nào để vải không dính dầu? #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "20-reel-xuong-may.mp4",
+      "title": "Xưởng may đi ống hơi khí nén thế nào để vải không dính dầu? #shorts",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "Q6lErLgdRIQ",
+      "url": "https://youtube.com/shorts/Q6lErLgdRIQ"
+    },
+    {
+      "ngay": "2027-01-04",
+      "loai": "video",
+      "chu_de": "Ống hơi khí nén công nghiệp ở châu Âu dùng loại gì? Xem tại Hannover Messe 2025",
+      "bai_web": "https://airpipevn.com/ong-nhom-khi-nen.html",
+      "cach_lam": "Douyin 7488658804716932406 Việt hóa",
+      "status": "da_len_lich",
+      "file": "21-video-hannover-messe-2025.mp4",
+      "title": "Ống hơi khí nén công nghiệp ở châu Âu dùng loại gì? Xem tại Hannover Messe 2025",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "Mu_Fz5yEnWk",
+      "url": "https://youtu.be/Mu_Fz5yEnWk"
+    },
+    {
+      "ngay": "2027-01-05",
+      "loai": "reel",
+      "chu_de": "Cuối xưởng yếu hơi khí nén? Xem lại cách đi đường ống #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "22-reel-mach-vong.mp4",
+      "title": "Cuối xưởng yếu hơi khí nén? Xem lại cách đi đường ống #shorts",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "n4rr1CcyrdE",
+      "url": "https://youtube.com/shorts/n4rr1CcyrdE"
+    },
+    {
+      "ngay": "2027-01-07",
+      "loai": "video",
+      "chu_de": "Thi công PCCC nhà xưởng: đi ống không hàn cho 26 nhà xưởng 5 tầng",
+      "bai_web": "https://airpipevn.com/ong-thep-pccc.html",
+      "cach_lam": "Douyin 7520521529025727783 Việt hóa",
+      "status": "da_len_lich",
+      "file": "23-video-pccc-26-nha-xuong.mp4",
+      "title": "Thi công PCCC nhà xưởng: đi ống không hàn cho 26 nhà xưởng 5 tầng",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "FST9aaMTHas",
+      "url": "https://youtu.be/FST9aaMTHas"
+    },
+    {
+      "ngay": "2027-01-08",
+      "loai": "reel",
+      "chu_de": "1 bar bằng bao nhiêu kg? Đổi nhanh bar, psi, MPa #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-don-vi-ap-suat-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "24-reel-doi-bar.mp4",
+      "title": "1 bar bằng bao nhiêu kg? Đổi nhanh bar, psi, MPa #shorts",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "0NU2L8bHeL4",
+      "url": "https://youtube.com/shorts/0NU2L8bHeL4"
+    },
+    {
+      "ngay": "2027-01-11",
+      "loai": "video",
+      "chu_de": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
+      "bai_web": "https://airpipevn.com/tai-lieu.html",
+      "cach_lam": "Douyin 7659699299982331187 Việt hóa",
+      "status": "da_len_lich",
+      "file": "25-video-khach-viet-nam-xem-nha-may.mp4",
+      "title": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "QqPCAOKTCHc",
+      "url": "https://youtu.be/QqPCAOKTCHc"
+    },
+    {
+      "ngay": "2027-01-12",
+      "loai": "reel",
+      "chu_de": "Thi công đường ống khí nén không cần hàn: 5 bước #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "26-reel-5-buoc-lap-ong.mp4",
+      "title": "Thi công đường ống khí nén không cần hàn: 5 bước #shorts",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "CpPEGZg8BBA",
+      "url": "https://youtube.com/shorts/CpPEGZg8BBA"
+    },
+    {
+      "ngay": "2027-01-14",
+      "loai": "video",
+      "chu_de": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
+      "bai_web": "https://airpipevn.com/ong-inox-aquapipe.html",
+      "cach_lam": "Douyin 7313856619924688162 Việt hóa",
+      "status": "da_len_lich",
+      "file": "27-video-xe-cuon-inox.mp4",
+      "title": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "Tfj8-Uh7df4",
+      "url": "https://youtu.be/Tfj8-Uh7df4"
+    },
+    {
+      "ngay": "2027-01-15",
+      "loai": "reel",
+      "chu_de": "Bình chứa khí nén bao nhiêu lít là đủ? #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-binh-chua-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "28-reel-binh-chua.mp4",
+      "title": "Bình chứa khí nén bao nhiêu lít là đủ? #shorts",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "A6Nd_8sZrUA",
+      "url": "https://youtube.com/shorts/A6Nd_8sZrUA"
+    },
+    {
+      "ngay": "2027-01-18",
+      "loai": "video",
+      "chu_de": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
+      "bai_web": "https://airpipevn.com/giai-phap-nuoc-sach-inox.html",
+      "cach_lam": "Douyin 7346543799943974178 Việt hóa",
+      "status": "da_len_lich",
+      "file": "29-video-ong-inox-metro.mp4",
+      "title": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
+      "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "baIpc54bb_A",
+      "url": "https://youtu.be/baIpc54bb_A"
+    },
+    {
+      "ngay": "2027-01-19",
+      "loai": "reel",
+      "chu_de": "Có máy sấy mà khí nén vẫn ra nước? Kiểm tra 4 chỗ này #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-diem-suong-may-say-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "30-reel-khi-nen-lan-nuoc.mp4",
+      "title": "Có máy sấy mà khí nén vẫn ra nước? Kiểm tra 4 chỗ này #shorts",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "2hpl8pVGKtM",
+      "url": "https://youtube.com/shorts/2hpl8pVGKtM"
+    },
+    {
+      "ngay": "2027-01-21",
+      "loai": "video",
+      "chu_de": "Cách nối ống PCCC không cần hàn, không tiện ren: DN15 đến DN250",
+      "bai_web": "https://airpipevn.com/kien-thuc-bam-ep-hay-coupling.html",
+      "cach_lam": "Douyin 7418898013348728101 Việt hóa",
+      "status": "da_len_lich",
+      "file": "31-video-noi-ong-pccc.mp4",
+      "title": "Cách nối ống PCCC không cần hàn, không tiện ren: DN15 đến DN250",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "Rzeg6p8bXzE",
+      "url": "https://youtu.be/Rzeg6p8bXzE"
+    },
+    {
+      "ngay": "2027-01-22",
+      "loai": "reel",
+      "chu_de": "Thay đường ống khí nén cũ mà không dừng nhà máy #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-cai-tao-duong-ong-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "32-reel-cai-tao.mp4",
+      "title": "Thay đường ống khí nén cũ mà không dừng nhà máy #shorts",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "ZYcVOa4twIs",
+      "url": "https://youtube.com/shorts/ZYcVOa4twIs"
+    },
+    {
+      "ngay": "2027-01-25",
+      "loai": "video",
+      "chu_de": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
+      "bai_web": "https://airpipevn.com/giai-phap.html",
+      "cach_lam": "Douyin 7701308171993845002 Việt hóa",
+      "status": "da_len_lich",
+      "file": "33-video-ben-trong-nha-may.mp4",
+      "title": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "itnLxFUUKr4",
+      "url": "https://youtu.be/itnLxFUUKr4"
+    },
+    {
+      "ngay": "2027-01-26",
+      "loai": "reel",
+      "chu_de": "Bảo trì máy nén khí mà quên đường ống? Lịch kiểm tra đây #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "34-reel-bao-tri.mp4",
+      "title": "Bảo trì máy nén khí mà quên đường ống? Lịch kiểm tra đây #shorts",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "Wm4q-3Pwvxo",
+      "url": "https://youtube.com/shorts/Wm4q-3Pwvxo"
+    },
+    {
+      "ngay": "2027-01-28",
+      "loai": "video",
+      "chu_de": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
+      "bai_web": "https://airpipevn.com/giai-phap-pccc-noi-ep.html",
+      "cach_lam": "Douyin 7660434800758623503 Việt hóa",
+      "status": "da_len_lich",
+      "file": "35-video-nfpa-2026.mp4",
+      "title": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "kMS0GhsUzxw",
+      "url": "https://youtu.be/kMS0GhsUzxw"
+    },
+    {
+      "ngay": "2027-01-29",
+      "loai": "reel",
+      "chu_de": "Súng vặn ốc bằng hơi bị yếu? Đừng vội tăng áp máy nén #shorts",
+      "bai_web": "https://airpipevn.com/kien-thuc-khi-nen-xuong-co-khi-gara.html",
+      "cach_lam": "anh_that/thang1",
+      "status": "da_len_lich",
+      "file": "36-reel-gara-o-to.mp4",
+      "title": "Súng vặn ốc bằng hơi bị yếu? Đừng vội tăng áp máy nén #shorts",
+      "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+      "youtube_id": "65FRCphSxVU",
+      "url": "https://youtube.com/shorts/65FRCphSxVU"
+    }
+  ]
 }
