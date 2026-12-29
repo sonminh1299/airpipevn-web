@@ -1,18 +1,27 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index bd390d8..f29b189 100644
+index 4a0fe5c..24af2a6 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
-@@ -122,7 +122,7 @@
+@@ -138,7 +138,7 @@
+ <div class="table-wrap"><table class="t"><thead><tr><th>Câu hỏi</th><th>Trả lời ngắn</th><th>Căn cứ, xem thêm</th></tr></thead><tbody>
+ <tr><td>Đường ống khí nén sơn màu gì?</td><td>Thường là màu xanh dương, kèm nhãn "KHÍ NÉN" và mũi tên chiều dòng. Màu cụ thể theo quy định của chủ đầu tư.</td><td><a href="kien-thuc-tieu-chuan-duong-ong-khi-nen.html">Tiêu chuẩn đường ống khí nén</a></td></tr>
+ <tr><td>Áp lực làm việc bao nhiêu bar?</td><td>Đa số xưởng chạy 6–8 bar. Ống nhôm và ống thép AIRpipe có áp lực làm việc 16 bar (ống nhôm DN200: 13 bar).</td><td><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Áp làm việc, áp thử, áp phá hủy</a></td></tr>
+-<tr><td>Thử áp thế nào?</td><td>Tăng áp từng nấc, giữ áp, kiểm tra từng mối nối bằng nước xà phòng. Áp thử và thời gian giữ lấy theo hồ sơ thiết kế.</td><td><a href="lap-dat-ong-nhom-khi-nen.html">Lắp đặt và thử kín ống nhôm</a></td></tr>
++<tr><td>Thử áp thế nào?</td><td>Tăng áp từng nấc, giữ áp, kiểm tra từng mối nối bằng nước xà phòng. Áp thử và thời gian giữ lấy theo hồ sơ thiết kế.</td><td><a href="kien-thuc-thi-cong-duong-ong-khi-nen.html">Quy trình thi công 10 bước</a></td></tr>
+ <tr><td>Có phải kiểm định an toàn không?</td><td>Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, sau đó thông thường 3 năm một lần.</td><td><a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=204049" target="_blank" rel="noopener">Thông tư 08/2021/TT-BLĐTBXH</a>, quy trình QTKĐ 31-2021</td></tr>
+ </tbody></table></div>
+ <p class="src">Phạm vi, chu kỳ và hồ sơ kiểm định của từng công trình cần được tổ chức kiểm định có chức năng xác nhận.</p>
+@@ -171,7 +171,7 @@
  </div></section>
  
  <section class="section" id="hoi-dap"><div class="wrap two">
 -<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Ống hợp kim nhôm hay ống mạ kẽm cho khí nén</a>, <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Cách chọn đường kính ống khí nén</a>.</p></div>
-+<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-thi-cong-duong-ong-khi-nen.html">quy trình thi công đường ống khí nén</a>, <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Ống hợp kim nhôm hay ống mạ kẽm cho khí nén</a>, <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Cách chọn đường kính ống khí nén</a>.</p></div>
- <div class="faq"><details><summary>Mạng vòng hay mạng nhánh?</summary><p>Mạng vòng cấp khí từ hai phía nên áp suất ở điểm xa ổn định hơn và có thể cô lập từng đoạn để bảo trì. Mạng nhánh phù hợp tuyến ngắn hoặc khu vực ít điểm dùng khí.</p></details><details><summary>Có lắp ống hợp kim nhôm nối tiếp vào đường ống thép cũ được không?</summary><p>Được. Hệ phụ kiện có đầu nối ren và mặt bích để chuyển tiếp. Nên lắp thêm bộ lọc tại điểm chuyển tiếp nếu đường ống cũ đã có cặn gỉ.</p></details><details><summary>Thay đổi dây chuyền thì sửa mạng ống thế nào?</summary><p>Thêm tê hoặc điểm lấy khí vào tuyến có sẵn bằng khớp nối nhanh hoặc coupling; không phải cắt hàn cả tuyến.</p></details><details><summary>Cần gửi gì để chọn cỡ ống?</summary><p>Lưu lượng và áp suất máy nén, mặt bằng xưởng có vị trí phòng máy nén, các điểm dùng khí và chiều dài tuyến ước tính.</p></details><details><summary>Ống chính khí nén có cần đi dốc không?</summary><p>Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm thấp có van xả nước tự động; độ dốc cụ thể ghi trong hồ sơ thiết kế. Nhánh lấy khí đặt trên đỉnh ống chính để nước không chảy xuống thiết bị.</p></details><details><summary>Lưu lượng máy nén ghi theo m³/phút thì tra bảng chọn cỡ ống thế nào?</summary><p>Nhân 60 để đổi sang m³/h (1 l/s = 3,6 m³/h), rồi lấy mức lưu lượng lớn hơn gần nhất trong bảng catalogue và cột chiều dài tuyến tương ứng.</p></details></div>
++<div><h2>Câu hỏi thường gặp</h2><p class="muted" style="margin-top:12px">Xem thêm: <a href="kien-thuc-thi-cong-duong-ong-khi-nen.html">quy trình thi công, lắp đặt đường ống khí nén</a>, <a href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Ống hợp kim nhôm hay ống mạ kẽm cho khí nén</a>, <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">Cách chọn đường kính ống khí nén</a>.</p></div>
+ <div class="faq"><details><summary>Đường ống khí nén nên dùng ống gì?</summary><p>Nhà xưởng khô, dây chuyền hay thay đổi: ống hợp kim nhôm. Tuyến cố định hoặc cần cỡ DN250: ống thép carbon nối ép. Khí tiếp xúc sản phẩm, khu vực ẩm hoặc có hóa chất: ống inox. Không nên dùng ống PPR, PVC cấp nước làm ống chính khí nén.</p></details><details><summary>Đường ống khí nén có cần kiểm định không?</summary><p>Có. Đường ống kim loại dẫn khí nén áp suất từ 0,7 bar thuộc quy trình kiểm định QTKĐ 31-2021 ban hành theo Thông tư 08/2021/TT-BLĐTBXH: kiểm định lần đầu trước khi sử dụng, sau đó thông thường 3 năm một lần. Bình chứa khí nén kiểm định theo quy trình riêng.</p></details><details><summary>Đường ống khí nén tiếng Anh là gì?</summary><p>Thường gọi là compressed air piping hoặc compressed air pipeline; trên bản vẽ hay viết tắt là CA. Ống chính là main line hoặc header, mạch vòng là ring main, nhánh thả xuống máy là drop.</p></details><details><summary>Mạng vòng hay mạng nhánh?</summary><p>Mạng vòng cấp khí từ hai phía nên áp suất ở điểm xa ổn định hơn và có thể cô lập từng đoạn để bảo trì. Mạng nhánh phù hợp tuyến ngắn hoặc khu vực ít điểm dùng khí.</p></details><details><summary>Có lắp ống hợp kim nhôm nối tiếp vào đường ống thép cũ được không?</summary><p>Được. Hệ phụ kiện có đầu nối ren và mặt bích để chuyển tiếp. Nên lắp thêm bộ lọc tại điểm chuyển tiếp nếu đường ống cũ đã có cặn gỉ.</p></details><details><summary>Ống chính khí nén có cần đi dốc không?</summary><p>Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm thấp có van xả nước tự động; độ dốc cụ thể ghi trong hồ sơ thiết kế. Nhánh lấy khí đặt trên đỉnh ống chính để nước không chảy xuống thiết bị.</p></details><details><summary>Lưu lượng máy nén ghi theo m³/phút thì tra bảng chọn cỡ ống thế nào?</summary><p>Nhân 60 để đổi sang m³/h (1 l/s = 3,6 m³/h), rồi lấy mức lưu lượng lớn hơn gần nhất trong bảng catalogue và cột chiều dài tuyến tương ứng.</p></details></div>
  </div></section>
  <section class="section nextup"><div class="wrap"><h2>Xem tiếp</h2><ul class="rel rel-3"><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén AIRpipe</b><em>Thông số chín cỡ ống và công cụ tính cỡ.</em></span></a></li><li><a href="kien-thuc-phong-may-nen-khi.html"><img src="img/t-kien-thuc-phong-may-nen-khi.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Bố trí phòng máy nén khí</b><em>Thứ tự máy nén, bình chứa, máy sấy và lọc.</em></span></a></li><li><a href="du-an.html"><img src="img/t-du-an.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Công trình đã lắp</b><em>Nhà máy, kho và chung cư dùng ống AIRpipe.</em></span></a></li></ul></div></section>
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index a3c45fe..6faeef1 100644
+index 3f5471d..f8cfc4a 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -24,7 +24,7 @@
@@ -449,7 +458,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..adfc0e2d5390f3dcae90ed0b5577311c960723f3
 GIT binary patch
 literal 49604
-zcmV+aKLEf|Nk&Gz!2kePMM6+kP&gp4!2kd-1_hk~D(C~|0zOG1jzuD(BPAu08>pZO
+zcmV(pK=8j(Nk&Gz!2kePMM6+kP&gp4!2kd-1_hk~D(C~|0zOG1jzuD(BPAu08>pZO
 z31@A?`CPr`#uv|V-g$6(Yo+kE|7OCr06F}5Y=FBZ6KJgU|MoxkJiR%8_PyMq<@bG{
 zACbTDyxab({)48E{Etr0$-mtCH~HW0Q=Qm9RO<`tcXz)J(hD>0Va-3WT-N%9{ZZ^I
 z`n~%X*!%n^{m)omyq>9^Y2Kv2&$_d{DSBwXaldZ8ueB|`&)e^Wf0FyRsEPBB*gx6z
@@ -764,7 +773,7 @@ z^nH0S-(XP#`#|jch?))6B~v=GG|y9ne6U<#a>Nr(21w2H`?lXFMI-%%8Pcxf4mTfQ
 z2VSBTHWr^JSS1%)oT2F!X^`S#ah8e%YA?n%yxu7PH}di))h&$32e}Wlz>4QbSrb2*
 z5k&$v-q7$<cr)SocAMhiR`W-?;Y>K2L&MFh(dF4PvR>{k+5mrmMA4*-iKAb%U5}E<
 zMU<X)3nQ02T!`99X8h{YW-F!0e#QvB3TKCswfR7QhD_p3$_|=iE}oXy2bZ9vEl&T*
-z#FwomitNVgIG+IjKLEhG){ky^$Ih@l1<S@Xv8-bj5=tB*USt+UNl`QfCMow*-G;Um
+z#FwomitNVgIG?)Kk8XL#&agcN%f>XZtYZK#K+wMy5=tB*USt+UNl`QfCMow*-G;Um
 zSu=7Gt5((ew=)o&QsZqv|A@Dy@=0fP9m8O3YUS4hzj&I}BE5Xwim%gH6&YhwM|KbS
 zFZYhRyZhy2#7=DxR_XIEQq@31a%k6f(C5)N1jm1;K0D>+T0qH9pmbs`s9UH-Qkh_v
 z08u4+U8LHO-&!TZ_6=ycp1eBYx@V}3;2Nz2T*w=7QVi~bF_xl$4m72>n_746?uxOf
@@ -1079,8 +1088,8 @@ z&7Ng_VDwDX%Qmme*0ydifoWt#Q$5IJ(3buCDHR9jvJP?vxXJryeaa<wv=&7ecL8fe
 zVOP5t4Xh^4wt|L`7%OP{kn{yfZa~-i1;PUl0$EmPm4iikTQZ06+*<oltAtA*oX3h_
 zPloH`GrTlvrqy%G3a@z&gg=A*0-kFT_I;&Cubo-VwN(fU7x10U)|Ob3LtktlQI(k(
 z6$eBb<@&3=ij0K+N()$@(7pCp=7UN&bd9CjI8(ju#y-SfWo-M2uAQp`VLc%0Jc;#S
-z0%FPnWlp!WJe+7}W-9WtTr&XwKLEftaWuB3?;*==HLvPBR?Tf}S$Lvovsq2N{1E?`
-zKGN>${3Dg%p6ml5e1!E<(vRO`Zx^<67p%El=V@wtTD*%;5LSbk`O5C?0Nw*C(Paf!
+z0%FPnWlp!WJe+7}W-9WtTr)RuG`6PiA<Jzwuj)Hi&24O1c%o>tSxvnB5dWAy((dZ~
+zBbDHu>;oZug!NL=kKbc&7q)X3thrq0X=-~~yo&%aK+eBV5LSbk`O5C?0Nw*C(Paf!
 zeOb5xd0MBet}Bs(bGWD~Z{j&ajbjRh0TSJ@_-=$;iwcNG+-lKa(b-9l$7AFX)1ra<
 zM06*NzIqNDY}nC;-M*8><bR}?FXKVUOmO0u>GRgIN=!BK|2f0Qcu>ZteXW8Tqw>!v
 z4~-8nQJ0BCKVW=SH@i-O{(1}@6aH3}7;xgQS`W#!b27Cfl$McV)@+qwbC>MMO{QYA
@@ -1394,9 +1403,9 @@ ztl-g>Vr+e$ilP0!{DSX4@T^R#mSW!&!gw*oJ4fw78>wh?(q&XSC36tH)D(rJ9hTo(
 z<I&b361$Y@Fe~F?(_*s@kM19YhLfRoqMR?CDPhW$;x-hgwuC~zr3M77x4qG!$Xs&D
 zoToXy0_k0g)Y>_SP>J2M4d|Vndi?sno>CB+QS-R=yNRi*b@Kc#W=)jrRzQ}?G+-V%
 z`u`UTs5uLp;QCbkvGLV|&#5f_hGO3RT#5w{Sc@DQFNi`{M|gmaI(Z31Fju(1yK6UB
-zeiE}(&uT!0ZY(8g<-X{^4cdxS;BVahXE_1K0XY86=Y)LEV5Jhbb&TQ{id~-1DZ4GA
-zUQ+0a3Mdff%uW#ebN5x0*_90^LWnz4pFcHp00H4fY!jf3&LnM*Eu`0WL%rA~*e&$C
-zybSu4l(b(x1Zx#By-iF(Ed^QUf`|cK-OOPilnmtq&+kDK6pvNW^Q%X6?v<0$l6#$J
+zeiE}(&uT!0ZY(8g<-X{^4cdxS;BVahXF1L1gnZ9nr4qMwjN%uHU7pV=yDg$#Qs{~b
+zC=lk%P7wTa_f?eHl?^9Ch&xlCKQ(j!0pUh$6QGUGByEo^q}O&sz1St#E%dv*4EmLn
+zv|l|0YZWoQO-w;81zG2Uhyh*Q%wZsu4CMpQ??Dq3k5$q00aXF2{;NlH?v<0$l6#$J
 z3rqj$c!mgPoC5jOG|OS{NCCbhT~q1k1!-0(5-NRvzObRSbUbe!v3oijshnl}d_)Z1
 zYPwide7iO{3$Q)pp&$hP?4AItYYKQZANxMklK}iXraW-pYuI;<zXkjwE1S1cERSq-
 zp;nX_J!{iF#mNV(yI@Yyp*g@j_!k*#f>g^;q69brGm~P?r=A3u^y`%|cuF)@?MfAr
@@ -1413,7 +1422,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..70b32fbdb68236d009c1a4597580c8ee063a752f
 GIT binary patch
 literal 28636
-zcmV+aKLEf|Nk&H0ZvX&SMM6+kP&gpSZvX%=K?0otDp&%&0X|6}jYOiNBO<1=9AIDx
+zcmV(pK=8j(Nk&H0ZvX&SMM6+kP&gpSZvX%=K?0otDp&%&0X|6}jYOiNBO<1=9AIDx
 z31w{Y)32T;zIpv`lM-_B<@AqRzw~Sl-~*rEl}tbzMMj{!<$wAerNkW|wtXs(7+#eB
 z@ck0MF8?7cOZeP}o908w{&am(TYSUkGt)o#zrucHe6at$>+kgE{@-zL*1y<J#Xe`h
 zssGIVvG-R0v-_*?Km0eSpY;Fs-F1G3-d$eNf4cv+Ue*8q@XERY{eKjFG5p$ZXDR&W
@@ -1728,7 +1737,7 @@ zMtbn`R)$Kz;XN8!%QzFHaigI~OA@k2H1wl0e<w~~k!aiYW0ozyyk`wM8x^6dtXxct
 zw@3v%kSp)~tu!bE1g1rP1_547_25jBwoSdsXMPdTN~`GMaW)7(d!|?`9)pb&!Uf4J
 zC77$Uk9CjDGoi8$sLb0*BT0LhF2kqAT<m5sVe?T`%aXM}O&sj>oBjWJ)9;#9@{mlp
 zLDr^?3jDfDG{qSvBQ3}lyI3KL6-_X0#I3LEiw;Amy==kDZ)jDDphb1xXyFykm3vKu
-zWJ*|K?sUy>`gQ@`FCx&8lBYuSp@28l&D=iI@yG(iJkV}FnZO9846egpPc{(InA!%d
+zWJ*|K?sUy>`gV|#r$Y3hfH&36+&<Is$N~Y)FEY@?JkV}FnZO9846egpPc{(InA!%d
 zSeAq!+LGfANJPb<>e=$r)g{#XOEjdrkPRz5r8Y%I@ciA{M-bQ5m5%vF#68F1b)|m3
 zb!^M_4G&dYsL3e1aWF4+TpK0D%1_e`Lm%wHQeu~o9M9r~iS0=Y%yrK*fErkB32d?g
 zVRm0sW#eK$Xw^sGJ>>86KmQmMq(!?6WBNXdy3Q1XnX)XH0*SGnhn$mR2cm@VBNLMQ
@@ -1973,7 +1982,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..dcd28cbc62f0dde00ada166afaf034c53d3b2003
 GIT binary patch
 literal 40408
-zcmV+aKLEf|Nk&G{od5t=MM6+kP&gpOod5u^Q3Ra<D(C~e0zOG1jzuD<CZ#1Y3kd)T
+zcmV(rK<>X%Nk&G{od5t=MM6+kP&gpOod5u^Q3Ra<D(C~e0zOG1jzuD<CZ#1Y3kd)T
 z31@Aglihy?yn4jX%lJo>@7UR1zz01~DR~INtlch$)p*+biT6b7Tj2@nzvX&wzrgOr
 z@&E9>fxoHv%kwv&FPyK}ofbb}dX@{NHMG98R^Qj!4Ef3PK59>W>c`2uo2R7@G>z8H
 z>wA9BKwl;Q55k_we&+mL*EQ!KqhENxiTT0shr8d;Ke7ME>O1*g^gs2!n6sYhM5TY1
@@ -2288,7 +2297,7 @@ z0e0UcJ6;V!s5f^+Cpa>|5D8e|TSNsGyHPEQPfr>Ij_+7Sp@*sZOnyZ<lCFJ-QO1(#
 zICZkViH!9k?Qsn)N-g7I=zY0$>8J}%PYG3R8V&34r9sOo&wvz*tZ&&Ca3psX5ABv0
 zM;_MpxH7`;J8Ny(zgnAFWiQ~TVBI3&#vLG)C82fcg;lnBbwtrtOa#*^?=eo>fk5y1
 zU|K$_PYV!xRH;BYZ&j_WX3+FaC;q8kly3Md<>8&&a(_P4#v8_zQTbk$in)RBeDbxl
-z)n;c5+yiwWC}RNsKLEft5DcPP?ZwOYw4S@Kl0H=JSj$G9I<c!rZ`U9J@_HW1#mO_V
+z)n;c5+yiwWC}TGe45C`?#mo1!p1ZG-K2+^k053q$zsp9RI<c!rZ`U9J@_HW1#mO_V
 zO9T3*U{S(&-yW+q@-y4ZDXuLUlb?M(`l92nwxFmt4nh0%847xPs6PHOjPrcgo0Vc%
 z(I$GhyDpalY<2caW)i*ZJaF@v=c|a+l;7=kav~@BHAa|16`x(;fzZnH_z;NiMNBFu
 z1FXCC1Ne4Me~fflYC3rQBIWnn_wMNs+)NG$*}}AHx?6X}XV4UGvB?>iwY;^C+<>9X
@@ -2603,8 +2612,8 @@ zLFPsdO($J+hBEltZ*Ew0lg0D@+Z^zdREGWR7~(m*i^u3R5qj~54TNwCCr&TPN#~jF
 zjy)2>VZ)y-HbTe}tmgLu`wzjmpD7-Zrs`{JfK>laN;06m_8_F4$Qk2qJTCFCpA|9%
 z!~?GWmQNb#i^HVdzNz_}Q~N#jTVq1oT<&5QVf*{a(kO6z6ry}Xq5Tp>Az2|~uo^v8
 z5?^_<)Ey)6HfhHS=qFNnKcyigw5shzTE~{Ojq&Rf{CMwrYr1hNn`7jui}B}jt6IK<
-z0F&TcnVUv%Wyy(cYN7+$nR)@*9VOzg@*><GPX;iA9(1@%`J+qqey00_o``J8KOa3L
-z^Kg_ibfiVrj^vCoq$a?004KZP4hVAeWJS{h7Xg~uAw2`8TV?2ZGnN+tMHXq2g{xOX
+z0F&TcnVUv%Wyy(cYN7+$nR>7CBHSKN1~7ykbhu0Tqf7OEru&1Qh-}F}A3Y@VaFjE2
+zq(#<_<cu<;Cctz6C%fPd2y*mfMbiTp0h-z&Jp-m&0hk?U;$`T0GnN+tMHXq2g{xOX
 zP@wNf3y6A3r5}k%nn6?KE%!`HAnPatDvrl2l|Ilfo*HMF*0k9>)PnPN>e%Xl)Uop0
 zX`ks6V}x%h_=k@K!-<ANy$NexQzv=Rb5sK`oY<o+hs}^>i4!Q|{Z%5|B9{LkDc9Kp
 z;$h8{?3`Twp!o^G%CDQ!m_125+R{jE)KT*hdEtDj8Wqai;2^6QC~+<7(YDui$Lnih
@@ -2760,7 +2769,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..0e36833150d8140ed1ca45944642babf8c88b97d
 GIT binary patch
 literal 22464
-zcmV+aKLEf|Nk&GvR{#K4MM6+kP&gp0R{#JI=K-AoDp&%f0X|70jzuD(BPAnIJZPW^
+zcmV(tK<vL#Nk&GvR{#K4MM6+kP&gp0R{#JI=K-AoDp&%f0X|70jzuD(BPAnIJZPW^
 z31@9q`&ZBDbu22KAUWds49G<ZP-$b=vV(Z{e#;%)`9}U|^Y8JS=#SceL9u?d%|{-#
 zVm+Ihy^cTZ`w#xdy#LOpn|DPYq`$6b^q!hqet$guQ2e*_U-Eyve{K1L{uAeC82=UE
 zuiFpY{%dmw^XvWJQBTSLrhlCL+4rKA7eK#5(3{<Vz5mnyHT%=<U-{mPeXjNh{*C?H
@@ -3075,7 +3084,7 @@ z`;4(SAVmsvH>yBKJ%+FEIk&b_$;bY=%lwhKfMtVXzYQS0<zuhJ3J|eIHtxw4t3-KN
 z^%&yQsbR--MFqH7BJL56i=`-d3iMjFrE~At@TUbrWrDKyaObyjRW>lw{A|CG{FiHO
 z7nSG(fVMEWKh5EV_$<D=Z=7tFN^!?1lPn6b3$LFXod5voda>$+54I?#8B^J0+zU8f
 zIXQ_Au|e~0w$U4Qmru%e${xXDvY?59*{zhEHON9NI^SRu&x&}QVE9hbS3rn0@b1D+
-zc4>5q?1udNYzqOw7e43&2_0x=V9b2relvK8ELSdub_ta}xcF<ppaDoy72^-5Fp4C6
+zc4>5q?1udNYzqVl9cX4?%zWT}GkAzBS1yKj36%k@7gFdxxcF<ppaDoy72^-5Fp4C6
 zl1Ixb(b$ypxnhZY%#F^u6Sgyz_&G`Xy#)?tl?#soOx_+c%vG_3;=jxjKmtXbz>a~2
 z;l@j<3ztC4yncA|cY6e0@@kAji8ykJ9LDp=DX(79g8`8iO}z%gD>&>4fQS~?SW{k~
 zaxc6Zo5kAMS&IINazd*l!Joi3z6S@X8Y^cepCEm?4uIp@GZy-j+5s_$^2k5eG<Q6d
@@ -3202,7 +3211,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..99983334af8b54c7d38687d1ec2796a9264d3a15
 GIT binary patch
 literal 18006
-zcmV+aKLEf|Nk&FaMgRa;MM6+kP&gn$MgRcN5dob6D&PS?0X~sHno1?3q9Q00j3BTQ
+zcmV(rK<>X%Nk&FaMgRa;MM6+kP&gn$MgRcN5dob6D&PS?0X~sHno1?3q9Q00j3BTQ
 z31e=-w+~G1VnY0r^K0YzZXWx!=L^yvasT7`-u~bIgV<mDZ>9fFo@T$H|HJiB|GE2R
 z@1OfOs0W-U{U2qo?7#Fqh<{$aJUybnxPROBdeaK^Px<dfep!CQ!ym~0x&4p#kMq8-
 z8JqQA?!3|dd--Gfzvca?e_7x!>)*|P;Pn^xC;Lwq-L;nE&@bArwSLKX{e4~Pzu52D
@@ -3517,7 +3526,7 @@ zc{fEaQKvgJoPq;m8S7mE$-CJYM3DTWQ2ktVzc5QUbS`TT(AxBsse>(z6Jt|)=CL?w
 zb|pJQM-S350W7pP7FNrX`PyU+V%C4$j@OjQ7!x=#)z$^M90w;U!I}^GY}M?E;Ws<t
 zeq?oN`*Vm{rJ%MsA^nvP-BRIQkdZArRI3|kx&T<JzMZFDUE|PNp~&lFC@g8HA42&@
 z?P`$D8#=W)GT<8%>Yu^HQZi(YxE}wi2dRZhZ{*<Ty?d$;l?pA0K|49pz0Ltpdj0>^
-z695S}V;o7L^@Raf2B`V%9*vSe@A_OxDK&<+ZU@yTq-B8!gj!M828S--TuvykcK&x4
+z695S}V;o7L^@Z&ojgmj_`dmpVHHNls2h}H}0YwJ7`DK9!gj!M828S--TuvykcK&x4
 zQy?Tb7cgrR$)i}mIzSqrA@&uq^hl5(l^Q*4rrSm0&IM3y`@<>72G7CA*LF${em-z+
 z5u{vUSFt?98B7+%dYiP&s7qXB#4_pNY%ZTg)H;teisJ!!X!EhG{I`_n_e*rH>|m+L
 z6DB3eab&x5sZsz6Z>5(lL|fgfei96yxrwx_{?{PKuFFf#<Flqw-awgm<O+o*A|Fft
@@ -3555,23 +3564,23 @@ HcmV?d00001
 
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..ccfbc44
+index 0000000..1bfb663
 --- /dev/null
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
-@@ -0,0 +1,166 @@
+@@ -0,0 +1,167 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
 +<meta charset="utf-8">
 +<meta name="viewport" content="width=device-width, initial-scale=1">
-+<title>Thi công đường ống khí nén nhà xưởng: quy trình 10 bước</title>
-+<meta name="description" content="Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.">
++<title>Thi công, lắp đặt đường ống khí nén nhà xưởng: 10 bước</title>
++<meta name="description" content="Thi công, lắp đặt đường ống khí nén nhà xưởng theo 10 bước: khảo sát, thiết kế, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, kiểm định, nghiệm thu.">
 +<link rel="canonical" href="https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html">
 +<meta property="og:type" content="article">
 +<meta property="og:locale" content="vi_VN">
 +<meta property="og:site_name" content="Airpipe Việt Nam">
-+<meta property="og:title" content="Thi công đường ống khí nén nhà xưởng: quy trình 10 bước">
-+<meta property="og:description" content="Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.">
++<meta property="og:title" content="Thi công, lắp đặt đường ống khí nén nhà xưởng: 10 bước">
++<meta property="og:description" content="Thi công, lắp đặt đường ống khí nén nhà xưởng theo 10 bước: khảo sát, thiết kế, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, kiểm định, nghiệm thu.">
 +<meta property="og:url" content="https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html">
 +<meta property="og:image" content="https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp">
 +<meta name="twitter:card" content="summary_large_image">
@@ -3585,8 +3594,8 @@ index 0000000..ccfbc44
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261223c">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "item": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}]}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "description": "Quy trình thi công đường ống khí nén nhà xưởng: khảo sát, thiết kế, trình duyệt vật tư, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-04", "dateModified": "2027-01-04", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}</script>
-+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thi công đường ống khí nén gồm những bước nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao."}}, {"@type": "Question", "name": "Thi công đường ống khí nén có phải dừng xưởng không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện."}}, {"@type": "Question", "name": "Vì sao phải lấy khí từ đỉnh ống chính?", "acceptedAnswer": {"@type": "Answer", "text": "Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp."}}, {"@type": "Question", "name": "Hồ sơ bàn giao đường ống khí nén gồm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Bản vẽ hoàn công, biên bản thử áp, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành."}}]}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thi công, lắp đặt đường ống khí nén nhà xưởng: quy trình 10 bước", "description": "Thi công, lắp đặt đường ống khí nén nhà xưởng theo 10 bước: khảo sát, thiết kế, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, kiểm định, nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-04", "dateModified": "2027-01-04", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}</script>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thi công đường ống khí nén gồm những bước nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao."}}, {"@type": "Question", "name": "Thi công đường ống khí nén có phải dừng xưởng không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện."}}, {"@type": "Question", "name": "Vì sao phải lấy khí từ đỉnh ống chính?", "acceptedAnswer": {"@type": "Answer", "text": "Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp."}}, {"@type": "Question", "name": "Lắp đặt xong có phải kiểm định đường ống khí nén không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, theo quy trình QTKĐ 31-2021 của Thông tư 08/2021/TT-BLĐTBXH. Tổ chức kiểm định có chức năng xác nhận phạm vi cụ thể cho từng công trình."}}, {"@type": "Question", "name": "Hồ sơ bàn giao đường ống khí nén gồm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Bản vẽ hoàn công, biên bản thử áp, giấy chứng nhận kiểm định, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành."}}]}</script>
 +</head>
 +<body class="m-air">
 +<a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
@@ -3596,14 +3605,14 @@ index 0000000..ccfbc44
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
 +<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
-+<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén nhà máy bằng ống hợp kim nhôm<span>Mạng vòng, điểm lấy khí, mở rộng dây chuyền</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
++<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-thep-khi-nen.html"><img src="img/t-ong-thep-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống thép khí nén nối ép<span>Thép carbon chống ăn mòn, không hàn, 16 bar</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Đường ống khí nén nhà máy<span>Chọn ống, thiết kế, nghiệm thu</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
 +<main id="main">
 +<section class="phero text-only"><div class="wrap">
-+<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp</h1><p class="lead">Thi công đường ống khí nén nhà xưởng gồm 10 bước: khảo sát hiện trạng, tính toán và thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị mặt bằng và an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, rồi ghi nhãn, nghiệm thu, bàn giao hồ sơ. Phần lớn lỗi khiến xưởng thiếu áp hoặc có nước trong khí nằm ở hai bước đầu: chọn cỡ ống và bố trí tuyến. Lỗi trong lúc lắp thường là lấy khí từ đáy ống, thiếu độ dốc và van xả, siết sai lực.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 04/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
++<div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="kien-thuc.html">Kiến thức</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Khí nén</span></nav><h1>Thi công, lắp đặt đường ống khí nén nhà xưởng: quy trình 10 bước</h1><p class="lead">Thi công, lắp đặt đường ống khí nén nhà xưởng gồm 10 bước: khảo sát hiện trạng, tính toán và thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị mặt bằng và an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, rồi ghi nhãn, nghiệm thu, bàn giao hồ sơ. Phần lớn lỗi khiến xưởng thiếu áp hoặc có nước trong khí nằm ở hai bước đầu: chọn cỡ ống và bố trí tuyến. Lỗi trong lúc lắp thường là lấy khí từ đáy ống, thiếu độ dốc và van xả, siết sai lực.</p><p class="small muted" style="margin-top:14px">Biên soạn: Mr. Minh Sơn, Trưởng phòng Dự án. Cập nhật 04/01/2027.</p><div class="acts" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="bao-gia.html#boc-tach">Gửi BOQ, bản vẽ</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo kỹ thuật</a></div></div>
 +</div></section><div class="pageline"><span class="pipe air" aria-hidden="true"></span></div>
 +<section class="section"><div class="wrap layout-side">
-+<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#buoc">Tổng quan 10 bước</a></li><li><a href="#khao-sat">Khảo sát</a></li><li><a href="#thiet-ke">Tính toán, thiết kế</a></li><li><a href="#trinh-duyet">Trình duyệt vật tư, đặt hàng</a></li><li><a href="#lap">Lắp giá treo, ống, phòng máy</a></li><li><a href="#thu">Thổi sạch, thử áp</a></li><li><a href="#nghiem-thu">Nghiệm thu, bàn giao</a></li><li><a href="#dang-chay">Thi công khi xưởng đang chạy</a></li><li><a href="#loi">Lỗi hay gặp</a></li><li><a href="#duyet-vat-tu">Câu hỏi khi duyệt vật tư</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
++<aside><nav class="toc" aria-label="Mục lục"><b>Trong bài</b><ol><li><a href="#buoc">Tổng quan 10 bước</a></li><li><a href="#khao-sat">Khảo sát</a></li><li><a href="#thiet-ke">Tính toán, thiết kế</a></li><li><a href="#trinh-duyet">Trình duyệt vật tư, đặt hàng</a></li><li><a href="#lap">Lắp giá treo, ống, phòng máy</a></li><li><a href="#thu">Thổi sạch, thử áp</a></li><li><a href="#nghiem-thu">Kiểm định, nghiệm thu, bàn giao</a></li><li><a href="#dang-chay">Thi công khi xưởng đang chạy</a></li><li><a href="#loi">Lỗi hay gặp</a></li><li><a href="#duyet-vat-tu">Câu hỏi khi duyệt vật tư</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li></ol></nav></aside>
 +<article class="article prose">
 +<h2 id="buoc">Tổng quan 10 bước thi công đường ống khí nén</h2>
 +<div class="table-wrap"><table class="t"><thead><tr><th>Bước</th><th>Việc chính</th><th>Đầu ra</th></tr></thead><tbody>
@@ -3616,7 +3625,7 @@ index 0000000..ccfbc44
 +<tr><td>7. Ống chính, nhánh</td><td>Cắt, vát mép, lắp ống, phụ kiện, van</td><td>Tuyến ống lắp xong</td></tr>
 +<tr><td>8. Phòng máy</td><td>Đấu nối máy nén, sấy, bình chứa, lọc</td><td>Phòng máy đấu nối xong</td></tr>
 +<tr><td>9. Thổi sạch, thử áp</td><td>Thổi sạch phoi, thử kín theo hồ sơ</td><td>Biên bản thử áp</td></tr>
-+<tr><td>10. Nghiệm thu</td><td>Ghi nhãn, nghiệm thu, đào tạo vận hành</td><td>Hồ sơ hoàn công, bàn giao</td></tr>
++<tr><td>10. Nghiệm thu</td><td>Kiểm định an toàn, ghi nhãn, nghiệm thu, hướng dẫn vận hành</td><td>Giấy chứng nhận kiểm định, hồ sơ hoàn công</td></tr>
 +</tbody></table></div>
 +
 +<h2 id="khao-sat">Bước 1: khảo sát hiện trạng</h2>
@@ -3636,7 +3645,7 @@ index 0000000..ccfbc44
 +<li>Bố trí phòng máy: <a href="kien-thuc-phong-may-nen-khi.html">bố trí phòng máy nén khí</a>.</li>
 +<li>Độ dốc, điểm xả nước, màu sơn, thử áp: <a href="kien-thuc-tieu-chuan-duong-ong-khi-nen.html">tiêu chuẩn đường ống khí nén</a>.</li>
 +</ul>
-+<p>Tổng hợp cách thiết kế cho nhà máy: <a href="giai-phap-khi-nen-nha-may.html">thiết kế đường ống khí nén nhà máy</a>.</p>
++<p>Tổng hợp cách thiết kế cho nhà máy: <a href="giai-phap-khi-nen-nha-may.html">đường ống khí nén nhà máy</a>.</p>
 +
 +<h2 id="trinh-duyet">Bước 3 và 4: trình duyệt vật tư, bóc tách, đặt hàng</h2>
 +<p>Chủ đầu tư, nhất là nhà máy FDI, thường yêu cầu nộp catalogue, chứng nhận áp lực, tài liệu chất lượng khí trước khi cho phép lắp. Chuẩn bị bộ hồ sơ này sớm để không chờ duyệt khi vật tư đã về. Bộ hồ sơ AIRpipe: <a href="tai-lieu.html">thư viện tài liệu</a>.</p>
@@ -3660,7 +3669,8 @@ index 0000000..ccfbc44
 +</ul>
 +<p>Phân biệt áp lực làm việc, áp lực thử và áp suất phá hủy: <a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">bài giải thích</a>.</p>
 +
-+<h2 id="nghiem-thu">Bước 10: ghi nhãn, nghiệm thu và bàn giao</h2>
++<h2 id="nghiem-thu">Bước 10: kiểm định, nghiệm thu và bàn giao</h2>
++<p><b>Kiểm định an toàn trước khi đưa vào sử dụng.</b> Đường ống kim loại dẫn khí nén từ 0,7 bar trở lên phải kiểm định lần đầu theo quy trình QTKĐ 31-2021 (<a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=204049" target="_blank" rel="noopener">Thông tư 08/2021/TT-BLĐTBXH</a>). Tổ chức kiểm định sẽ hỏi hồ sơ lắp đặt, bản vẽ hoàn công, chứng chỉ vật liệu và biên bản nghiệm thu, nên gom dần từ bước 3 thay vì để đến cuối. Hẹn lịch kiểm định trước ngày chạy máy.</p>
 +<ul>
 +<li>Ghi nhãn môi chất và mũi tên chiều dòng; đánh số van theo sơ đồ.</li>
 +<li>Biên bản thử áp, bản vẽ hoàn công có vị trí van, điểm xả nước, điểm lấy khí.</li>
@@ -3696,9 +3706,9 @@ index 0000000..ccfbc44
 +</tbody></table></div>
 +<p>Kết quả thử nghiệm chỉ có giá trị với mẫu đã thử. Áp lực thử khi nghiệm thu công trình vẫn lấy theo hồ sơ thiết kế.</p>
 +<h2 id="hoi-dap">Câu hỏi thường gặp</h2>
-+<div class="faq"><details><summary>Thi công đường ống khí nén gồm những bước nào?</summary><p>Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao.</p></details><details><summary>Thi công đường ống khí nén có phải dừng xưởng không?</summary><p>Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng.</p></details><details><summary>Thử áp đường ống khí nén bao nhiêu bar?</summary><p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện.</p></details><details><summary>Vì sao phải lấy khí từ đỉnh ống chính?</summary><p>Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp.</p></details><details><summary>Hồ sơ bàn giao đường ống khí nén gồm gì?</summary><p>Bản vẽ hoàn công, biên bản thử áp, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành.</p></details></div>
++<div class="faq"><details><summary>Thi công đường ống khí nén gồm những bước nào?</summary><p>Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao.</p></details><details><summary>Thi công đường ống khí nén có phải dừng xưởng không?</summary><p>Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng.</p></details><details><summary>Thử áp đường ống khí nén bao nhiêu bar?</summary><p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện.</p></details><details><summary>Vì sao phải lấy khí từ đỉnh ống chính?</summary><p>Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp.</p></details><details><summary>Lắp đặt xong có phải kiểm định đường ống khí nén không?</summary><p>Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, theo quy trình QTKĐ 31-2021 của Thông tư 08/2021/TT-BLĐTBXH. Tổ chức kiểm định có chức năng xác nhận phạm vi cụ thể cho từng công trình.</p></details><details><summary>Hồ sơ bàn giao đường ống khí nén gồm gì?</summary><p>Bản vẽ hoàn công, biên bản thử áp, giấy chứng nhận kiểm định, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành.</p></details></div>
 +
-+<h2>Bài liên quan</h2><ul class="rel"><li><a href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Thiết kế đường ống khí nén nhà máy</b></span></a></li><li><a href="lap-dat-ong-nhom-khi-nen.html"><img src="img/t-lap-dat-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Lắp đặt ống nhôm khí nén từng bước</b></span></a></li><li><a href="kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html"><img src="img/t-kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Chi phí lắp đặt đường ống khí nén</b></span></a></li></ul>
++<h2>Bài liên quan</h2><ul class="rel"><li><a href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Đường ống khí nén nhà máy: chọn ống, thiết kế</b></span></a></li><li><a href="lap-dat-ong-nhom-khi-nen.html"><img src="img/t-lap-dat-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Lắp đặt ống nhôm khí nén từng bước</b></span></a></li><li><a href="kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html"><img src="img/t-kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Chi phí lắp đặt đường ống khí nén</b></span></a></li></ul>
 +<aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 +</article>
 +</div></section>
@@ -3711,7 +3721,7 @@ index 0000000..ccfbc44
 +<div class="cols">
 +<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
 +<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
-+<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Khí nén nhà máy bằng ống hợp kim nhôm</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
++<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Đường ống khí nén nhà máy</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
 +<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
 +<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
 +</div>
@@ -3727,33 +3737,42 @@ index 0000000..ccfbc44
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index af91059..58d4f0e 100644
+index 7628f40..1113e83 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -58,6 +58,7 @@
+@@ -57,6 +57,7 @@
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-boc-tach-khoi-luong-ong-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div>
  </div></div>
  <div class="hub-group" id="thi-cong"><h2>Thi công, cải tạo và bảo trì</h2><div class="cards-2">
-+<div class="card"><span class="ct"><img src="img/t-kien-thuc-thi-cong-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Thi công đường ống khí nén nhà xưởng</h3><p>Quy trình 10 bước từ khảo sát đến nghiệm thu, cách thi công khi xưởng đang chạy và lỗi hay gặp.</p><a class="link" href="kien-thuc-thi-cong-duong-ong-khi-nen.html">Đọc bài</a></div>
++<div class="card"><span class="ct"><img src="img/t-kien-thuc-thi-cong-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Thi công, lắp đặt đường ống khí nén nhà xưởng</h3><p>Quy trình 10 bước từ khảo sát đến kiểm định, nghiệm thu; cách thi công khi xưởng đang chạy và lỗi hay gặp.</p><a class="link" href="kien-thuc-thi-cong-duong-ong-khi-nen.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-lap-dat-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Lắp đặt ống hợp kim nhôm khí nén từ DN20 đến DN200</h3><p>Dụng cụ, chiều sâu cắm ống, lực siết khớp nối và coupling, số vấu dập, thử kín và lỗi thi công thường gặp.</p><a class="link" href="lap-dat-ong-nhom-khi-nen.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-treo-do-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Treo đỡ ống nhôm khí nén</h3><p>Khoảng cách kẹp tham khảo, điểm cố định và điểm trượt, cách tính giãn nở nhiệt và phụ kiện treo theo kết cấu.</p><a class="link" href="kien-thuc-treo-do-ong-nhom-khi-nen.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-cai-tao-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Cải tạo đường ống khí nén cũ không dừng sản xuất</h3><p>Khi nào nên thay, khảo sát hiện trạng, chọn phương án, trình tự thay từng khu, nối với ống thép cũ và nghiệm thu.</p><a class="link" href="kien-thuc-cai-tao-duong-ong-khi-nen.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index e2d3638..98046e2 100644
+index 33f5005..fba576d 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
+@@ -30,7 +30,7 @@
+   <url><loc>https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-chon-gioang-ong-inox.html</loc><lastmod>2026-12-22</lastmod><priority>0.6</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+-  <url><loc>https://airpipevn.com/kien-thuc.html</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
++  <url><loc>https://airpipevn.com/kien-thuc.html</loc><lastmod>2027-01-04</lastmod><priority>0.6</priority></url>
+   <url><loc>https://airpipevn.com/ong-inox-aquapipe.html</loc><lastmod>2026-11-26</lastmod><priority>0.9</priority></url>
+   <url><loc>https://airpipevn.com/ong-nhom-khi-nen.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
+   <url><loc>https://airpipevn.com/ong-thep-pccc.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
 @@ -41,7 +41,7 @@
    <url><loc>https://airpipevn.com/kien-thuc-mach-vong-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-thuc-pham-duoc-pham.html</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
-   <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
+   <url><loc>https://airpipevn.com/kien-thuc-bao-tri-he-thong-khi-nen.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
 -  <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 +  <url><loc>https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html</loc><lastmod>2027-01-04</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/mua-ong-airpipe.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/bao-gia-ong-airpipe.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-@@ -61,4 +61,5 @@
+@@ -60,4 +60,5 @@
+   <url><loc>https://airpipevn.com/kien-thuc-boc-tach-ong-nhom-khi-nen.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
    <url><loc>https://airpipevn.com/kien-thuc-khi-nen-xuong-may.html</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-   <url><loc>https://airpipevn.com/kien-thuc-duong-ong-khi-nito.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-+  <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2027-01-04</lastmod><priority>0.8</priority></url>
++  <url><loc>https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html</loc><lastmod>2027-01-04</lastmod><priority>0.7</priority></url>
  </urlset>
