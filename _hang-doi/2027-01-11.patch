@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 7707307..f4886a5 100644
+index 11ef239..0777164 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -138,7 +138,7 @@
@@ -5237,7 +5237,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-bao-tri-he-thong-khi-nen.html b/kien-thuc-bao-tri-he-thong-khi-nen.html
-index 30a0a07..9a44a0f 100644
+index ea3a53a..95c5612 100644
 --- a/kien-thuc-bao-tri-he-thong-khi-nen.html
 +++ b/kien-thuc-bao-tri-he-thong-khi-nen.html
 @@ -24,7 +24,7 @@
@@ -5281,7 +5281,7 @@ index 30a0a07..9a44a0f 100644
  <div class="faq"><details><summary>Bao lâu nên bảo trì đường ống khí nén một lần?</summary><p>Kiểm tra nhanh áp suất và van xả hằng ngày, đi dò rò rỉ và đo chênh áp lọc hằng tháng, đóng mở thử van và kiểm tra giá đỡ hằng quý, đo tổng rò rỉ và cập nhật sơ đồ hằng năm. Xưởng chạy 3 ca hoặc môi trường ẩm nên làm dày hơn.</p></details><details><summary>Làm sao biết hệ thống khí nén đang rò rỉ nhiều?</summary><p>Tắt mọi thiết bị dùng khí, cho máy nén chạy và ghi thời gian chạy tải T và không tải t. Tỷ lệ rò rỉ xấp xỉ T/(T+t) nhân 100% lưu lượng máy. Máy vẫn chạy tải đều đặn khi xưởng nghỉ là dấu hiệu rò nhiều.</p></details><details><summary>Dò rò rỉ khí nén bằng cách nào?</summary><p>Nghe khi xưởng yên tĩnh để tìm điểm rò lớn, quét nước xà phòng lên mối nối để xác định chính xác, hoặc dùng máy dò siêu âm để dò toàn tuyến khi xưởng đang chạy. Đánh số từng điểm rò, sửa và ghi sổ.</p></details><details><summary>Vì sao có nước ở đầu súng khí, xi lanh?</summary><p>Thường do máy sấy không đạt, van xả nước tự động bị kẹt, hoặc điểm lấy khí đặt ở đáy ống chính. Kiểm tra máy sấy, van xả ở điểm thấp và chuyển điểm lấy khí lên phía trên ống chính.</p></details><details><summary>Ống hợp kim nhôm có cần bảo trì không?</summary><p>Có, nhưng ít hơn ống thép vì không gỉ. Việc chính là kiểm tra mối nối, van, ống mềm và xả nước. Khi sửa mối nối phải xả áp trước, kiểm tra chiều sâu cắm, gioăng và lực siết theo catalogue rồi mới lắp lại.</p></details><details><summary>Khi nào nên thay cả đường ống thay vì sửa?</summary><p>Khi ống thép đã gỉ bên trong, rò ở nhiều mối ren, sụt áp lớn dù lọc sạch, hoặc xưởng thay đổi bố trí. Có thể thay dần từng khu bằng ống hợp kim nhôm mà không dừng cả xưởng.</p></details></div>
  
 diff --git a/kien-thuc-binh-chua-khi-nen.html b/kien-thuc-binh-chua-khi-nen.html
-index 996704f..5699d6e 100644
+index 7089cc6..d5750ee 100644
 --- a/kien-thuc-binh-chua-khi-nen.html
 +++ b/kien-thuc-binh-chua-khi-nen.html
 @@ -25,7 +25,7 @@
@@ -5304,7 +5304,7 @@ index 996704f..5699d6e 100644
  <aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
 diff --git a/kien-thuc-kiem-dinh-duong-ong-khi-nen.html b/kien-thuc-kiem-dinh-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..50380dd
+index 0000000..5134fcd
 --- /dev/null
 +++ b/kien-thuc-kiem-dinh-duong-ong-khi-nen.html
 @@ -0,0 +1,154 @@
@@ -5447,7 +5447,7 @@ index 0000000..50380dd
 +<footer class="site"><div class="wrap">
 +<div class="cols">
 +<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
-+<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
++<p class="about">AirpipeVN (airpipevn.com) là website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
 +<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Đường ống khí nén nhà máy</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
 +<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
 +<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
@@ -5464,7 +5464,7 @@ index 0000000..50380dd
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
-index 123ce6d..c946861 100644
+index 942d762..939ce53 100644
 --- a/kien-thuc-thi-cong-duong-ong-khi-nen.html
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 @@ -100,7 +100,7 @@
@@ -5477,7 +5477,7 @@ index 123ce6d..c946861 100644
  <li>Ghi nhãn môi chất và mũi tên chiều dòng; đánh số van theo sơ đồ.</li>
  <li>Biên bản thử áp, bản vẽ hoàn công có vị trí van, điểm xả nước, điểm lấy khí.</li>
 diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
-index 77d189f..f4039a2 100644
+index 65172c3..46531bf 100644
 --- a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 +++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 @@ -111,7 +111,7 @@
@@ -5490,7 +5490,7 @@ index 77d189f..f4039a2 100644
  <h2 id="ho-so">Hồ sơ vật tư cần chuẩn bị cho nghiệm thu</h2>
  <ul>
 diff --git a/kien-thuc.html b/kien-thuc.html
-index f9de163..9324e6d 100644
+index d1f6655..19811b6 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -58,6 +58,7 @@

@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 4dfc1f0..c6bf2c5 100644
+index 4aa20d2..6ae05ad 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -137,7 +137,7 @@
@@ -21,7 +21,7 @@ index 4dfc1f0..c6bf2c5 100644
  </div></section>
  <section class="section nextup"><div class="wrap"><h2>Xem tiếp</h2><ul class="rel rel-3"><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén AIRpipe</b><em>Thông số chín cỡ ống và công cụ tính cỡ.</em></span></a></li><li><a href="kien-thuc-phong-may-nen-khi.html"><img src="img/t-kien-thuc-phong-may-nen-khi.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Bố trí phòng máy nén khí</b><em>Thứ tự máy nén, bình chứa, máy sấy và lọc.</em></span></a></li><li><a href="du-an.html"><img src="img/t-du-an.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Công trình đã lắp</b><em>Nhà máy, kho và chung cư dùng ống AIRpipe.</em></span></a></li></ul></div></section>
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index 6a67065..addd817 100644
+index d986c22..0f2f44e 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -24,7 +24,7 @@
@@ -3564,7 +3564,7 @@ HcmV?d00001
 
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..123ce6d
+index 0000000..942d762
 --- /dev/null
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 @@ -0,0 +1,167 @@
@@ -3720,7 +3720,7 @@ index 0000000..123ce6d
 +<footer class="site"><div class="wrap">
 +<div class="cols">
 +<div><a class="brand" href="/"><img src="img/logo/airpipe-logo-ngang-trang-96.png" alt="AIRpipe" width="172" height="36" loading="lazy"></a>
-+<p class="about">Website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
++<p class="about">AirpipeVN (airpipevn.com) là website của Công ty TNHH Airpipe Việt Nam (MST 0315138121). Cung cấp ống AIRpipe, AQUApipe chính hãng; tư vấn dự án: Mr. Minh Sơn, Trưởng phòng Dự án.</p></div>
 +<div><h2 class="fh">Sản phẩm và giải pháp</h2><ul><li><a href="ong-thep-pccc.html">Ống carbon chống ăn mòn</a></li><li><a href="ong-nhom-khi-nen.html">Ống nhôm khí nén</a></li><li><a href="phu-kien-ong-nhom-khi-nen.html">Phụ kiện ống nhôm khí nén</a></li><li><a href="ong-thep-khi-nen.html">Ống thép khí nén nối ép</a></li><li><a href="ong-inox-aquapipe.html">Ống inox AQUApipe</a></li><li><a href="giai-phap-pccc-noi-ep.html">Hệ PCCC nối ép</a></li><li><a href="giai-phap-khi-nen-nha-may.html">Đường ống khí nén nhà máy</a></li><li><a href="giai-phap-khi-nen-inox.html">Khí nén bằng ống inox</a></li><li><a href="giai-phap-nuoc-sach-inox.html">Nước sạch bằng ống inox</a></li></ul></div>
 +<div><h2 class="fh">Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="tai-lieu.html">Thư viện tài liệu</a></li><li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li><li><a href="kien-thuc.html">Kiến thức</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a></li></ul></div>
 +<div><h2 class="fh">Liên hệ</h2><ul><li>Mr. Minh Sơn, Trưởng phòng Dự án</li><li>Điện thoại: <a href="tel:+84399926695">+84399926695</a></li><li>Zalo: <a href="https://zalo.me/0399926695">+84399926695</a></li><li>Email: <a href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></li><li>Kho hàng: Hưng Yên, Long An</li><li>Phục vụ công trình trên toàn quốc</li><li><a href="bao-gia.html">Gửi yêu cầu báo giá</a></li></ul></div>
@@ -3737,7 +3737,7 @@ index 0000000..123ce6d
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 5b55901..e4dd15a 100644
+index 19ba932..c118696 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -57,6 +57,7 @@

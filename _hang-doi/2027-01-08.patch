@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index c6bf2c5..7707307 100644
+index 6ae05ad..11ef239 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -91,7 +91,7 @@
@@ -3648,7 +3648,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-chon-duong-kinh-ong-khi-nen.html b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
-index 7d0cfb0..867549d 100644
+index 7840a70..a978adb 100644
 --- a/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 +++ b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 @@ -3,14 +3,14 @@
@@ -3756,7 +3756,7 @@ index 7d0cfb0..867549d 100644
  <aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
  </article>
 diff --git a/kien-thuc-tinh-luu-luong-khi-nen.html b/kien-thuc-tinh-luu-luong-khi-nen.html
-index ab37ddb..45df394 100644
+index 22a9cb3..1bad59c 100644
 --- a/kien-thuc-tinh-luu-luong-khi-nen.html
 +++ b/kien-thuc-tinh-luu-luong-khi-nen.html
 @@ -24,7 +24,7 @@
@@ -3801,7 +3801,7 @@ index ab37ddb..45df394 100644
  <div class="faq"><details><summary>Tính lưu lượng khí nén cho xưởng như thế nào?</summary><p>Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm.</p></details><details><summary>Công thức tính lượng khí xi lanh tiêu thụ?</summary><p>Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút.</p></details><details><summary>1 CFM bằng bao nhiêu m³/h?</summary><p>1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút.</p></details><details><summary>Có nên cộng dự phòng khi tính lưu lượng không?</summary><p>Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu.</p></details><details><summary>Lưu lượng FAD là gì?</summary><p>FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị.</p></details><details><summary>Tính xong lưu lượng thì chọn ống thế nào?</summary><p>Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index e4dd15a..f9de163 100644
+index c118696..d1f6655 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
 @@ -43,7 +43,7 @@

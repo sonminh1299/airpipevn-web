@@ -4432,7 +4432,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
-index 4c4990f..77d189f 100644
+index 13fc0bf..65172c3 100644
 --- a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 +++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 @@ -3,14 +3,14 @@
@@ -4546,7 +4546,7 @@ index 4c4990f..77d189f 100644
  </article>
  </div></section>
 diff --git a/ong-thep-pccc.html b/ong-thep-pccc.html
-index 4693290..3980892 100644
+index 3f71376..5642446 100644
 --- a/ong-thep-pccc.html
 +++ b/ong-thep-pccc.html
 @@ -4,7 +4,7 @@
