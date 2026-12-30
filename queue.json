@@ -293,7 +293,7 @@
  ],
  "douyin_skip_note": "Bo qua: sinh nhat, 8/3, tuyen dung, Tet, tiec cuoi nam, team building, dien mat troi, dien tap PCCC, video khong lien quan.",
  "lich": {
-  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md. Bài status \"da_len_lich\": YouTube tự đăng, không làm lại; đã qua giờ đăng thì kiểm tra Công khai rồi đổi thành \"posted\". Chỉ dựng bài \"pending\" khi ngày đăng còn tối đa 4 ngày. Từ 24/12: VIDEO THƯỜNG ưu tiên lấy từ Douyin của hãng. Có giọng nói thì lồng tiếng Việt; không có giọng thì thay chữ Trung bằng chữ Việt, giữ nhạc gốc (tools/douyin_vi)."
+  "quy_tac": "Từ 22/12/2026: 4 bài/tuần. T2, T5 = video thường (ngang); T3, T6 = reels. Loại bài theo thứ trong tuần, chủ đề theo ke_hoach. Mọi bài phải được anh Sơn duyệt trước khi Công khai. Đọc project doc claude/lich-youtube-4-bai-moi-tuan.md. Bài status \"da_len_lich\": YouTube tự đăng, không làm lại; đã qua giờ đăng thì kiểm tra Công khai rồi đổi thành \"posted\". Chỉ dựng bài \"pending\" khi ngày đăng còn tối đa 4 ngày. Từ 24/12: VIDEO THƯỜNG ưu tiên lấy từ Douyin của hãng. Có giọng nói thì lồng tiếng Việt; không có giọng thì thay chữ Trung bằng chữ Việt, giữ nhạc gốc (tools/douyin_vi). TỪ 31/12/2026 (ưu tiên cao nhất): kênh \"Ống Nhôm Khí Nén AIRpipe\" chỉ làm nội dung ống nhôm khí nén; PCCC tối đa 2 bài/tháng; không làm ống inox. Video có xác nhận bản quyền thì KHÔNG đăng: không dùng nhạc gốc Douyin nữa, thay nhạc được phép dùng; sau khi tải lên phải xem cột Hạn chế trong Studio, có báo bản quyền thì để Riêng tư."
  },
  "reels": [
   {
@@ -405,7 +405,7 @@
    "chu_de": "Khí nén rò rỉ, sụt áp: kiểm tra ở đâu trước?",
    "bai_web": "https://airpipevn.com/kien-thuc-ro-ri-sut-ap-khi-nen.html",
    "cach_lam": "mẫu v2",
-   "status": "da_len_lich",
+   "status": "posted",
    "file": "13-reel-ro-ri-khi-nen-v2.mp4",
    "title": "Máy nén khí bị yếu hơi, tụt áp? Kiểm tra 3 chỗ này trước #shorts",
    "note": "Anh Sơn duyệt 23/12 (\"chốt đăng\"). YouTube tự chuyển Công khai đúng giờ. KHÔNG tải lại, KHÔNG làm bài khác cho ngày này.",
@@ -498,12 +498,21 @@
    "chu_de": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
    "bai_web": "https://airpipevn.com/tai-lieu.html",
    "cach_lam": "Douyin 7659699299982331187 Việt hóa",
-   "status": "da_len_lich",
+   "status": "skip",
    "file": "25-video-khach-viet-nam-xem-nha-may.mp4",
    "title": "Nhà máy sản xuất ống AIRpipe: khách Việt Nam xem thử áp 50 bar",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+   "note": "31/12: đã gỡ lịch, để Riêng tư trên YouTube (nội dung chủ yếu PCCC). KHÔNG đăng lại.",
    "youtube_id": "QqPCAOKTCHc",
    "url": "https://youtu.be/QqPCAOKTCHc"
+  },
+  {
+   "ngay": "2027-01-11",
+   "loai": "video",
+   "chu_de": "Ống nhôm khí nén hay ống thép mạ kẽm: chọn loại nào cho nhà xưởng?",
+   "bai_web": "https://airpipevn.com/kien-thuc-ong-nhom-hay-ong-ma-kem.html",
+   "cach_lam": "tự dựng, ảnh ống nhôm thật, nhạc không dính bản quyền",
+   "status": "pending",
+   "note": "Gửi anh Sơn duyệt trước. Số liệu chỉ lấy từ bài web/catalogue; không nêu giá."
   },
   {
    "ngay": "2027-01-12",
@@ -524,12 +533,21 @@
    "chu_de": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
    "bai_web": "https://airpipevn.com/ong-inox-aquapipe.html",
    "cach_lam": "Douyin 7313856619924688162 Việt hóa",
-   "status": "da_len_lich",
+   "status": "skip",
    "file": "27-video-xe-cuon-inox.mp4",
    "title": "Ống inox được làm từ cuộn inox như thế nào? Xem dây chuyền xẻ cuộn",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+   "note": "31/12: đã gỡ lịch, để Riêng tư trên YouTube (ống inox). KHÔNG đăng lại.",
    "youtube_id": "Tfj8-Uh7df4",
    "url": "https://youtu.be/Tfj8-Uh7df4"
+  },
+  {
+   "ngay": "2027-01-14",
+   "loai": "video",
+   "chu_de": "Chi phí lắp đặt đường ống khí nén gồm những khoản nào?",
+   "bai_web": "https://airpipevn.com/kien-thuc-chi-phi-lap-dat-duong-ong-khi-nen.html",
+   "cach_lam": "tự dựng, ảnh ống nhôm thật, nhạc không dính bản quyền",
+   "status": "pending",
+   "note": "Gửi anh Sơn duyệt trước. Số liệu chỉ lấy từ bài web/catalogue; không nêu giá."
   },
   {
    "ngay": "2027-01-15",
@@ -550,12 +568,21 @@
    "chu_de": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
    "bai_web": "https://airpipevn.com/giai-phap-nuoc-sach-inox.html",
    "cach_lam": "Douyin 7346543799943974178 Việt hóa",
-   "status": "da_len_lich",
+   "status": "skip",
    "file": "29-video-ong-inox-metro.mp4",
    "title": "Ống inox nối ép trong công trình metro: không phải hàn tại chỗ",
-   "note": "Anh Sơn chốt 24/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+   "note": "31/12: đã gỡ lịch, để Riêng tư trên YouTube (ống inox). KHÔNG đăng lại.",
    "youtube_id": "baIpc54bb_A",
    "url": "https://youtu.be/baIpc54bb_A"
+  },
+  {
+   "ngay": "2027-01-18",
+   "loai": "video",
+   "chu_de": "Treo đỡ ống nhôm khí nén: khoảng cách và lỗi hay gặp",
+   "bai_web": "https://airpipevn.com/kien-thuc-treo-do-ong-nhom-khi-nen.html",
+   "cach_lam": "tự dựng, ảnh ống nhôm thật, nhạc không dính bản quyền",
+   "status": "pending",
+   "note": "Gửi anh Sơn duyệt trước. Số liệu chỉ lấy từ bài web/catalogue; không nêu giá."
   },
   {
    "ngay": "2027-01-19",
@@ -602,12 +629,21 @@
    "chu_de": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
    "bai_web": "https://airpipevn.com/giai-phap.html",
    "cach_lam": "Douyin 7701308171993845002 Việt hóa",
-   "status": "da_len_lich",
+   "status": "skip",
    "file": "33-video-ben-trong-nha-may.mp4",
    "title": "Bên trong nhà máy sản xuất ống AIRpipe: phòng mẫu, kho, xưởng",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+   "note": "31/12: đã gỡ lịch, để Riêng tư trên YouTube (YouTube báo xác nhận bản quyền nhạc nền (PalaieMusic)). KHÔNG đăng lại.",
    "youtube_id": "itnLxFUUKr4",
    "url": "https://youtu.be/itnLxFUUKr4"
+  },
+  {
+   "ngay": "2027-01-25",
+   "loai": "video",
+   "chu_de": "Phụ kiện ống nhôm khí nén: mỗi loại dùng ở đâu?",
+   "bai_web": "https://airpipevn.com/phu-kien-ong-nhom-khi-nen.html",
+   "cach_lam": "tự dựng, ảnh ống nhôm thật, nhạc không dính bản quyền",
+   "status": "pending",
+   "note": "Gửi anh Sơn duyệt trước. Số liệu chỉ lấy từ bài web/catalogue; không nêu giá."
   },
   {
    "ngay": "2027-01-26",
@@ -628,12 +664,21 @@
    "chu_de": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
    "bai_web": "https://airpipevn.com/giai-phap-pccc-noi-ep.html",
    "cach_lam": "Douyin 7660434800758623503 Việt hóa",
-   "status": "da_len_lich",
+   "status": "skip",
    "file": "35-video-nfpa-2026.mp4",
    "title": "Triển lãm PCCC tại Mỹ 2026: ống chữa cháy nối không cần tạo rãnh",
-   "note": "Anh Sơn chốt 24/12, tải 25/12. YouTube tự Công khai 18:30. KHÔNG tải lại.",
+   "note": "31/12: đã gỡ lịch, để Riêng tư trên YouTube (bài PCCC thứ 3 trong tháng). KHÔNG đăng lại.",
    "youtube_id": "kMS0GhsUzxw",
    "url": "https://youtu.be/kMS0GhsUzxw"
+  },
+  {
+   "ngay": "2027-01-28",
+   "loai": "video",
+   "chu_de": "Tính lưu lượng khí nén cho nhà xưởng trước khi chọn ống",
+   "bai_web": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html",
+   "cach_lam": "tự dựng, ảnh ống nhôm thật, nhạc không dính bản quyền",
+   "status": "pending",
+   "note": "Gửi anh Sơn duyệt trước. Số liệu chỉ lấy từ bài web/catalogue; không nêu giá."
   },
   {
    "ngay": "2027-01-29",
