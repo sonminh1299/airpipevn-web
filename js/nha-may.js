@@ -196,6 +196,7 @@
     var on = nm.getAttribute('data-on'), run = nm.classList.contains('run') && !hold && !document.hidden;
     if (on !== cur) { if (T[cur]) { T[cur][0].pause(0); } if (cur === 'fire') S.fire.classList.remove('go'); if (cur !== null || inn) draw(on); cur = on; if (!tour) say(CAP[on]); }
     Object.keys(T).forEach(function (k) { T[k].forEach(function (t) { t.paused(!(run && k === on)); }); });
+    if (tour) tour.paused(!run);
     if (drawing[on]) drawing[on].paused(!run && drawing[on].progress() < 1 && inn);
   };
   var intro = function () { if (inn) return; inn = true; draw('air', true); };
@@ -205,18 +206,32 @@
   new MutationObserver(function () { if (nm.classList.contains('run')) intro(); sync(); }).observe(nm, { attributes: true, attributeFilter: ['data-on', 'class'] });
   document.addEventListener('visibilitychange', sync);
 
-  ps.addEventListener('click', function () { hold = !hold; nm.classList.toggle('hold', hold); ps.innerHTML = hold ? PL : PA; ps.setAttribute('aria-label', hold ? 'Chạy tiếp chuyển động' : 'Tạm dừng chuyển động'); if (hold) stop(); try { if (localStorage.getItem('nm_chay')) localStorage.setItem('nm_chay', hold ? '0' : '1'); } catch (e) {} sync(); });
+  ps.addEventListener('click', function () { hold = !hold; nm.classList.toggle('hold', hold); ps.innerHTML = hold ? PL : PA; ps.setAttribute('aria-label', hold ? 'Chạy tiếp chuyển động' : 'Tạm dừng chuyển động'); if (hold) stop(); sync(); });
   var stop = function (home) {
     if (!tour) return; tour.kill(); tour = null; nm.classList.remove('tour'); g.set(ln, { scaleX: 0 }); tr.innerHTML = PL + '<span>Đi một vòng nhà máy</span>'; tr.setAttribute('aria-label', 'Đi một vòng nhà máy'); if (home) nm.api.home(); say(CAP[nm.getAttribute('data-on')]);
   };
-  tr.addEventListener('click', function () {
-    if (tour) return stop(true); if (hold) ps.click(); nm.classList.add('tour');
-    if (window.gtag) window.gtag('event', 'xem_so_do', { muc: 'di mot vong' });
+  var go = function () {
+    nm.classList.add('tour');
     var n = 8, d = 4.2; tour = g.timeline({ onComplete: function () { stop(true); nm.api.sys('air'); } });
     tr.innerHTML = ST + '<span>Dừng</span>'; tr.setAttribute('aria-label', 'Dừng đi một vòng');
     for (var i = 1; i <= n; i++) (function (k) { tour.call(function () { nm.api.spot(k); var b = nm.querySelector('.nm-sp [data-spot="' + k + '"] span'); if (b) { var h = b.querySelector('b').textContent; say(b.textContent.slice(h.length), h); } }, null, (k - 1) * d + .01); })(i);
     tour.fromTo(ln, { scaleX: 0 }, { scaleX: 1, duration: n * d, ease: 'none' }, 0);
+  };
+  tr.addEventListener('click', function () {
+    if (tour) return stop(true); if (hold) ps.click();
+    if (window.gtag) window.gtag('event', 'xem_so_do', { muc: 'di mot vong' });
+    go();
   });
+  /* tu di mot vong 1 lan khi khach dang xem so do, khong can bam; khach cham vao thi nhuong khach.
+     May tat hieu ung chuyen canh: nha may van chay, chi khong tu lia khung hinh */
+  if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var wait = 0, done = false, off = function () { done = true; clearTimeout(wait); eye.disconnect(); };
+    var eye = new IntersectionObserver(function (es) {
+      clearTimeout(wait); if (done || !es[es.length - 1].isIntersecting) return;
+      wait = setTimeout(function () { if (done || document.hidden) return; off(); if (!tour && !hold) go(); }, 5000);
+    }, { threshold: .55 });
+    eye.observe(stage); nm.addEventListener('pointerdown', off, true); nm.addEventListener('keydown', off, true);
+  }
   nm.addEventListener('click', function (e) { if (tour && !e.target.closest('.nm-bar')) stop(); }, true);
   if (nm.classList.contains('run')) intro();
   sync();
