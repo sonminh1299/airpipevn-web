@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 11ef239..0777164 100644
+index 4016052..d8048ae 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -138,7 +138,7 @@
@@ -5502,7 +5502,7 @@ index d1f6655..19811b6 100644
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-treo-do-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Treo đỡ ống nhôm khí nén</h3><p>Khoảng cách kẹp tham khảo, điểm cố định và điểm trượt, cách tính giãn nở nhiệt và phụ kiện treo theo kết cấu.</p><a class="link" href="kien-thuc-treo-do-ong-nhom-khi-nen.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-cai-tao-duong-ong-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Cải tạo đường ống khí nén cũ không dừng sản xuất</h3><p>Khi nào nên thay, khảo sát hiện trạng, chọn phương án, trình tự thay từng khu, nối với ống thép cũ và nghiệm thu.</p><a class="link" href="kien-thuc-cai-tao-duong-ong-khi-nen.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index bd9e2bf..0cdfe75 100644
+index 66ab40c..910e670 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -30,7 +30,7 @@
