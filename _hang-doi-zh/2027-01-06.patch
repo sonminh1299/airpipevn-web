@@ -1,9 +1,9 @@
 diff --git a/zh/compressed-air-pipe-pressure-test.html b/zh/compressed-air-pipe-pressure-test.html
 new file mode 100644
-index 0000000..2f42944
+index 0000000..4944125
 --- /dev/null
 +++ b/zh/compressed-air-pipe-pressure-test.html
-@@ -0,0 +1,83 @@
+@@ -0,0 +1,84 @@
 +<!DOCTYPE html>
 +<html lang="zh-Hans">
 +<head>
@@ -26,7 +26,7 @@ index 0000000..2f42944
 +<link rel="apple-touch-icon" href="img/logo/favicon-512.png">
 +<script>document.documentElement.classList.add('js')</script>
 +<link rel="stylesheet" href="css/style.css?v=20261223c">
-+<link rel="stylesheet" href="css/zh.css?v=20261223c">
++<link rel="stylesheet" href="css/zh.css?v=20261231">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AIRpipe 越南工业管道", "alternateName": "AIRpipe Công Nghiệp", "url": "https://airpipecongnghiep.com/", "logo": "https://airpipecongnghiep.com/img/logo/airpipe-logo-ngang.png", "telephone": "+84399926695", "email": "Son-sale@airpipetech.com", "areaServed": {"@type": "Country", "name": "Vietnam"}, "knowsLanguage": ["zh-Hans", "vi"], "parentOrganization": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam", "taxID": "0315138121"}, "description": "为在越南的工厂、总包和机电承包商提供 AIRpipe 铝合金压缩空气管道、AQUApipe 不锈钢卡压管和消防热镀锌钢管的选型、算量与报价。"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://airpipecongnghiep.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://airpipecongnghiep.com/knowledge.html"}, {"@type": "ListItem", "position": 3, "name": "压缩空气管道试压与验收：步骤和检查清单", "item": "https://airpipecongnghiep.com/compressed-air-pipe-pressure-test.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "压缩空气管道试压与验收：步骤和检查清单", "description": "铝合金压缩空气管道安装后怎样试压和验收：试压前检查、分段升压、保压查漏、吹扫投用、验收记录。试验压力和保压时间按设计文件确定。", "inLanguage": "zh-Hans", "datePublished": "2027-01-06", "dateModified": "2027-01-06", "author": {"@type": "Person", "name": "Minh Sơn", "jobTitle": "项目部经理"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Airpipe Việt Nam"}, "mainEntityOfPage": "https://airpipecongnghiep.com/compressed-air-pipe-pressure-test.html", "image": "https://airpipecongnghiep.com/img/c-compressed-air-pipe-pressure-test.webp"}</script>
@@ -34,11 +34,12 @@ index 0000000..2f42944
 +</head>
 +<body class="m-air">
 +<a class="skip" href="#main">跳到正文</a>
-+<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货 · <a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi">Tiếng Việt</a></span>
++<div class="topbar"><div class="wrap"><span class="hide-s">越南全境项目报价与供货</span>
 +<span class="contact"><a href="tel:+84399926695">+84 399 926 695</a><em class="kisu">越南籍工程师接听</em><a href="https://zalo.me/0399926695">Zalo</a><span class="wx">微信 +84 399 926 695</span><a class="hide-s" href="mailto:Son-sale@airpipetech.com">Son-sale@airpipetech.com</a></span></div></div>
 +<header class="site"><div class="wrap">
 +<a class="brand" href="index.html" aria-label="AIRpipe 越南工业管道，返回首页"><img src="img/logo/airpipe-logo-ngang-96.png?v=2" alt="AIRpipe" width="182" height="38"></a>
 +<button class="sbtn" type="button" aria-label="搜索网站内容"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
++<a class="lang" href="https://airpipevn.com/" hreflang="vi" lang="vi" aria-label="Tiếng Việt"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><i>Tiếng </i>Việt</span></a>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
 +<nav class="main" id="nav" aria-label="主菜单"><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">产品</button><div class="dd-menu"><a href="aluminum-pipe.html"><img src="img/t-aluminum-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">铝合金压缩空气管道<span>压缩空气、惰性气体、真空</span></a><a href="stainless-pipe.html"><img src="img/t-stainless-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">AQUApipe 不锈钢卡压管<span>304/316，压缩空气与洁净水</span></a><a href="steel-pipe.html"><img src="img/t-steel-pipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">消防热镀锌钢管<span>卡压与沟槽连接，免焊接</span></a></div></div><div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">方案</button><div class="dd-menu"><a href="compressed-air-system.html"><img src="img/t-compressed-air-system.webp" width="480" height="320" alt="" loading="lazy" decoding="async">工厂压缩空气管网<span>环形主管、取气点、产线扩建</span></a><a href="stainless-pipe.html#air">不锈钢压缩空气管路<span>食品、医药、电子洁净用气</span></a><a href="steel-pipe.html#fire">免焊接消防管道<span>厂房、仓库、改造项目</span></a><a href="vietnam-sourcing-guide.html"><img src="img/t-vietnam-sourcing-guide.webp" width="480" height="320" alt="" loading="lazy" decoding="async">越南建厂管道采购指南<span>图纸、报审、开票、送货</span></a></div></div><a href="knowledge.html">技术文章</a><a href="projects.html">项目案例</a><a href="downloads.html">资料下载</a><a href="about.html">关于我们</a><a class="btn btn-primary" href="quote.html">询价</a></nav>
 +</div></header>
@@ -92,7 +93,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..20e1f4368452ae57ac57479b4f45e26a4f14643f
 GIT binary patch
 literal 45780
-zcmV+aKLEf|Nk&G@vH$>AMM6+kP&gpKvH$?kBm|uSD(C}o0zP>-mq;X|sx78;Oo^}$
+zcmV(vK<d9zNk&G@vH$>AMM6+kP&gpKvH$?kBm|uSD(C}o0zP>-mq;X|sx78;Oo^}$
 z31w~Pvsu4^!-M!bSpBo?jurp#ctl6Pn}6B$UHo_bXREe<*JJ-@ra$|A1ONK88+HuP
 zg|pj=q+WOZ<HEn{fA9GVmXp2bw12YwclZSUnf=@T-!y#HeJE)W{^$O0KtE?;JQZ88
 zH;?x7<x{tBH|dr9-$uRL{m+;mntrMOqx<)?FHGOwJw|_fI)VSy^o8bM|AY54-Y4*{
@@ -407,7 +408,7 @@ z@wok9fBo+}|1k}57?J$`RU+_H>SREth-jQ1yA4Tc`bkx$M)_as<zqI^wopB8bNX-s
 z7WGih&d-P!h<hfEl1vEfMV!Myvo4!X9=HtLar{WcbN$nq`E?&OIsawA2-x{fhFJb5
 z3M?u|JIueU_+lE<EDef<#q^0pz$sK~a=Q{J)a+F!jDJo?&nEJ<j910sv7j?N$)+%>
 zg!bme9g``?X6HdB<~HHgvEQSVaiep)bR*e_1P26%unuWEYezTS;NsB4orDJTuZrh9
-z&iw2cZC%k_#&7`tKLEf+5@7!()g$$Zwxvq-vGZ~q6^(T;>3kG^F_~ky=beSI{X=E7
+z&iw2cZC%k_#&AXwVE-o7BlU^4rAqa&^Ku*&jdd{T053q$zkC#aF_~ky=beSI{X=E7
 ze$Z%<cC|e1Xfjr9#L64CF2$lsXzT~T@J=Ppdhj6@%ZEc7fvfsepz}r^l-o3Z1CC*&
 zPr1q)u5p-7P2WxjibZFM-UPcQ9cdzpI$i?4*jQUK&usIId0Oq*DTOq<^ZIaWkCNZz
 zV&XZfBZk4Cg6`G?%McmGILqLHtATByrK1Z$%IkX2Y{_uoM$8x?Jt5Ndt0^OaB>%I!
@@ -722,8 +723,8 @@ zrRXlQFDBQ<1SP-0M@%92AgftcAg(H{M50~SdyUjE2DoHK!JU^Nd@9_mp1U@fwTIzn
 z3eomS<E3?kpQM^AuMo2&wtZ>XuH*E5L{9+|AR25H!`@!Ck7Md>QRzg0$d+7swIzHS
 zy=aN8Ty3lz#|mBckI*xgK)AbGq`<Yu#t++3`fCMQ>C+2m*}K!<TAAy?3+=jiz>Cuf
 zrvP7=EAN$pQ-2T77-C~5HbO|$FoGYWSD&82As)Ss{)v5O^*F3POQ=*_H6?hq&78$g
-zDlMa9_DVF=i!&cQBpE|q1-b#&GAYe>e}Z8&Om)cB`oS753Io|#eE+Joog3aQPzjLe
-zh|v`r1x2`Q7h76b`f0YWr3VOcX1Na9vfRLNK$aMZ>Zl2q&(GO2;|W}htP>2ohJCuf
+zDlMa9_DVF=i!&cQBpE|q1-f^Cf?+gFb;#BF!5S_K1KC)7|Ejf}8{REY36SWB(G?p7
+zMYwDiTUuE9X|}JW2MBRyxenU0+`w@_mKcfZs0o+P&)GBM0gy6p%?VtLtP>2ohJCuf
 z>;PsOuU`QJ+1m|^kg6cU<S41;o_m93-YPQy%)lPQrm>=Xmyxh*xPau&r>dFvG^KZ3
 zw<Q9|8?Dy2j+G)6!X;Ymklw34_K%g_VUsKip_LG;uK_Wt9D(^L>JBlOBHl;FfS$~0
 ztSwtrLjXN7HH(;nfqeY=^eVP@AcR$2_S0yIq(Sv&p+h?z(2JH5+Lfl~fg+5t>t;!q
@@ -982,7 +983,7 @@ new file mode 100644
 index 0000000000000000000000000000000000000000..d0865ba2b476f37aa6dd9e7712a937847012d647
 GIT binary patch
 literal 18826
-zcmV+aKLEf|Nk&G3NdN#>MM6+kP&goVNdN%QKLMQqD&PS?0X~sHnMtLis3xeBy@3D{
+zcmV(nK=Qv*Nk&G3NdN#>MM6+kP&goVNdN%QKLMQqD&PS?0X~sHnMtLis3xeBy@3D{
 z31e+m%CkG8zNu9~a4-Nu*)h-Nt#|;X0N$t?d$C>UgW?9N?>mnEulz3RO|AQ{?ta9X
 zdG>Gge5<)L&gY~5?!KWP-#RXNmi@T(fc&xdKl^w20rCO-+xjP4_xNvB4=*2UFYaIU
 z{VZ^D^(Vt$Jik=YJ2(BG>XqRBalgv&-}V0y+-2?o0e`IjgY#Vc4>x~W|10bV{L}ky
@@ -1297,7 +1298,7 @@ zqnVW`j0M4<e?DmU(J_#3S5e(qBBu7FkADA?_2$xVgd|76h_QC^TVrP~fa+TvTu7d_
 zYc<>M0+3Sxv~fnpr=O|GG%Ele*q~TMjBA_>1<>Fb%%0T<t0@0u><U?t@4#Q3>pp(|
 zm!(sQ{Aa{&<9IeMW7w#gg#nqbfvlrBZbXq6mK_{1Tn5$e0*k>p$**I~*yC1(9NE8e
 z4g*xJhHI}#u=N7C7QS&Xv7alrPFbd?-Oek4$$qpnUmd<h9T7JMVcQ_>r+63MXk10i
-zRE)#v(I)t-;yVG033T>09n#9h@W>&>&VgWnu&tV~qTXK;LjO6Mg4p2G!!?UZSv!*l
+zRE)#v(I)t-;yX4S(#pl~$RWkffnb2J0euOA_N|(*qTXK;LjO6Mg4p2G!!?UZSv!*l
 zkmD&;1!!N4d16jxX%e1zC1EN=Z|UL}aS`8th*wEb`kYTrb+S!Gt$pG5OfoT5*mbCg
 z{%%t^VWTh0c%;hWZ3nQw&_9aVsKc#<WWTJOfYFnjU43z=F_ArrL4<{dS6%<`EUg%T
 zy^dzO+!-a3(MfdY@*O$WH}oak{g%zVD;=q9t-!k7pJ8o6#lV|e@zuHbGuhz1E%=yC
@@ -1350,10 +1351,10 @@ literal 0
 HcmV?d00001
 
 diff --git a/zh/knowledge.html b/zh/knowledge.html
-index 5300765..336a64d 100644
+index 602910d..59e6b5f 100644
 --- a/zh/knowledge.html
 +++ b/zh/knowledge.html
-@@ -36,7 +36,7 @@
+@@ -37,7 +37,7 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap"><div><nav class="crumb" aria-label="路径"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">技术文章</span></nav><h1>铝合金压缩空气管道技术文章</h1><p class="lead">压缩空气管道选型、安装、算量与改造：写给在越南建厂的中资企业工程和采购人员。</p></div></div></section>
