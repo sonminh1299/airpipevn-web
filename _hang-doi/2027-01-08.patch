@@ -1,5 +1,5 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index ed324fb..4016052 100644
+index f5c9922..b1c59ae 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
 @@ -91,7 +91,7 @@
@@ -3814,7 +3814,7 @@ index c118696..d1f6655 100644
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-ong-nhom-hay-ong-ma-kem.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Ống hợp kim nhôm hay ống mạ kẽm cho hệ khí nén</h3><p>So sánh 8 tiêu chí: gỉ trong ống, rò rỉ, tổn thất áp suất và tiền điện, thi công, mở rộng, tái sử dụng, chi phí vòng đời.</p><a class="link" href="kien-thuc-ong-nhom-hay-ong-ma-kem.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-ong-ppr-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Có nên dùng ống PPR, ống nhựa cho khí nén?</h3><p>Vì sao áp danh định PN không áp dụng thẳng cho khí, rủi ro vỡ ống và phương án thay thế.</p><a class="link" href="kien-thuc-ong-ppr-khi-nen.html">Đọc bài</a></div>
 diff --git a/sitemap.xml b/sitemap.xml
-index fc99861..66ab40c 100644
+index 46fb8f6..dd5cdbc 100644
 --- a/sitemap.xml
 +++ b/sitemap.xml
 @@ -27,10 +27,10 @@
