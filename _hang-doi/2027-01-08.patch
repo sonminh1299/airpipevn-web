@@ -1,8 +1,8 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index f5c9922..b1c59ae 100644
+index 579ea86..00d19f2 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
-@@ -91,7 +91,7 @@
+@@ -92,7 +92,7 @@
  <div class="prose"><h3 style="margin-top:0">Quy đổi đơn vị lưu lượng</h3><ul><li>1 m³/phút = 60 m³/h</li><li>1 l/s = 3,6 m³/h</li></ul><p>Máy nén thường ghi lưu lượng theo m³/phút; nhân 60 để tra bảng gần đúng.</p></div>
  <div class="prose"><h3 style="margin-top:0">Ví dụ</h3><p>Hai máy nén, mỗi máy 7 m³/phút, tổng 14 m³/phút = 840 m³/h. Tra mức 1.000 Nm³/h, mạch vòng dài 500 m: ống chính DN63.</p><p>Mạch nhánh (không khép vòng), áp làm việc thấp hơn 8 bar hoặc yêu cầu sụt áp nhỏ hơn 0,4 bar thì cần cỡ lớn hơn: gửi sơ đồ để kỹ thuật kiểm tra.</p></div>
  </div>
@@ -3648,7 +3648,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-chon-duong-kinh-ong-khi-nen.html b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
-index 7840a70..a978adb 100644
+index faf12d7..09d7acf 100644
 --- a/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 +++ b/kien-thuc-chon-duong-kinh-ong-khi-nen.html
 @@ -3,14 +3,14 @@
@@ -3672,7 +3672,7 @@ index 7840a70..a978adb 100644
  <meta name="twitter:card" content="summary_large_image">
 @@ -24,8 +24,8 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223c">
+ <link rel="stylesheet" href="css/style.css?v=20261231">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài", "item": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách chọn đường kính ống khí nén theo lưu lượng và chiều dài", "description": "Tra cỡ ống khí nén từ lưu lượng (m³/h) và chiều dài tuyến theo bảng của catalogue AIRpipe, kèm quy đổi đơn vị, ví dụ và trường hợp cần tính riêng.", "inLanguage": "vi", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-11-10", "dateModified": "2026-12-23", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-chon-duong-kinh-ong-khi-nen.html"}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Chọn cỡ nhỏ hơn bảng để giảm chi phí có được không?", "acceptedAnswer": {"@type": "Answer", "text": "Khi đó sụt áp trên tuyến vượt 0,4 bar trong điều kiện của bảng. Máy nén phải đặt áp cao hơn để điểm dùng đủ áp, và tốn thêm điện trong suốt thời gian vận hành."}}, {"@type": "Question", "name": "Ống nhánh xuống điểm dùng khí chọn cỡ thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Bảng dùng cho tuyến chính. Ống nhánh chọn theo lưu lượng của thiết bị ở điểm dùng; gửi danh sách thiết bị để kỹ thuật đề xuất cỡ nhánh."}}, {"@type": "Question", "name": "Bảng có tính cho mạng ống thép mạ kẽm không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Đây là bảng của catalogue ống hợp kim nhôm AIRpipe, theo đường kính trong của ống AIRpipe."}}]}</script>
@@ -3681,7 +3681,7 @@ index 7840a70..a978adb 100644
  </head>
  <body class="m-air">
  <a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
-@@ -39,11 +39,11 @@
+@@ -40,11 +40,11 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
@@ -3695,7 +3695,7 @@ index 7840a70..a978adb 100644
  <article class="article prose"><h2 id="hai-so-lieu">Cần hai số liệu: lưu lượng và chiều dài</h2><p><b>Lưu lượng</b> là lượng khí <a href="giai-phap-khi-nen-nha-may.html">đường ống khí nén</a> phải tải lúc dùng nhiều nhất. Cách nhanh nhất là cộng lưu lượng các máy nén chạy cùng lúc. Nếu nhà máy sẽ lắp thêm máy nén hoặc dây chuyền, dùng lưu lượng theo kế hoạch.</p>
  <p><b>Chiều dài</b> là chiều dài tuyến ống chính, đo theo tim tuyến trên mặt bằng.</p>
  <p>Bảng dùng đơn vị Nm³/h. Quy đổi từ các đơn vị thường gặp trên catalogue máy nén:</p>
-@@ -57,12 +57,48 @@
+@@ -58,12 +58,48 @@
  <tr><td>Một máy nén 9 m³/phút, mạng vòng 280 m</td><td>540 m³/h</td><td>280 m</td><td>750 m³/h, 300 m</td><td><b>DN50</b></td></tr>
  <tr><td>Hai máy nén 20 m³/phút chạy cùng lúc, mạng vòng 600 m</td><td>2.400 m³/h</td><td>600 m</td><td>2.500 m³/h, 750 m</td><td><b>DN100</b></td></tr>
  </tbody></table></div>
@@ -3746,7 +3746,7 @@ index 7840a70..a978adb 100644
  <tr><td>DN20</td><td class="num">19,7</td><td class="num">17,5</td><td>Khớp nối nhanh</td><td>16 bar</td></tr>
  <tr><td>DN25</td><td class="num">24,7</td><td class="num">22,5</td><td>Khớp nối nhanh</td><td>16 bar</td></tr>
  <tr><td>DN40</td><td class="num">39,7</td><td class="num">36,5</td><td>Khớp nối nhanh</td><td>16 bar</td></tr>
-@@ -103,7 +139,7 @@
+@@ -104,7 +140,7 @@
  <p class="src">Lưu lượng ước tính 9 Nm³/h cho mỗi kW (gần đúng cho máy trục vít 7–8 bar). Cỡ ống tra bảng đầy đủ của catalogue AIRpipe 2025, mạch vòng kín, 8 bar, sụt áp 0,4 bar. Tốc độ do Airpipe Việt Nam tính khi toàn bộ lưu lượng đi qua đoạn ống từ phòng máy ra, ở 8 bar. Có số trên nhãn máy thì dùng số trên nhãn.</p>
  <figure style="margin:24px 0"><img src="img/ap-ong-nhom-xuong-thuc-pham-bon-inox-600.webp" srcset="img/ap-ong-nhom-xuong-thuc-pham-bon-inox-600.webp 600w, img/ap-ong-nhom-xuong-thuc-pham-bon-inox-1000.webp 1000w" sizes="(max-width:860px) 100vw, 760px" width="1000" height="699" alt="Ống nhôm khí nén màu xanh thả xuống dàn bồn inox trong nhà máy" loading="lazy" decoding="async"><figcaption class="src">Ống chính trên cao, nhánh thả xuống từng cụm thiết bị: đoạn đầu tải toàn bộ lưu lượng nên cần kiểm tra tốc độ. Ảnh: công trình tham khảo trong tài liệu hãng AIRpipe.</figcaption></figure>
  <p>Muốn tính theo số của xưởng mình, nhập lưu lượng và chiều dài vào <a href="ong-nhom-khi-nen.html#tinh-co-ong">công cụ tính cỡ ống nhôm khí nén</a>. Công cụ tra bảng đầy đủ và báo luôn tốc độ khí.</p>
@@ -3756,19 +3756,19 @@ index 7840a70..a978adb 100644
  <aside class="author-box" aria-label="Người biên soạn"><p><b>Mr. Minh Sơn</b>, Trưởng phòng Dự án, Công ty TNHH Airpipe Việt Nam. Phụ trách tư vấn chọn hệ ống, bóc tách khối lượng và báo giá cho dự án khí nén, PCCC, nước sạch.</p><p class="small"><a href="gioi-thieu.html#minh-son">Thông tin người biên soạn</a> · Thấy số liệu cần sửa? <a href="https://zalo.me/0399926695">Nhắn Zalo cho chúng tôi</a></p></aside>
  </article>
 diff --git a/kien-thuc-tinh-luu-luong-khi-nen.html b/kien-thuc-tinh-luu-luong-khi-nen.html
-index 22a9cb3..1bad59c 100644
+index 1c9465a..4903660 100644
 --- a/kien-thuc-tinh-luu-luong-khi-nen.html
 +++ b/kien-thuc-tinh-luu-luong-khi-nen.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223c">
+ <link rel="stylesheet" href="css/style.css?v=20261231">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "item": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cách tính lưu lượng khí nén cho nhà xưởng, có ví dụ", "description": "Cách tính lưu lượng khí nén nhà xưởng: cộng nhu cầu thiết bị, hệ số đồng thời, rò rỉ, dự phòng; công thức xi lanh và quy đổi l/phút, m³/h, CFM.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-13", "dateModified": "2027-01-08", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tinh-luu-luong-khi-nen.html"}</script>
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tính lưu lượng khí nén cho xưởng như thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm."}}, {"@type": "Question", "name": "Công thức tính lượng khí xi lanh tiêu thụ?", "acceptedAnswer": {"@type": "Answer", "text": "Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút."}}, {"@type": "Question", "name": "1 CFM bằng bao nhiêu m³/h?", "acceptedAnswer": {"@type": "Answer", "text": "1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút."}}, {"@type": "Question", "name": "Có nên cộng dự phòng khi tính lưu lượng không?", "acceptedAnswer": {"@type": "Answer", "text": "Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu."}}, {"@type": "Question", "name": "Lưu lượng FAD là gì?", "acceptedAnswer": {"@type": "Answer", "text": "FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị."}}, {"@type": "Question", "name": "Tính xong lưu lượng thì chọn ống thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar."}}]}</script>
  </head>
  <body class="m-air">
-@@ -39,10 +39,10 @@
+@@ -40,10 +40,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
@@ -3781,7 +3781,7 @@ index 22a9cb3..1bad59c 100644
  <article class="article prose">
  <h2 id="buoc">4 bước tính lưu lượng khí nén</h2>
  <ol>
-@@ -103,6 +103,18 @@
+@@ -104,6 +104,18 @@
  <h2 id="dung">Dùng kết quả để chọn cỡ ống</h2>
  <p>Có lưu lượng (m³/h) và chiều dài tuyến ống chính, tra bảng chọn cỡ ống của catalogue AIRpipe tại bài <a href="kien-thuc-chon-duong-kinh-ong-khi-nen.html">chọn đường kính ống khí nén</a>. Bảng tính cho mạch vòng 8 bar, sụt áp 0,4 bar. Xưởng có nhiều điểm dùng nên làm <a href="kien-thuc-mach-vong-khi-nen.html">mạch vòng</a>.</p>
  <p>Đã có lưu lượng? Nhập vào <a href="ong-nhom-khi-nen.html#tinh-co-ong">công cụ tính cỡ ống nhôm khí nén</a> để ra cỡ ống chính theo bảng của catalogue.</p>
@@ -3801,10 +3801,10 @@ index 22a9cb3..1bad59c 100644
  <div class="faq"><details><summary>Tính lưu lượng khí nén cho xưởng như thế nào?</summary><p>Cộng lưu lượng từng thiết bị nhân hệ số sử dụng, nhân hệ số đồng thời của xưởng, rồi cộng phần rò rỉ và dự phòng mở rộng. Nhà máy đang chạy thì nên đo lưu lượng thực tế ở ngày cao điểm.</p></details><details><summary>Công thức tính lượng khí xi lanh tiêu thụ?</summary><p>Với xi lanh tác động kép: Q = 2 × (π × D²/4) × L × (p + 1,013)/1,013 × n, trong đó D và L tính bằng dm để ra lít, p là áp suất làm việc (bar), n là số chu kỳ mỗi phút.</p></details><details><summary>1 CFM bằng bao nhiêu m³/h?</summary><p>1 CFM xấp xỉ 1,699 m³/h, tương đương khoảng 28,32 l/phút.</p></details><details><summary>Có nên cộng dự phòng khi tính lưu lượng không?</summary><p>Nên, theo kế hoạch mở rộng của nhà máy. Thay ống chính sau này tốn kém hơn nhiều so với chọn dư một cỡ ngay từ đầu.</p></details><details><summary>Lưu lượng FAD là gì?</summary><p>FAD là lưu lượng khí tự do máy nén cung cấp, quy về điều kiện đầu hút. Lưu lượng chuẩn Nm³ đo ở điều kiện chuẩn khác, nên khi so sánh cần để ý đơn vị.</p></details><details><summary>Tính xong lưu lượng thì chọn ống thế nào?</summary><p>Tra bảng chọn cỡ ống theo lưu lượng và chiều dài tuyến ống chính. Bảng của catalogue AIRpipe tính cho mạch vòng 8 bar, sụt áp 0,4 bar.</p></details></div>
  
 diff --git a/kien-thuc.html b/kien-thuc.html
-index c118696..d1f6655 100644
+index 87690f6..e8c7478 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -43,7 +43,7 @@
+@@ -44,7 +44,7 @@
  <div class="hub-group" id="thiet-ke"><h2>Thiết kế và chọn ống khí nén</h2><div class="cards-2">
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-ong-hop-kim-nhom.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Ống hợp kim nhôm là gì</h3><p>Các nhóm hợp kim nhôm, đặc tính so với ống thép, và vì sao ống nhôm thường không dùng được cho khí nén.</p><a class="link" href="kien-thuc-ong-hop-kim-nhom.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-chon-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Ống nhôm khí nén loại nào tốt</h3><p>8 tiêu chí so sánh hệ ống nhôm khí nén và checklist kiểm tra hàng khi nhận.</p><a class="link" href="kien-thuc-chon-ong-nhom-khi-nen.html">Đọc bài</a></div>

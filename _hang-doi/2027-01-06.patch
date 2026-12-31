@@ -4432,7 +4432,7 @@ literal 0
 HcmV?d00001
 
 diff --git a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
-index 13fc0bf..65172c3 100644
+index b87eefe..0cd36ff 100644
 --- a/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 +++ b/kien-thuc-tieu-chuan-duong-ong-khi-nen.html
 @@ -3,14 +3,14 @@
@@ -4456,7 +4456,7 @@ index 13fc0bf..65172c3 100644
  <meta name="twitter:card" content="summary_large_image">
 @@ -24,8 +24,8 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223c">
+ <link rel="stylesheet" href="css/style.css?v=20261231">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "item": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tiêu chuẩn đường ống khí nén: chất lượng khí, màu sơn, độ dốc, thử áp", "description": "Đường ống khí nén theo tiêu chuẩn nào? ISO 8573-1 cho chất lượng khí, PED và ASME B31 cho ống chịu áp, kèm màu sơn, độ dốc, thử áp và hồ sơ nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-truc-dung-ninh-binh-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-tieu-chuan-duong-ong-khi-nen.html"}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Đường ống khí nén sơn màu gì?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiều nhà máy dùng màu xanh dương nhạt cho khí nén, kèm nhãn và mũi tên chiều dòng. Màu cụ thể phải theo quy định áp dụng cho dự án. Ống hợp kim nhôm AIRpipe cho khí nén có sẵn màu xanh dương từ nhà máy."}}, {"@type": "Question", "name": "Đường ống khí nén có phải đi dốc không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Ống chính nên đi dốc nhẹ theo chiều dòng khí về điểm xả nước ngưng, có van xả tự động ở điểm thấp. Độ dốc cụ thể ghi trong hồ sơ thiết kế."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt giới hạn của ống, phụ kiện và thiết bị trên tuyến. Thiết bị không chịu được áp thử phải tách ra trước khi thử."}}, {"@type": "Question", "name": "Ống khí nén AIRpipe đạt tiêu chuẩn gì?", "acceptedAnswer": {"@type": "Answer", "text": "Theo hồ sơ của hãng: CE PED 2014/68/EU do TÜV Rheinland cấp, đánh giá theo ASME B31.1 và B31.3 trong chứng nhận PED, tài liệu nhà sản xuất ghi chất lượng khí ISO 8573-1 Class 1.1.1, nhà sản xuất có ISO 9001, 14001, 45001."}}, {"@type": "Question", "name": "Bình chứa khí nén có phải kiểm định không?", "acceptedAnswer": {"@type": "Answer", "text": "Bình chứa khí nén là thiết bị chịu áp và thuộc diện kiểm định an toàn theo quy định hiện hành. Danh mục, chu kỳ và hồ sơ cụ thể cần đơn vị kiểm định có thẩm quyền xác nhận cho từng công trình."}}, {"@type": "Question", "name": "ISO 8573-1 Class 1.1.1 nghĩa là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Là cấp cao nhất được ghi cho cả ba thành phần: hạt rắn cấp 1, nước cấp 1, dầu cấp 1. Cấp khí thực tế tại điểm dùng còn phụ thuộc máy nén, máy sấy, lọc và cần đo sau khi lắp nếu dự án yêu cầu."}}]}</script>
@@ -4465,7 +4465,7 @@ index 13fc0bf..65172c3 100644
  </head>
  <body class="m-air">
  <a class="skip" href="#main">Bỏ qua menu, đến nội dung</a>
-@@ -39,10 +39,10 @@
+@@ -40,10 +40,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
@@ -4478,7 +4478,7 @@ index 13fc0bf..65172c3 100644
  <article class="article prose">
  <h2 id="khung">Các nhóm tiêu chuẩn cần biết cho đường ống khí nén</h2>
  <div class="table-wrap"><table class="t"><thead><tr><th>Nhóm</th><th>Trả lời câu hỏi</th><th>Ví dụ</th></tr></thead><tbody>
-@@ -67,13 +67,21 @@
+@@ -68,13 +68,21 @@
  </ul>
  <p>Phân biệt áp lực làm việc, áp thử và áp phá hủy: <a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">đọc bài giải thích</a>.</p>
  <figure style="margin:24px 0"><img src="img/ct-truc-dung-ninh-binh-600.webp" srcset="img/ct-truc-dung-ninh-binh-600.webp 600w, img/ct-truc-dung-ninh-binh-1000.webp 1000w, img/ct-truc-dung-ninh-binh-1500.webp 1500w" sizes="(max-width:860px) 100vw, 760px" width="1500" height="1181" alt="Trục ống hợp kim nhôm AIRpipe màu xanh dọc cột nhà xưởng, các nhánh có van bi, Ninh Bình" loading="lazy" decoding="async"><figcaption class="src">Ống khí nén màu xanh dương, nhánh có van bi, đi dọc cột tại một nhà xưởng ở Ninh Bình. Ảnh công trình: Airpipe Việt Nam</figcaption></figure>
@@ -4505,7 +4505,7 @@ index 13fc0bf..65172c3 100644
  
  <h2 id="do-doc">Độ dốc, xả nước và điểm lấy khí</h2>
  <ul>
-@@ -97,8 +105,13 @@
+@@ -98,8 +106,13 @@
  </ol>
  <p>Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án. Quy trình với ống nhôm: <a href="lap-dat-ong-nhom-khi-nen.html">thử kín đường ống nhôm khí nén</a>.</p>
  
@@ -4521,7 +4521,7 @@ index 13fc0bf..65172c3 100644
  
  <h2 id="ho-so">Hồ sơ vật tư cần chuẩn bị cho nghiệm thu</h2>
  <ul>
-@@ -107,10 +120,21 @@
+@@ -108,10 +121,21 @@
  <li>Tài liệu chất lượng khí ISO 8573-1 và tóm tắt thử nghiệm tiếp xúc thực phẩm (nếu dự án yêu cầu).</li>
  <li>Biên bản thử áp, bản vẽ hoàn công tuyến ống.</li>
  </ul>
@@ -4546,7 +4546,7 @@ index 13fc0bf..65172c3 100644
  </article>
  </div></section>
 diff --git a/ong-thep-pccc.html b/ong-thep-pccc.html
-index 3f71376..5642446 100644
+index 746fec3..db8d0be 100644
 --- a/ong-thep-pccc.html
 +++ b/ong-thep-pccc.html
 @@ -4,7 +4,7 @@
@@ -4569,14 +4569,14 @@ index 3f71376..5642446 100644
  <meta name="twitter:card" content="summary_large_image">
 @@ -26,7 +26,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223c">
+ <link rel="stylesheet" href="css/style.css?v=20261231">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Ống carbon chống ăn mòn", "item": "https://airpipevn.com/ong-thep-pccc.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống thép AIRpipe khác ống thép mạ kẽm ren thông thường ở điểm nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống được mạ kẽm nhúng nóng cả mặt trong và mặt ngoài, nối bằng bấm ép hoặc coupling nên không phải tiện ren hay hàn. Lớp mạ không bị phá tại mối nối như khi tiện ren."}}, {"@type": "Question", "name": "Áp lực làm việc của ống là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực làm việc là 16 bar (1,6 MPa, PN16). Áp lực thử khi nghiệm thu theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án; phiếu thử nghiệm áp lực được gửi kèm hồ sơ vật tư khi có yêu cầu."}}, {"@type": "Question", "name": "Có dùng dụng cụ bấm ép của hãng khác được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Hướng dẫn thi công AIRpipe yêu cầu ống và phụ kiện AIRpipe phải lắp bằng dụng cụ của dòng ống thép AIRpipe, và không dùng dụng cụ AIRpipe cho ống, phụ kiện của hãng khác."}}, {"@type": "Question", "name": "Khoảng cách giá đỡ ống là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Theo hướng dẫn thi công AIRpipe: DN15–DN25 từ 2.000 đến 2.500 mm; DN32–DN50 từ 2.500 đến 3.000 mm; DN65–DN250 từ 3.000 đến 3.500 mm. Cụm van nên gia cố thêm giá đỡ."}}, {"@type": "Question", "name": "Vận tốc dòng chảy thiết kế tối đa là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Catalogue khuyến nghị không vượt quá 2,5 m/s trong đường ống; với hệ phun nước tự động, vận tốc theo thiết kế hệ thống nhưng không vượt quá 7 m/s."}}, {"@type": "Question", "name": "Coupling rãnh dương và rãnh âm có lắp chung một tuyến được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không lắp trực tiếp được, vì một bên là gân nổi, một bên là rãnh lõm. Catalogue AIRpipe 2026 có khớp chuyển đổi thẳng DN125–DN250 cho chỗ hai loại gặp nhau."}}, {"@type": "Question", "name": "Hỏi giá coupling ống chữa cháy cần gửi những gì?", "acceptedAnswer": {"@type": "Answer", "text": "Gửi cỡ ống, loại rãnh dương hay rãnh âm và số lượng. Nếu chưa có số lượng, gửi bản vẽ hoặc BOQ; chúng tôi đếm coupling theo từng mối nối rồi báo giá."}}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống thép AIRpipe khác ống thép mạ kẽm ren thông thường ở điểm nào?", "acceptedAnswer": {"@type": "Answer", "text": "Ống được mạ kẽm nhúng nóng cả mặt trong và mặt ngoài, nối bằng bấm ép hoặc coupling nên không phải tiện ren hay hàn. Lớp mạ không bị phá tại mối nối như khi tiện ren."}}, {"@type": "Question", "name": "Ống PCCC dày bao nhiêu mm?", "acceptedAnswer": {"@type": "Answer", "text": "Tùy cỡ và kiểu nối. Ống nối ren, hàn dày SCH40: DN50 dày 3,91 mm, DN100 dày 6,02 mm, DN150 dày 7,11 mm. Ống nối ép AIRpipe: DN15–DN50 dày 1,2 mm, DN65 1,5 mm, DN80–DN100 2,0 mm, DN125–DN150 2,5 mm, DN200 3,0 mm, DN250 3,5 mm. Độ dày dùng cho công trình lấy theo hồ sơ thiết kế đã thẩm duyệt."}}, {"@type": "Question", "name": "Ống phi 60, phi 90, phi 114 là DN bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Phi 60 là DN50, phi 76 là DN65, phi 90 là DN80, phi 114 là DN100, phi 168 là DN150. Đây là cách gọi theo đường kính ngoài của ống thép nối ren, hàn; ống nối ép cùng DN có thể có đường kính ngoài khác."}}, {"@type": "Question", "name": "Áp lực làm việc của ống là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực làm việc là 16 bar (1,6 MPa, PN16). Áp lực thử khi nghiệm thu theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án; phiếu thử nghiệm áp lực được gửi kèm hồ sơ vật tư khi có yêu cầu."}}, {"@type": "Question", "name": "Có dùng dụng cụ bấm ép của hãng khác được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Hướng dẫn thi công AIRpipe yêu cầu ống và phụ kiện AIRpipe phải lắp bằng dụng cụ của dòng ống thép AIRpipe, và không dùng dụng cụ AIRpipe cho ống, phụ kiện của hãng khác."}}, {"@type": "Question", "name": "Khoảng cách giá đỡ ống là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Theo hướng dẫn thi công AIRpipe: DN15–DN25 từ 2.000 đến 2.500 mm; DN32–DN50 từ 2.500 đến 3.000 mm; DN65–DN250 từ 3.000 đến 3.500 mm. Cụm van nên gia cố thêm giá đỡ."}}, {"@type": "Question", "name": "Vận tốc dòng chảy thiết kế tối đa là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Catalogue khuyến nghị không vượt quá 2,5 m/s trong đường ống; với hệ phun nước tự động, vận tốc theo thiết kế hệ thống nhưng không vượt quá 7 m/s."}}, {"@type": "Question", "name": "Coupling rãnh dương và rãnh âm có lắp chung một tuyến được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không lắp trực tiếp được, vì một bên là gân nổi, một bên là rãnh lõm. Catalogue AIRpipe 2026 có khớp chuyển đổi thẳng DN125–DN250 cho chỗ hai loại gặp nhau."}}, {"@type": "Question", "name": "Hỏi giá coupling ống chữa cháy cần gửi những gì?", "acceptedAnswer": {"@type": "Answer", "text": "Gửi cỡ ống, loại rãnh dương hay rãnh âm và số lượng. Nếu chưa có số lượng, gửi bản vẽ hoặc BOQ; chúng tôi đếm coupling theo từng mối nối rồi báo giá."}}]}</script>
  <style>
  .btn.btn-send{flex-direction:column;gap:2px;color:#fff;border:0;font-weight:700;background:linear-gradient(110deg,#0b8a7f 0%,#14a3a0 30%,#1f6fd6 75%,#3a56d4 100%);background-size:130% 100%;background-position:0 0;box-shadow:0 12px 28px -12px rgba(31,111,214,.65),0 4px 10px -6px rgba(11,138,127,.6);transition:background-position .5s ease,transform .2s ease,box-shadow .2s ease,opacity .2s ease}
  .btn.btn-send .row{display:inline-flex;align-items:center;gap:10px}
-@@ -51,7 +51,7 @@
+@@ -52,7 +52,7 @@
  <div><nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/#san-pham">Sản phẩm</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Ống carbon chống ăn mòn</span></nav><h1>Ống thép bấm ép PCCC chống ăn mòn AIRpipe</h1><p class="lead">Ống thép carbon mạ kẽm nhúng nóng hai mặt cho hệ nước chữa cháy. Nối bấm ép DN15–DN100, coupling rãnh DN125–DN250; lắp nguội, không hàn, không tiện ren.</p><div class="hero-badges fire"><span class="main">Mạ kẽm nhúng nóng hai mặt</span><span>PN16, 16 bar</span><span>Thử áp tại Quatest 3</span></div><dl class="hero-facts"><div><dt>Đường kính</dt><dd>13 cỡ: DN15, 20, 25, 32, 40, 50, 65, 80, 100 (bấm ép); DN125, 150, 200, 250 (coupling rãnh)</dd></div><div><dt>Ứng dụng</dt><dd>Sprinkler, họng nước vách tường, đường ống chính chữa cháy; cấp nước, HVAC</dd></div><div><dt>Vật liệu</dt><dd>Thép carbon Q235B theo GB/T 700-2006</dd></div></dl><div class="cta"><a class="btn btn-fire" href="#don-gia">Nhận đơn giá ống thép PCCC</a><a class="btn btn-ghost" href="tai-lieu/airpipe-catalogue-ong-thep-2026.pdf" download>Tải catalogue (8,2 MB)</a></div></div>
  <div class="hero-side"><figure><img src="img/coupling-ranh-800.webp" srcset="img/coupling-ranh-800.webp 800w, img/coupling-ranh-1600.webp 1600w, img/coupling-ranh-2211.webp 2211w" sizes="(max-width:860px) 100vw, 600px" width="2211" height="1106" alt="Coupling rãnh màu đỏ nối ống thép chống ăn mòn AIRpipe" fetchpriority="high"><figcaption>Coupling rãnh cho cỡ DN125 đến DN250. Ảnh: catalogue AIRpipe</figcaption></figure><aside class="certbox" aria-label="Chứng nhận và tiêu chuẩn"><h2>Chứng nhận và tiêu chuẩn</h2><ul><li><div><b>Thử áp suất thủy tĩnh, Quatest 3</b><span>Phiếu kết quả cho mẫu ống kèm khớp nối, từng cỡ DN15–DN200</span></div><span class="on-request">Gửi khi yêu cầu</span></li><li><div><b>ASTM B117, phun sương muối</b><span>Thử nghiệm của hãng, công bố trong catalogue 2026</span></div><a class="pdf" href="tai-lieu/airpipe-catalogue-ong-thep-2026.pdf">Xem catalogue</a></li><li><div><b>Q235B, GB/T 700-2006</b><span>Mác thép carbon của ống, theo catalogue 2026</span></div><a class="pdf" href="tai-lieu/airpipe-catalogue-ong-thep-2026.pdf">Xem catalogue</a></li></ul><p class="cb-note">Phiếu thử nghiệm chỉ có giá trị với mẫu đã thử. Bản đầy đủ gửi kèm hồ sơ trình duyệt vật tư khi có yêu cầu.</p></aside></div>
  </div></section><div class="pageline"><span class="pipe fire" aria-hidden="true"></span></div>
@@ -4585,7 +4585,7 @@ index 3f71376..5642446 100644
  
  <section class="section" id="dung-cho"><div class="wrap two">
  <div><h2>Một hệ ống cho nước chữa cháy, nước cấp và HVAC</h2></div>
-@@ -178,7 +178,30 @@
+@@ -179,7 +179,30 @@
  <p class="src">Sai số độ dày thành ống ±10%. Catalogue có thêm DN300 (325 × 4,0 mm) cho nước công nghiệp.</p>
  </div></section>
  
@@ -4617,7 +4617,7 @@ index 3f71376..5642446 100644
  <div class="sec-head"><div><h2>Thử phun sương muối so với ống mạ kẽm</h2></div><p>Thử nghiệm do hãng thực hiện và công bố trong catalogue 2026. Chưa có phiếu của tổ chức thử nghiệm độc lập cho phép thử này.</p></div>
  <div class="table-wrap wide"><table class="t"><thead><tr><th>Thời gian thử</th><th>Ống thép chống ăn mòn AIRpipe</th><th>Ống thép mạ kẽm</th></tr></thead><tbody>
  <tr><td>200 giờ</td><td>Không thay đổi</td><td>Xuất hiện gỉ trắng</td></tr>
-@@ -191,7 +214,7 @@
+@@ -192,7 +215,7 @@
  <p class="src">Điều kiện theo catalogue: phương pháp ASTM B117-19 (giai đoạn 1 ghi tiêu chuẩn GB/T 10125-2012); dung dịch 5% natri clorua, pH 7,0; buồng thử 34–36&nbsp;°C; tốc độ phun 1,5 mL/giờ/80 cm²; áp suất khí 1 kgf/cm². Catalogue cũng công bố khả năng chống ăn mòn cao gấp 3 lần ống mạ kẽm nhưng không nêu phương pháp tính.</p>
  </div></section>
  
@@ -4626,7 +4626,7 @@ index 3f71376..5642446 100644
  <div><h2>Tài liệu đi kèm sản phẩm</h2><p class="muted" style="margin-top:12px">Tiêu chuẩn tham chiếu trong hướng dẫn thi công: CJ/T 433-2013, GB/T 27891-2011, T/CECS 618-2019, CECS 151-2003, GB 50261-2017.</p></div>
  <div class="table-wrap"><table class="t"><tbody>
  <tr><td><b>Catalogue ống thép chống ăn mòn AIRpipe 2026</b></td><td class="dl-cell"><a class="btn btn-ghost btn-sm" href="tai-lieu/airpipe-catalogue-ong-thep-2026.pdf" download>PDF (8,2 MB)</a></td></tr>
-@@ -200,9 +223,9 @@
+@@ -201,9 +224,9 @@
  </tbody></table></div>
  </div></section>
  

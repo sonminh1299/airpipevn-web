@@ -1,8 +1,8 @@
 diff --git a/giai-phap-khi-nen-nha-may.html b/giai-phap-khi-nen-nha-may.html
-index 9a2d8cb..f5c9922 100644
+index c10692a..579ea86 100644
 --- a/giai-phap-khi-nen-nha-may.html
 +++ b/giai-phap-khi-nen-nha-may.html
-@@ -137,7 +137,7 @@
+@@ -138,7 +138,7 @@
  <div class="table-wrap"><table class="t"><thead><tr><th>Câu hỏi</th><th>Trả lời ngắn</th><th>Căn cứ, xem thêm</th></tr></thead><tbody>
  <tr><td>Đường ống khí nén sơn màu gì?</td><td>Thường là màu xanh dương, kèm nhãn "KHÍ NÉN" và mũi tên chiều dòng. Màu cụ thể theo quy định của chủ đầu tư.</td><td><a href="kien-thuc-tieu-chuan-duong-ong-khi-nen.html">Tiêu chuẩn đường ống khí nén</a></td></tr>
  <tr><td>Áp lực làm việc bao nhiêu bar?</td><td>Đa số xưởng chạy 6–8 bar. Ống nhôm AIRpipe có áp lực làm việc 16 bar (DN200: 13 bar).</td><td><a href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Áp làm việc, áp thử, áp phá hủy</a></td></tr>
@@ -11,7 +11,7 @@ index 9a2d8cb..f5c9922 100644
  <tr><td>Có phải kiểm định an toàn không?</td><td>Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, sau đó thông thường 3 năm một lần.</td><td><a href="https://vanban.chinhphu.vn/?pageid=27160&amp;docid=204049" target="_blank" rel="noopener">Thông tư 08/2021/TT-BLĐTBXH</a>, quy trình QTKĐ 31-2021</td></tr>
  </tbody></table></div>
  <p class="src">Phạm vi, chu kỳ và hồ sơ kiểm định của từng công trình cần được tổ chức kiểm định có chức năng xác nhận.</p>
-@@ -170,7 +170,7 @@
+@@ -171,7 +171,7 @@
  </div></section>
  
  <section class="section" id="hoi-dap"><div class="wrap two">
@@ -21,19 +21,19 @@ index 9a2d8cb..f5c9922 100644
  </div></section>
  <section class="section nextup"><div class="wrap"><h2>Xem tiếp</h2><ul class="rel rel-3"><li><a href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Ống nhôm khí nén AIRpipe</b><em>Thông số chín cỡ ống và công cụ tính cỡ.</em></span></a></li><li><a href="kien-thuc-phong-may-nen-khi.html"><img src="img/t-kien-thuc-phong-may-nen-khi.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Bố trí phòng máy nén khí</b><em>Thứ tự máy nén, bình chứa, máy sấy và lọc.</em></span></a></li><li><a href="du-an.html"><img src="img/t-du-an.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Công trình đã lắp</b><em>Nhà máy, kho và chung cư dùng ống AIRpipe.</em></span></a></li></ul></div></section>
 diff --git a/he-thong-khi-nen-cong-nghiep.html b/he-thong-khi-nen-cong-nghiep.html
-index d986c22..0f2f44e 100644
+index c53e384..b7a242c 100644
 --- a/he-thong-khi-nen-cong-nghiep.html
 +++ b/he-thong-khi-nen-cong-nghiep.html
 @@ -24,7 +24,7 @@
  <script>document.documentElement.classList.add('js')</script>
- <link rel="stylesheet" href="css/style.css?v=20261223c">
+ <link rel="stylesheet" href="css/style.css?v=20261231">
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Hệ thống khí nén công nghiệp là gì? Thành phần và cách chọn", "item": "https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html"}]}</script>
 -<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hệ thống khí nén công nghiệp là gì? Thành phần và cách chọn", "description": "Hệ thống khí nén công nghiệp là gì: máy nén, bình chứa, máy sấy, bộ lọc, đường ống, điểm dùng khí. Cách chọn vật liệu ống và các lỗi hay gặp ở nhà máy.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hệ thống khí nén công nghiệp là gì? Thành phần và cách chọn", "description": "Hệ thống khí nén công nghiệp là gì: máy nén, bình chứa, máy sấy, bộ lọc, đường ống, điểm dùng khí. Cách chọn vật liệu ống và các lỗi hay gặp ở nhà máy.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ct-phong-may-nen-hcm-1000.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2026-12-08", "dateModified": "2027-01-04", "mainEntityOfPage": "https://airpipevn.com/he-thong-khi-nen-cong-nghiep.html"}</script>
  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hệ thống khí nén công nghiệp gồm những gì?", "acceptedAnswer": {"@type": "Answer", "text": "Gồm máy nén khí, bình chứa, máy sấy, bộ lọc, mạng đường ống và các điểm dùng khí (van, ống mềm, bộ điều áp tại máy). Một số hệ có thêm bộ điều khiển trung tâm cho nhiều máy nén và đồng hồ đo lưu lượng."}}, {"@type": "Question", "name": "Áp suất khí nén nhà xưởng thường là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Phổ biến 6–8 bar tại điểm dùng. Áp đặt ở máy nén cao hơn một chút để bù sụt áp qua máy sấy, lọc và đường ống. Thiết bị cần áp cao hơn mức chung nên có máy nén hoặc bộ tăng áp riêng."}}, {"@type": "Question", "name": "Vì sao cần máy sấy khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Không khí luôn có hơi nước. Sau khi nén và nguội trong đường ống, hơi nước ngưng thành nước lỏng, theo dòng khí vào thiết bị gây gỉ, hỏng gioăng. Máy sấy tách hơi nước trước khi khí vào mạng ống."}}, {"@type": "Question", "name": "Nên dùng ống gì cho hệ thống khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Nhà xưởng khô, khí nén thông thường dùng ống hợp kim nhôm vì không gỉ, lắp nhanh, dễ mở rộng. Khí tiếp xúc sản phẩm, khu vực ẩm, có hóa chất hoặc khí nóng trên 80 °C dùng ống inox. Ống thép mạ kẽm rẻ vật tư nhưng gỉ bên trong theo thời gian."}}, {"@type": "Question", "name": "ISO 8573-1 là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Là tiêu chuẩn phân cấp chất lượng khí nén theo hạt rắn, nước và dầu, ghi thành ba số như Class 1.4.1. Số càng nhỏ, khí càng sạch. Cấp yêu cầu phụ thuộc ngành và vị trí dùng khí."}}, {"@type": "Question", "name": "Làm sao giảm tiền điện cho hệ thống khí nén?", "acceptedAnswer": {"@type": "Answer", "text": "Sửa rò rỉ, giảm sụt áp bằng ống đủ cỡ và mạch vòng, thay lõi lọc đúng hạn, hạ áp đặt máy nén về mức thật sự cần, và tắt khí ở khu vực không sản xuất bằng van chia khu."}}]}</script>
  </head>
  <body class="m-air">
-@@ -39,10 +39,10 @@
+@@ -40,10 +40,10 @@
  </div></header>
  <main id="main">
  <section class="phero text-only"><div class="wrap">
@@ -46,7 +46,7 @@ index d986c22..0f2f44e 100644
  <article class="article prose">
  <h2 id="la-gi">Hệ thống khí nén là gì</h2>
  <p>Khí nén là không khí bị nén lên áp suất cao hơn khí quyển, thường 6–8 bar ở nhà xưởng. Khi giãn ra, khí nén sinh công: đẩy xi lanh, quay động cơ khí, thổi sạch, phun sơn, đóng mở van. Khí nén được ưa dùng vì an toàn với môi trường dễ cháy nổ hơn điện, dễ điều khiển, thiết bị bền và rẻ.</p>
-@@ -116,6 +116,28 @@
+@@ -117,6 +117,28 @@
  <li>Không có lịch dò rò rỉ. Xem <a href="kien-thuc-bao-tri-he-thong-khi-nen.html">bảo trì hệ thống ống khí nén</a>.</li>
  </ul>
  <p>Thiết kế từng bước từ lưu lượng tới bóc tách vật tư: <a href="giai-phap-khi-nen-nha-may.html">thiết kế đường ống khí nén nhà máy</a>.</p>
@@ -3564,10 +3564,10 @@ HcmV?d00001
 
 diff --git a/kien-thuc-thi-cong-duong-ong-khi-nen.html b/kien-thuc-thi-cong-duong-ong-khi-nen.html
 new file mode 100644
-index 0000000..942d762
+index 0000000..aaa3c08
 --- /dev/null
 +++ b/kien-thuc-thi-cong-duong-ong-khi-nen.html
-@@ -0,0 +1,167 @@
+@@ -0,0 +1,168 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
@@ -3592,7 +3592,7 @@ index 0000000..942d762
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223c">
++<link rel="stylesheet" href="css/style.css?v=20261231">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Thi công đường ống khí nén nhà xưởng: quy trình 10 bước và lỗi hay gặp", "item": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Thi công, lắp đặt đường ống khí nén nhà xưởng: quy trình 10 bước", "description": "Thi công, lắp đặt đường ống khí nén nhà xưởng theo 10 bước: khảo sát, thiết kế, lắp giá treo, lắp ống, đấu nối phòng máy, thử áp, kiểm định, nghiệm thu.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-doi-thi-cong-phong-may-1069.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-04", "dateModified": "2027-01-04", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-thi-cong-duong-ong-khi-nen.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Thi công đường ống khí nén gồm những bước nào?", "acceptedAnswer": {"@type": "Answer", "text": "Khảo sát, tính toán thiết kế, trình duyệt vật tư, bóc tách và đặt hàng, chuẩn bị an toàn, lắp giá treo, lắp ống chính và nhánh, đấu nối phòng máy, thổi sạch và thử áp, ghi nhãn nghiệm thu và bàn giao."}}, {"@type": "Question", "name": "Thi công đường ống khí nén có phải dừng xưởng không?", "acceptedAnswer": {"@type": "Answer", "text": "Không nhất thiết. Có thể lắp tuyến mới song song, đấu nối từng nhánh vào giờ nghỉ rồi chuyển tải dần. Ống hợp kim nhôm lắp nguội nên không có tia lửa hàn trong xưởng."}}, {"@type": "Question", "name": "Thử áp đường ống khí nén bao nhiêu bar?", "acceptedAnswer": {"@type": "Answer", "text": "Áp lực thử, thời gian giữ áp và tiêu chí đạt lấy theo hồ sơ thiết kế và tiêu chuẩn áp dụng của dự án, không vượt áp lực cho phép của ống và phụ kiện."}}, {"@type": "Question", "name": "Vì sao phải lấy khí từ đỉnh ống chính?", "acceptedAnswer": {"@type": "Answer", "text": "Nước ngưng tụ chảy ở đáy ống. Lấy khí từ đỉnh giúp nước không đi xuống nhánh và thiết bị; nước được gom về van xả ở điểm thấp."}}, {"@type": "Question", "name": "Lắp đặt xong có phải kiểm định đường ống khí nén không?", "acceptedAnswer": {"@type": "Answer", "text": "Có, với đường ống kim loại dẫn khí nén từ 0,7 bar trở lên: kiểm định lần đầu trước khi đưa vào sử dụng, theo quy trình QTKĐ 31-2021 của Thông tư 08/2021/TT-BLĐTBXH. Tổ chức kiểm định có chức năng xác nhận phạm vi cụ thể cho từng công trình."}}, {"@type": "Question", "name": "Hồ sơ bàn giao đường ống khí nén gồm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Bản vẽ hoàn công, biên bản thử áp, giấy chứng nhận kiểm định, danh mục vật tư theo mã, hướng dẫn vận hành và lịch bảo trì, phiếu bảo hành."}}]}</script>
@@ -3604,6 +3604,7 @@ index 0000000..942d762
 +<header class="site"><div class="wrap">
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
 +<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
++<a class="lang" href="https://airpipecongnghiep.com/" hreflang="zh-Hans" lang="zh-Hans" aria-label="中文网站"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>中文</a>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
 +<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Đường ống khí nén nhà máy<span>Chọn ống, thiết kế, nghiệm thu</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
@@ -3737,10 +3738,10 @@ index 0000000..942d762
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index 19ba932..c118696 100644
+index fd636b1..87690f6 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -57,6 +57,7 @@
+@@ -58,6 +58,7 @@
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-boc-tach-khoi-luong-ong-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Bóc tách khối lượng ống và phụ kiện PCCC nối ép từ bản vẽ</h3><p>Bóc tách ống thép PCCC nối ép, coupling từ bản vẽ sprinkler: tách theo cỡ, đo chiều dài, đếm phụ kiện tại từng nút, giá đỡ, cùm treo và mẫu BOQ.</p><a class="link" href="kien-thuc-boc-tach-khoi-luong-ong-pccc.html">Đọc bài</a></div>
  </div></div>
  <div class="hub-group" id="thi-cong"><h2>Thi công, cải tạo và bảo trì</h2><div class="cards-2">

@@ -1,8 +1,8 @@
 diff --git a/giai-phap-nuoc-sach-inox.html b/giai-phap-nuoc-sach-inox.html
-index e7491ac..9331f8f 100644
+index 5924cac..b03b09e 100644
 --- a/giai-phap-nuoc-sach-inox.html
 +++ b/giai-phap-nuoc-sach-inox.html
-@@ -60,7 +60,7 @@
+@@ -61,7 +61,7 @@
  </div></section>
  
  <section class="section"><div class="wrap two">
@@ -3565,10 +3565,10 @@ HcmV?d00001
 
 diff --git a/kien-thuc-ong-inox-304-hay-316.html b/kien-thuc-ong-inox-304-hay-316.html
 new file mode 100644
-index 0000000..254a2dd
+index 0000000..3028672
 --- /dev/null
 +++ b/kien-thuc-ong-inox-304-hay-316.html
-@@ -0,0 +1,142 @@
+@@ -0,0 +1,143 @@
 +<!DOCTYPE html>
 +<html lang="vi">
 +<head>
@@ -3593,7 +3593,7 @@ index 0000000..254a2dd
 +<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 +<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
 +<script>document.documentElement.classList.add('js')</script>
-+<link rel="stylesheet" href="css/style.css?v=20261223c">
++<link rel="stylesheet" href="css/style.css?v=20261231">
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://airpipevn.com/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://airpipevn.com/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "item": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}]}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ống inox 304 hay 316L cho nước sạch và khí nén: chọn thế nào", "description": "Chọn ống inox 304 hay 316L: khác nhau ở molypden, ngưỡng clorua trong nước, nhiệt độ, môi trường ven biển, hóa chất; bảng chọn cho nước sạch và khí nén.", "inLanguage": "vi", "image": "https://airpipevn.com/img/ap-ong-inox-noi-ep-cong-trinh-944.webp", "author": {"@type": "Person", "name": "Mr. Minh Sơn", "jobTitle": "Trưởng phòng Dự án", "url": "https://airpipevn.com/gioi-thieu.html#minh-son"}, "publisher": {"@type": "Organization", "name": "Airpipe Việt Nam", "logo": {"@type": "ImageObject", "url": "https://airpipevn.com/img/logo/airpipe-logo-ngang.png"}}, "datePublished": "2027-01-29", "dateModified": "2027-01-29", "mainEntityOfPage": "https://airpipevn.com/kien-thuc-ong-inox-304-hay-316.html"}</script>
 +<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ống inox 304 và 316L khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "316L có thêm khoảng 2–3% molypden và carbon thấp, nên chống ăn mòn rỗ do clorua tốt hơn 304. Giá vật tư 316L cao hơn."}}, {"@type": "Question", "name": "Nước sinh hoạt dùng ống inox 304 được không?", "acceptedAnswer": {"@type": "Answer", "text": "Phần lớn nước máy đô thị dùng 304 được. Nếu clorua trong nước vượt khoảng 200 mg/L, như nước giếng khoan hoặc vùng nhiễm mặn, nên chọn 316L. Hãy xem chỉ tiêu clorua trong phiếu phân tích nước."}}, {"@type": "Question", "name": "Clorua và clo dư khác nhau thế nào?", "acceptedAnswer": {"@type": "Answer", "text": "Clo dư là chất khử trùng trong nước máy, quy chuẩn yêu cầu khoảng 0,2–1,0 mg/L. Clorua là muối hòa tan, quy chuẩn cho phép đến 250 hoặc 300 mg/L. Clorua là yếu tố chính quyết định chọn 304 hay 316L."}}, {"@type": "Question", "name": "Ống inox cho khí nén nên dùng 304 hay 316L?", "acceptedAnswer": {"@type": "Answer", "text": "Trong xưởng khô, khí đã qua máy sấy, 304 thường đủ. Chọn 316L cho khu hóa chất, khu rửa bằng chất tẩy có clo, chế biến thủy sản hoặc ống ngoài trời gần biển."}}, {"@type": "Question", "name": "Nước nóng dùng ống inox mác nào?", "acceptedAnswer": {"@type": "Answer", "text": "Nhiệt độ cao làm giảm ngưỡng clorua cho phép. Với nước nóng, cung cấp nhiệt độ làm việc và phiếu phân tích nước cho nhà sản xuất để chọn mác và gioăng phù hợp."}}]}</script>
@@ -3605,6 +3605,7 @@ index 0000000..254a2dd
 +<header class="site"><div class="wrap">
 +<a class="brand" href="/" aria-label="Airpipe Việt Nam, về trang chủ"><img src="img/logo/airpipe-logo-ngang-96.png" alt="AIRpipe" width="182" height="38"></a>
 +<button class="sbtn" type="button" aria-label="Tìm trong website"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
++<a class="lang" href="https://airpipecongnghiep.com/" hreflang="zh-Hans" lang="zh-Hans" aria-label="中文网站"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>中文</a>
 +<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span></button>
 +<nav class="main" id="nav" aria-label="Menu chính"><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Sản phẩm</button><div class="dd-menu"><a class="fire" href="ong-thep-pccc.html"><img src="img/t-ong-thep-pccc.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống carbon chống ăn mòn<span>Ống thép mạ kẽm nối bấm ép, coupling</span></a><a class="" href="ong-nhom-khi-nen.html"><img src="img/t-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống nhôm khí nén AIRpipe<span>Khí nén, khí trơ, chân không</span></a><a class="" href="phu-kien-ong-nhom-khi-nen.html"><img src="img/t-phu-kien-ong-nhom-khi-nen.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Phụ kiện ống nhôm khí nén<span>Co, tê, côn thu, van, nối nhanh theo DN</span></a><a class="" href="ong-inox-aquapipe.html"><img src="img/t-ong-inox-aquapipe.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Ống inox AQUApipe<span>Inox 304/316 nối ép cho khí nén và nước sạch</span></a></div></div><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Giải pháp</button><div class="dd-menu"><a class="fire" href="giai-phap-pccc-noi-ep.html"><img src="img/t-giai-phap-pccc-noi-ep.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Hệ PCCC nối ép<span>Nhà xưởng, kho, chung cư, cải tạo</span></a><a class="" href="giai-phap-khi-nen-nha-may.html"><img src="img/t-giai-phap-khi-nen-nha-may.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Đường ống khí nén nhà máy<span>Chọn ống, thiết kế, nghiệm thu</span></a><a class="" href="giai-phap-khi-nen-inox.html"><img src="img/t-giai-phap-khi-nen-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Khí nén bằng ống inox<span>Khí sạch, môi trường ẩm hoặc ăn mòn</span></a><a class="" href="giai-phap-nuoc-sach-inox.html"><img src="img/t-giai-phap-nuoc-sach-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Nước sạch bằng ống inox<span>Nước uống, nước nóng, nước làm mát</span></a><a class="" href="giai-phap.html"><img src="img/t-giai-phap.webp" width="480" height="320" alt="" loading="lazy" decoding="async">Tất cả giải pháp<span>Chọn theo ngành và công trình</span></a></div></div><a href="du-an.html">Dự án</a><div class="dd"><button type="button" class="" aria-expanded="false" aria-haspopup="true">Tài liệu</button><div class="dd-menu"><a class="" href="tai-lieu.html">Thư viện tài liệu<span>Catalogue, phiếu thử nghiệm, hướng dẫn</span></a><a class="" href="ho-so-nang-luc.html">Hồ sơ năng lực<span>Năng lực cung ứng và dự án</span></a></div></div><a href="kien-thuc.html" aria-current=page>Kiến thức</a><a href="gioi-thieu.html">Giới thiệu</a><a class="btn btn-nav" href="bao-gia.html">Gặp Kỹ Thuật Dự Án</a></nav>
 +</div></header>
@@ -3713,10 +3714,10 @@ index 0000000..254a2dd
 +</html>
 \ No newline at end of file
 diff --git a/kien-thuc.html b/kien-thuc.html
-index eeee4cd..b434276 100644
+index a8b66c2..b9a76c3 100644
 --- a/kien-thuc.html
 +++ b/kien-thuc.html
-@@ -83,6 +83,7 @@
+@@ -84,6 +84,7 @@
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-bam-ep-hay-coupling.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Coupling ống chữa cháy hay bấm ép</h3><p>Kiểu nối theo cỡ ống, quy trình lắp từng loại và những lỗi thi công thường gặp.</p><a class="link" href="kien-thuc-bam-ep-hay-coupling.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-ap-luc-lam-viec-thu-pha-huy.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Áp lực làm việc, áp lực thử và áp suất phá hủy khác nhau thế nào</h3><p>Ba con số áp lực trên catalogue và phiếu thử nghiệm có ý nghĩa khác nhau. Giải thích kèm ví dụ với ống AIRpipe.</p><a class="link" href="kien-thuc-ap-luc-lam-viec-thu-pha-huy.html">Đọc bài</a></div>
  <div class="card"><span class="ct"><img src="img/t-kien-thuc-chon-gioang-ong-inox.webp" width="480" height="320" alt="" loading="lazy" decoding="async"></span><h3>Chọn gioăng EPDM, NBR hay FKM cho ống inox</h3><p>Cùng thân ống inox, gioăng quyết định ống dùng cho nước hay khí nén. Bảng chọn theo môi chất và nhiệt độ.</p><a class="link" href="kien-thuc-chon-gioang-ong-inox.html">Đọc bài</a></div>
@@ -3725,10 +3726,10 @@ index eeee4cd..b434276 100644
  <div><h2>Gửi bản vẽ P&amp;ID hoặc CAD mặt bằng hệ thống</h2><p>Kỹ thuật bên Airpipe sẽ bóc tách khối lượng chi tiết và đề xuất phương án đường ống, chứng nhận cho hồ sơ dự án của bạn.</p><a class="phone" href="tel:+84399926695">+84399926695</a><p class="small" style="margin-top:6px">Mr. Minh Sơn, Trưởng phòng Dự án. Gọi hoặc nhắn Zalo.</p></div>
  <div class="acts"><a class="btn btn-blue" href="bao-gia.html">Yêu cầu báo giá dự án</a><a class="btn btn-ghost" href="https://zalo.me/0399926695">Nhắn Zalo</a><a class="btn btn-white btn-boc" href="bao-gia.html#boc-tach">Yêu cầu bóc tách bản vẽ kỹ thuật</a></div>
 diff --git a/ong-inox-aquapipe.html b/ong-inox-aquapipe.html
-index e320813..c9c2b5a 100644
+index 02d4a0c..5da3422 100644
 --- a/ong-inox-aquapipe.html
 +++ b/ong-inox-aquapipe.html
-@@ -136,7 +136,7 @@
+@@ -137,7 +137,7 @@
  
  
  <section class="section" id="hoi-dap"><div class="wrap two">
