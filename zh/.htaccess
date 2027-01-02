@@ -5,6 +5,10 @@ DirectoryIndex index.html
 AddDefaultCharset UTF-8
 
 RewriteEngine On
+# Chan cong cu chep web tu dong (anh Son duyet 02/01/2027). KHONG them bot tim kiem (Google, Bing, Coc Coc, ChatGPT...) vao day.
+RewriteCond %{HTTP_USER_AGENT} (HTTrack|Scrapy|python-requests|Wget) [NC]
+RewriteRule ^ - [F,L]
+
 # Bắt buộc HTTPS, bỏ www
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
