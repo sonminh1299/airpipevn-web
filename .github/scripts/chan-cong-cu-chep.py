@@ -62,6 +62,10 @@ CAM = [('Mozilla/4.5 (compatible; HTTrack 3.0x)', '/'), ('Scrapy/2.11', '/'), ('
 
 cu = doc()
 print('so dong', cu.count('\n'), 'RewriteEngine On:', cu.count('RewriteEngine On'), 'da co doan chan:', DAU in cu, 'sha', hashlib.sha256(cu.encode()).hexdigest()[:12])
+nguyen = '&lt;' not in cu and '%7B' not in cu and cu.count('<IfModule') == cu.count('</IfModule>') > 0 and cu.count('%{') >= 2
+print('IfModule', cu.count('<IfModule'), cu.count('</IfModule>'), 'bien %{', cu.count('%{'), 'nguyen ven:', nguyen)
+if not nguyen:
+    sys.exit('Noi dung doc ve khong nguyen ven, khong sua.')
 if MODE == 'doc':
     for u, p, m in THU: print(p, u[:14], ma(u, p), 'can', m)
     sys.exit(0)
